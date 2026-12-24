@@ -1,0 +1,337 @@
+{
+  "id": "gog-1207666283",
+  "gogId": "1207666283",
+  "slug": "star_wars_knights_of_the_old_republic",
+  "title": "STAR WARS™: Knights of the Old Republic",
+  "releaseDate": "2014-10-28T08:00:00+0100",
+  "developers": [
+    "Lucasfilm"
+  ],
+  "publishers": [
+    "Disney"
+  ],
+  "descriptionLead": "Choose Your Path!\n\nFour thousand years before the rise of the Galactic Empire, the Republic verges on collapse. Darth Malak , last surviving apprentice of the Dark Lord Revan, has unleashed an invincible Sith armada upon an unsuspecting galaxy.\n\nCrushing all resistance, Malak’s war of conquest has left the Jedi Order scattered and vulnerable as countless Knights fall in battle, and many more swear allegiance to the new Sith Master. In the skies above the Outer Rim world of Taris, a Jedi battle fleet engages the forces of Darth Malak in a desperate effort to halt the Sith's galactic domination.\n\nHundreds of Jedi Knights have already fallen in battle against the ruthless Sith. You are the last hope of the Jedi Order. Can you master the awesome power of the Force™ on your quest to save the Republic? Or will you fall to the lure of the dark side? Hero or villain, savior or conqueror... you alone will determine the destiny of the entire galaxy!\n\n• Learn to use the Force with over 40 different powers and build your own lightsaber.\n• Adventure through some of the most popular STAR WARS™ locations, including Tatooine and the Wookiee homeworld Kashyyyk.\n• Travel to eight enormous worlds in your own starship, the Ebon Hawk.\n• Choose your party from nine customisable characters, including Twi'leks, Droids™ and Wookiees.",
+  "descriptionFull": "Choose Your Path!\n\nFour thousand years before the rise of the Galactic Empire, the Republic verges on collapse. Darth Malak , last surviving apprentice of the Dark Lord Revan, has unleashed an invincible Sith armada upon an unsuspecting galaxy.\n\nCrushing all resistance, Malak’s war of conquest has left the Jedi Order scattered and vulnerable as countless Knights fall in battle, and many more swear allegiance to the new Sith Master. In the skies above the Outer Rim world of Taris, a Jedi battle fleet engages the forces of Darth Malak in a desperate effort to halt the Sith's galactic domination.\n\nHundreds of Jedi Knights have already fallen in battle against the ruthless Sith. You are the last hope of the Jedi Order. Can you master the awesome power of the Force™ on your quest to save the Republic? Or will you fall to the lure of the dark side? Hero or villain, savior or conqueror... you alone will determine the destiny of the entire galaxy!\n\n• Learn to use the Force with over 40 different powers and build your own lightsaber.\n• Adventure through some of the most popular STAR WARS™ locations, including Tatooine and the Wookiee homeworld Kashyyyk.\n• Travel to eight enormous worlds in your own starship, the Ebon Hawk.\n• Choose your party from nine customisable characters, including Twi'leks, Droids™ and Wookiees.\n\n• Learn to use the Force with over 40 different powers and build your own lightsaber.\n• \nAdventure through some of the most popular STAR WARS™ locations, including Tatooine and the Wookiee homeworld Kashyyyk.\n• \nTravel to eight enormous worlds in your own starship, the Ebon Hawk.\n• \nChoose your party from nine customisable characters, including Twi'leks, Droids™ and Wookiees.",
+  "whatsCool": "Learn to use the Force with over 40 different powers and build your own lightsaber.\n\nAdventure through some of the most popular STAR WARS™ locations, including Tatooine and the Wookiee homeworld Kashyyyk.\n\nTravel to eight enormous worlds in your own starship, the Ebon Hawk.\n\nChoose your party from nine customisable characters, including Twi'leks, Droids™ and Wookiees.",
+  "copyrights": "LucasArts, the LucasArts logo, STAR WARS and related properties are trademarks in the United States and/or in other countries of Lucasfilm Ltd. and/or its affiliates. © Lucasfilm Ltd. All rights reserved. Used under Authorization.",
+  "sizeMb": 2479,
+  "tags": [
+    "Role-playing",
+    "Adventure",
+    "Sci-fi"
+  ],
+  "features": [
+    "Cloud saves",
+    "Single-player"
+  ],
+  "properties": [
+    "Adventure",
+    "Fantasy",
+    "Story Rich",
+    "Atmospheric",
+    "Role-playing",
+    "Exploration",
+    "Sci-fi",
+    "Classic",
+    "Female Protagonist",
+    "Science",
+    "Choices Matter",
+    "Great Soundtrack",
+    "Third Person",
+    "Open World",
+    "Space",
+    "LGBTQ+"
+  ],
+  "supportedOs": [
+    "windows"
+  ],
+  "localizations": [
+    {
+      "code": "en",
+      "name": "English",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "audio": false,
+      "text": true
+    }
+  ],
+  "ageRatings": [
+    {
+      "system": "PEGI",
+      "rating": "PEGI 12",
+      "age": 12,
+      "descriptors": [
+        "Violence"
+      ]
+    },
+    {
+      "system": "ESRB",
+      "rating": "Teen",
+      "age": 13,
+      "descriptors": [
+        "Violence"
+      ]
+    },
+    {
+      "system": "USK",
+      "rating": "Approved for children aged 12 and above",
+      "age": 12,
+      "descriptors": []
+    },
+    {
+      "system": "BR",
+      "rating": "BR 14",
+      "age": 14,
+      "descriptors": []
+    }
+  ],
+  "dlcs": [],
+  "bonuses": [
+    {
+      "id": 36763,
+      "name": "manual",
+      "type": "manuals"
+    }
+  ],
+  "installers": [
+    {
+      "id": "installer_windows_de",
+      "name": "STAR WARS™: Knights of the Old Republic",
+      "os": "windows",
+      "language": "de",
+      "version": "1.03",
+      "totalSizeBytes": 2624585728,
+      "files": [
+        {
+          "id": "de1installer0",
+          "sizeBytes": 2097152
+        },
+        {
+          "id": "de1installer1",
+          "sizeBytes": 2622488576
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_en",
+      "name": "STAR WARS™: Knights of the Old Republic",
+      "os": "windows",
+      "language": "en",
+      "version": "1.03",
+      "totalSizeBytes": 2599419904,
+      "files": [
+        {
+          "id": "en1installer0",
+          "sizeBytes": 2097152
+        },
+        {
+          "id": "en1installer1",
+          "sizeBytes": 2597322752
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_es",
+      "name": "STAR WARS™: Knights of the Old Republic",
+      "os": "windows",
+      "language": "es",
+      "version": "1.03",
+      "totalSizeBytes": 2597322752,
+      "files": [
+        {
+          "id": "es1installer0",
+          "sizeBytes": 2097152
+        },
+        {
+          "id": "es1installer1",
+          "sizeBytes": 2595225600
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_fr",
+      "name": "STAR WARS™: Knights of the Old Republic",
+      "os": "windows",
+      "language": "fr",
+      "version": "1.03",
+      "totalSizeBytes": 2608857088,
+      "files": [
+        {
+          "id": "fr1installer0",
+          "sizeBytes": 2097152
+        },
+        {
+          "id": "fr1installer1",
+          "sizeBytes": 2606759936
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_it",
+      "name": "STAR WARS™: Knights of the Old Republic",
+      "os": "windows",
+      "language": "it",
+      "version": "1.03",
+      "totalSizeBytes": 2594177024,
+      "files": [
+        {
+          "id": "it1installer0",
+          "sizeBytes": 2097152
+        },
+        {
+          "id": "it1installer1",
+          "sizeBytes": 2592079872
+        }
+      ]
+    }
+  ],
+  "changelog": "Internal Update (29 May 2019)\n• [WIN] removed legacy ATI fixes that could cause conflicts with modern GPU cards;",
+  "storeUrl": "https://www.gog.com/en/game/star_wars_knights_of_the_old_republic",
+  "assets": {
+    "icon": {
+      "localPath": "mock-media/gog/1207666283/images/icon.png",
+      "remoteUrl": "https://images.gog-statics.com/a9d1e27c5fc554f76c46a156927f6459dacf52f7f2bbff3a3cd34ab9f53e3c5f.png"
+    },
+    "sidebar_icon": {
+      "localPath": "mock-media/gog/1207666283/images/sidebar_icon.png",
+      "remoteUrl": "https://images-3.gog-statics.com/a9d1e27c5fc554f76c46a156927f6459dacf52f7f2bbff3a3cd34ab9f53e3c5f_sbicon.png"
+    },
+    "sidebar_icon_2x": {
+      "localPath": "mock-media/gog/1207666283/images/sidebar_icon_2x.png",
+      "remoteUrl": "https://images-1.gog-statics.com/a9d1e27c5fc554f76c46a156927f6459dacf52f7f2bbff3a3cd34ab9f53e3c5f_sbicon_2x.png"
+    },
+    "notification_av": {
+      "localPath": "mock-media/gog/1207666283/images/notification_av.png",
+      "remoteUrl": "https://images-4.gog-statics.com/a9d1e27c5fc554f76c46a156927f6459dacf52f7f2bbff3a3cd34ab9f53e3c5f_menu_notification_av.png"
+    },
+    "notification_av_2x": {
+      "localPath": "mock-media/gog/1207666283/images/notification_av_2x.png",
+      "remoteUrl": "https://images-4.gog-statics.com/a9d1e27c5fc554f76c46a156927f6459dacf52f7f2bbff3a3cd34ab9f53e3c5f_menu_notification_av2.png"
+    },
+    "logo": {
+      "localPath": "mock-media/gog/1207666283/images/logo.png",
+      "remoteUrl": "https://images.gog-statics.com/04199f1aa0800ffd184c9499dca22c31b3171f1ab428aa6645fbe9bf90226316.png"
+    },
+    "glx_logo": {
+      "localPath": "mock-media/gog/1207666283/images/glx_logo.jpg",
+      "remoteUrl": "https://images-3.gog-statics.com/61a5a59b9feb118d2e2b018de69976e6c0e3c10c5fa7c31a7f922c730b89d5a6_glx_logo.jpg"
+    },
+    "glx_logo_2x": {
+      "localPath": "mock-media/gog/1207666283/images/glx_logo_2x.jpg",
+      "remoteUrl": "https://images-3.gog-statics.com/61a5a59b9feb118d2e2b018de69976e6c0e3c10c5fa7c31a7f922c730b89d5a6_glx_logo_2x.jpg"
+    },
+    "box_art": {
+      "localPath": "mock-media/gog/1207666283/images/box_art.jpg",
+      "remoteUrl": "https://images.gog-statics.com/8554cbd9c3a114d123a7cfdbc7957253b8313950390d1dccb2e9acc2560e1f83.jpg"
+    },
+    "product_card": {
+      "localPath": "mock-media/gog/1207666283/images/product_card.png",
+      "remoteUrl": "https://images.gog-statics.com/61a5a59b9feb118d2e2b018de69976e6c0e3c10c5fa7c31a7f922c730b89d5a6_product_630_2x.png"
+    },
+    "background": {
+      "localPath": "mock-media/gog/1207666283/images/background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/63481cf5d25ccdfa1dfa4e8734521f599e08555e9719f5cdee9cc1ca1e538b20.jpg"
+    },
+    "galaxy_background": {
+      "localPath": "mock-media/gog/1207666283/images/galaxy_background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/c7ac601683c4f6224afcac953db69f6fcb01245d22ac80873beb9c917727160f.jpg"
+    }
+  },
+  "screenshots": [
+    {
+      "index": 1,
+      "localPath": "mock-media/gog/1207666283/screenshots/01.jpg",
+      "remoteUrl": "https://images.gog-statics.com/9e026d6f35cfa176c015b1eab2199dc2d1a60fe23b7e5339292f8588d6b96b0a_1600.jpg"
+    },
+    {
+      "index": 2,
+      "localPath": "mock-media/gog/1207666283/screenshots/02.jpg",
+      "remoteUrl": "https://images.gog-statics.com/6b830d91bacbc2a9be323a88ea8886a090ef966674a73d9c279eae3c52a4826b_1600.jpg"
+    },
+    {
+      "index": 3,
+      "localPath": "mock-media/gog/1207666283/screenshots/03.jpg",
+      "remoteUrl": "https://images.gog-statics.com/a7737b4de6a802e48a069a73e05811becb1b8d42a93aba6922b9db9b7fc86f05_1600.jpg"
+    },
+    {
+      "index": 4,
+      "localPath": "mock-media/gog/1207666283/screenshots/04.jpg",
+      "remoteUrl": "https://images.gog-statics.com/dae210500f55bba191d6bf019e205deccf1e4996591b7880fbfb88232a35245a_1600.jpg"
+    },
+    {
+      "index": 5,
+      "localPath": "mock-media/gog/1207666283/screenshots/05.jpg",
+      "remoteUrl": "https://images.gog-statics.com/33547a664eb880fd6722afaedd498e1706afb279d961ed4e161ea55f69fb2405_1600.jpg"
+    },
+    {
+      "index": 6,
+      "localPath": "mock-media/gog/1207666283/screenshots/06.jpg",
+      "remoteUrl": "https://images.gog-statics.com/b2b920200836ae4de2deaaeda43cbf0852389e2806df866ad7758c3844f757d9_1600.jpg"
+    },
+    {
+      "index": 7,
+      "localPath": "mock-media/gog/1207666283/screenshots/07.jpg",
+      "remoteUrl": "https://images.gog-statics.com/3fea4d350419a72ba0ec3907824bf43af4641153b7398d37d5aa67d5ff3982dc_1600.jpg"
+    },
+    {
+      "index": 8,
+      "localPath": "mock-media/gog/1207666283/screenshots/08.jpg",
+      "remoteUrl": "https://images.gog-statics.com/317012401b8be8c76c0fe0dba0a93a4c75287941cbefce6791ffa2b44f7b3b13_1600.jpg"
+    },
+    {
+      "index": 9,
+      "localPath": "mock-media/gog/1207666283/screenshots/09.jpg",
+      "remoteUrl": "https://images.gog-statics.com/9a6961f80ae09008c02fb0c8413d9dc621b6546a6f2e2d3ab3ceccfae3fcf081_1600.jpg"
+    },
+    {
+      "index": 10,
+      "localPath": "mock-media/gog/1207666283/screenshots/10.jpg",
+      "remoteUrl": "https://images.gog-statics.com/c3cbd9360fefcc1a8fec522ebaf814243c0afe769f29ba49c7eebfd0ec7006bf_1600.jpg"
+    },
+    {
+      "index": 11,
+      "localPath": "mock-media/gog/1207666283/screenshots/11.jpg",
+      "remoteUrl": "https://images.gog-statics.com/40704ad90f332ed4023cc751aba5249631eb00ff0b22b66388fab66fc527c1ad_1600.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "index": 1,
+      "provider": "youtube",
+      "videoId": "I-pfnPQAUgs",
+      "watchUrl": "https://www.youtube.com/watch?v=I-pfnPQAUgs",
+      "embedUrl": "https://www.youtube.com/embed/I-pfnPQAUgs?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1207666283/videos/thumb_01.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/I-pfnPQAUgs/hqdefault.jpg"
+    }
+  ],
+  "ambientVideo": {
+    "localPath": "mock-media/gog/1207666283/videos/ambient_30s.mp4",
+    "youtubeId": "I-pfnPQAUgs",
+    "embedUrl": "https://www.youtube.com/embed/I-pfnPQAUgs?rel=0&modestbranding=1",
+    "hasLocalFile": true,
+    "clipSeconds": 30
+  }
+}

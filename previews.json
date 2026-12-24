@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:21:53.989Z",
+  "generatedAt": "2026-12-24T19:33:20.264Z",
   "slots": [
     {
       "slot": "main",
@@ -7,6 +7,14 @@
       "sha": "b6fa825",
       "updatedAt": "2026-12-24T15:21:53.988Z",
       "issueUrl": null,
+      "prUrl": null
+    },
+    {
+      "slot": "issue-33",
+      "branch": "ux/33-launcher-redesign",
+      "sha": "ca5f6f0",
+      "updatedAt": "2026-12-24T19:33:20.264Z",
+      "issueUrl": "https://github.com/hardwaremission/gamevaultmission/issues/33",
       "prUrl": null
     }
   ]

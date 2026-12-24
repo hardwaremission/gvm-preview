@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#080e1c"/>
+  <circle cx="480" cy="250" r="120" fill="#fbbf24" fill-opacity="0.16" stroke="#fbbf24" stroke-width="2"/>
+  <polygon points="452,208 452,292 528,250" fill="#f8fafc"/>
+  <text x="480" y="438" text-anchor="middle" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="3">ARCHIVAL REMASTER REEL (HEVC FALLBACK)</text>
+</svg>

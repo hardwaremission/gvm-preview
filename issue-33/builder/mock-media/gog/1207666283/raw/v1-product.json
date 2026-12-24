@@ -1,0 +1,518 @@
+{
+  "id": 1207666283,
+  "title": "STAR WARS™: Knights of the Old Republic",
+  "purchase_link": "https://www.gog.com/en/checkout/manual/star_wars_knights_of_the_old_republic",
+  "slug": "star_wars_knights_of_the_old_republic",
+  "content_system_compatibility": {
+    "windows": true,
+    "osx": false,
+    "linux": false
+  },
+  "languages": {
+    "de": "Deutsch",
+    "en": "English",
+    "es": "español",
+    "fr": "français",
+    "it": "italiano"
+  },
+  "links": {
+    "purchase_link": "https://www.gog.com/en/checkout/manual/star_wars_knights_of_the_old_republic",
+    "product_card": "https://www.gog.com/game/star_wars_knights_of_the_old_republic",
+    "support": "https://www.gog.com/support/star_wars_knights_of_the_old_republic",
+    "forum": "https://www.gog.com/forum/star_wars_knights_of_the_old_republic_series"
+  },
+  "in_development": {
+    "active": false,
+    "until": null
+  },
+  "is_secret": false,
+  "is_installable": true,
+  "game_type": "game",
+  "is_pre_order": false,
+  "release_date": "2014-10-28T08:00:00+0100",
+  "images": {
+    "background": "//images-2.gog-statics.com/63481cf5d25ccdfa1dfa4e8734521f599e08555e9719f5cdee9cc1ca1e538b20.jpg",
+    "logo": "//images-3.gog-statics.com/61a5a59b9feb118d2e2b018de69976e6c0e3c10c5fa7c31a7f922c730b89d5a6_glx_logo.jpg",
+    "logo2x": "//images-3.gog-statics.com/61a5a59b9feb118d2e2b018de69976e6c0e3c10c5fa7c31a7f922c730b89d5a6_glx_logo_2x.jpg",
+    "sidebarIcon": "//images-3.gog-statics.com/a9d1e27c5fc554f76c46a156927f6459dacf52f7f2bbff3a3cd34ab9f53e3c5f_sbicon.png",
+    "sidebarIcon2x": "//images-1.gog-statics.com/a9d1e27c5fc554f76c46a156927f6459dacf52f7f2bbff3a3cd34ab9f53e3c5f_sbicon_2x.png",
+    "menuNotificationAv": "//images-4.gog-statics.com/a9d1e27c5fc554f76c46a156927f6459dacf52f7f2bbff3a3cd34ab9f53e3c5f_menu_notification_av.png",
+    "menuNotificationAv2": "//images-4.gog-statics.com/a9d1e27c5fc554f76c46a156927f6459dacf52f7f2bbff3a3cd34ab9f53e3c5f_menu_notification_av2.png",
+    "icon": "//images-3.gog-statics.com/a9d1e27c5fc554f76c46a156927f6459dacf52f7f2bbff3a3cd34ab9f53e3c5f.png"
+  },
+  "dlcs": [],
+  "downloads": {
+    "installers": [
+      {
+        "id": "installer_windows_de",
+        "name": "STAR WARS™: Knights of the Old Republic",
+        "os": "windows",
+        "language": "de",
+        "language_full": "Deutsch",
+        "version": "1.03",
+        "total_size": 2624585728,
+        "files": [
+          {
+            "id": "de1installer0",
+            "size": 2097152,
+            "downlink": "https://api.gog.com/products/1207666283/downlink/installer/de1installer0"
+          },
+          {
+            "id": "de1installer1",
+            "size": 2622488576,
+            "downlink": "https://api.gog.com/products/1207666283/downlink/installer/de1installer1"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_en",
+        "name": "STAR WARS™: Knights of the Old Republic",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "1.03",
+        "total_size": 2599419904,
+        "files": [
+          {
+            "id": "en1installer0",
+            "size": 2097152,
+            "downlink": "https://api.gog.com/products/1207666283/downlink/installer/en1installer0"
+          },
+          {
+            "id": "en1installer1",
+            "size": 2597322752,
+            "downlink": "https://api.gog.com/products/1207666283/downlink/installer/en1installer1"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_es",
+        "name": "STAR WARS™: Knights of the Old Republic",
+        "os": "windows",
+        "language": "es",
+        "language_full": "español",
+        "version": "1.03",
+        "total_size": 2597322752,
+        "files": [
+          {
+            "id": "es1installer0",
+            "size": 2097152,
+            "downlink": "https://api.gog.com/products/1207666283/downlink/installer/es1installer0"
+          },
+          {
+            "id": "es1installer1",
+            "size": 2595225600,
+            "downlink": "https://api.gog.com/products/1207666283/downlink/installer/es1installer1"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_fr",
+        "name": "STAR WARS™: Knights of the Old Republic",
+        "os": "windows",
+        "language": "fr",
+        "language_full": "français",
+        "version": "1.03",
+        "total_size": 2608857088,
+        "files": [
+          {
+            "id": "fr1installer0",
+            "size": 2097152,
+            "downlink": "https://api.gog.com/products/1207666283/downlink/installer/fr1installer0"
+          },
+          {
+            "id": "fr1installer1",
+            "size": 2606759936,
+            "downlink": "https://api.gog.com/products/1207666283/downlink/installer/fr1installer1"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_it",
+        "name": "STAR WARS™: Knights of the Old Republic",
+        "os": "windows",
+        "language": "it",
+        "language_full": "italiano",
+        "version": "1.03",
+        "total_size": 2594177024,
+        "files": [
+          {
+            "id": "it1installer0",
+            "size": 2097152,
+            "downlink": "https://api.gog.com/products/1207666283/downlink/installer/it1installer0"
+          },
+          {
+            "id": "it1installer1",
+            "size": 2592079872,
+            "downlink": "https://api.gog.com/products/1207666283/downlink/installer/it1installer1"
+          }
+        ]
+      }
+    ],
+    "patches": [],
+    "language_packs": [],
+    "bonus_content": [
+      {
+        "id": 36763,
+        "name": "manual",
+        "type": "manuals",
+        "count": 1,
+        "total_size": 5242880,
+        "files": [
+          {
+            "id": 36763,
+            "size": 5242880,
+            "downlink": "https://api.gog.com/products/1207666283/downlink/product_bonus/36763"
+          }
+        ]
+      }
+    ]
+  },
+  "expanded_dlcs": [],
+  "description": {
+    "lead": "\nChoose Your Path!\n<br><br>\nFour thousand years before the rise of the Galactic Empire, the Republic verges on collapse. Darth Malak , last surviving apprentice of the Dark Lord Revan, has unleashed an invincible Sith armada upon an unsuspecting galaxy.\n<br><br>\nCrushing all resistance, Malak’s war of conquest has left the Jedi Order scattered and vulnerable as countless Knights fall in battle, and many more swear allegiance to the new Sith Master. In the skies above the Outer Rim world of Taris, a Jedi battle fleet engages the forces of Darth Malak in a desperate effort to halt the Sith's galactic domination.\n<br><br>\nHundreds of Jedi Knights have already fallen in battle against the ruthless Sith. You are the last hope of the Jedi Order. Can you master the awesome power of the Force™ on your quest to save the Republic? Or will you fall to the lure of the dark side? Hero or villain, savior or conqueror... you alone will determine the destiny of the entire galaxy!\n<br>\n<ul><li>Learn to use the Force with over 40 different powers and build your own lightsaber.</li><li>Adventure through some of the most popular STAR WARS™ locations, including Tatooine and the Wookiee homeworld Kashyyyk.</li><li>Travel to eight enormous worlds in your own starship, the Ebon Hawk.</li><li>Choose your party from nine customisable characters, including Twi'leks, Droids™ and Wookiees.</li></ul>",
+    "full": "\nChoose Your Path!\n<br><br>\nFour thousand years before the rise of the Galactic Empire, the Republic verges on collapse. Darth Malak , last surviving apprentice of the Dark Lord Revan, has unleashed an invincible Sith armada upon an unsuspecting galaxy.\n<br><br>\nCrushing all resistance, Malak’s war of conquest has left the Jedi Order scattered and vulnerable as countless Knights fall in battle, and many more swear allegiance to the new Sith Master. In the skies above the Outer Rim world of Taris, a Jedi battle fleet engages the forces of Darth Malak in a desperate effort to halt the Sith's galactic domination.\n<br><br>\nHundreds of Jedi Knights have already fallen in battle against the ruthless Sith. You are the last hope of the Jedi Order. Can you master the awesome power of the Force™ on your quest to save the Republic? Or will you fall to the lure of the dark side? Hero or villain, savior or conqueror... you alone will determine the destiny of the entire galaxy!\n<br>\n<ul><li>Learn to use the Force with over 40 different powers and build your own lightsaber.</li><li>Adventure through some of the most popular STAR WARS™ locations, including Tatooine and the Wookiee homeworld Kashyyyk.</li><li>Travel to eight enormous worlds in your own starship, the Ebon Hawk.</li><li>Choose your party from nine customisable characters, including Twi'leks, Droids™ and Wookiees.</li></ul>\n<br>\n<ul><li>Learn to use the Force with over 40 different powers and build your own lightsaber.</li><li><br>Adventure through some of the most popular STAR WARS™ locations, including Tatooine and the Wookiee homeworld Kashyyyk.</li><li><br>Travel to eight enormous worlds in your own starship, the Ebon Hawk.</li><li><br>Choose your party from nine customisable characters, including Twi'leks, Droids™ and Wookiees.</li></ul>",
+    "whats_cool_about_it": "Learn to use the Force with over 40 different powers and build your own lightsaber.\n<br>Adventure through some of the most popular STAR WARS™ locations, including Tatooine and the Wookiee homeworld Kashyyyk.\n<br>Travel to eight enormous worlds in your own starship, the Ebon Hawk.\n<br>Choose your party from nine customisable characters, including Twi'leks, Droids™ and Wookiees."
+  },
+  "screenshots": [
+    {
+      "image_id": "9e026d6f35cfa176c015b1eab2199dc2d1a60fe23b7e5339292f8588d6b96b0a",
+      "formatter_template_url": "https://images-3.gog-statics.com/9e026d6f35cfa176c015b1eab2199dc2d1a60fe23b7e5339292f8588d6b96b0a_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/9e026d6f35cfa176c015b1eab2199dc2d1a60fe23b7e5339292f8588d6b96b0a_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/9e026d6f35cfa176c015b1eab2199dc2d1a60fe23b7e5339292f8588d6b96b0a_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/9e026d6f35cfa176c015b1eab2199dc2d1a60fe23b7e5339292f8588d6b96b0a_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/9e026d6f35cfa176c015b1eab2199dc2d1a60fe23b7e5339292f8588d6b96b0a_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/9e026d6f35cfa176c015b1eab2199dc2d1a60fe23b7e5339292f8588d6b96b0a_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/9e026d6f35cfa176c015b1eab2199dc2d1a60fe23b7e5339292f8588d6b96b0a_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "6b830d91bacbc2a9be323a88ea8886a090ef966674a73d9c279eae3c52a4826b",
+      "formatter_template_url": "https://images-3.gog-statics.com/6b830d91bacbc2a9be323a88ea8886a090ef966674a73d9c279eae3c52a4826b_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/6b830d91bacbc2a9be323a88ea8886a090ef966674a73d9c279eae3c52a4826b_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/6b830d91bacbc2a9be323a88ea8886a090ef966674a73d9c279eae3c52a4826b_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/6b830d91bacbc2a9be323a88ea8886a090ef966674a73d9c279eae3c52a4826b_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/6b830d91bacbc2a9be323a88ea8886a090ef966674a73d9c279eae3c52a4826b_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/6b830d91bacbc2a9be323a88ea8886a090ef966674a73d9c279eae3c52a4826b_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/6b830d91bacbc2a9be323a88ea8886a090ef966674a73d9c279eae3c52a4826b_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "a7737b4de6a802e48a069a73e05811becb1b8d42a93aba6922b9db9b7fc86f05",
+      "formatter_template_url": "https://images-2.gog-statics.com/a7737b4de6a802e48a069a73e05811becb1b8d42a93aba6922b9db9b7fc86f05_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/a7737b4de6a802e48a069a73e05811becb1b8d42a93aba6922b9db9b7fc86f05_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/a7737b4de6a802e48a069a73e05811becb1b8d42a93aba6922b9db9b7fc86f05_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/a7737b4de6a802e48a069a73e05811becb1b8d42a93aba6922b9db9b7fc86f05_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/a7737b4de6a802e48a069a73e05811becb1b8d42a93aba6922b9db9b7fc86f05_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/a7737b4de6a802e48a069a73e05811becb1b8d42a93aba6922b9db9b7fc86f05_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/a7737b4de6a802e48a069a73e05811becb1b8d42a93aba6922b9db9b7fc86f05_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "dae210500f55bba191d6bf019e205deccf1e4996591b7880fbfb88232a35245a",
+      "formatter_template_url": "https://images-2.gog-statics.com/dae210500f55bba191d6bf019e205deccf1e4996591b7880fbfb88232a35245a_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/dae210500f55bba191d6bf019e205deccf1e4996591b7880fbfb88232a35245a_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/dae210500f55bba191d6bf019e205deccf1e4996591b7880fbfb88232a35245a_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/dae210500f55bba191d6bf019e205deccf1e4996591b7880fbfb88232a35245a_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/dae210500f55bba191d6bf019e205deccf1e4996591b7880fbfb88232a35245a_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/dae210500f55bba191d6bf019e205deccf1e4996591b7880fbfb88232a35245a_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/dae210500f55bba191d6bf019e205deccf1e4996591b7880fbfb88232a35245a_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "33547a664eb880fd6722afaedd498e1706afb279d961ed4e161ea55f69fb2405",
+      "formatter_template_url": "https://images-3.gog-statics.com/33547a664eb880fd6722afaedd498e1706afb279d961ed4e161ea55f69fb2405_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/33547a664eb880fd6722afaedd498e1706afb279d961ed4e161ea55f69fb2405_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/33547a664eb880fd6722afaedd498e1706afb279d961ed4e161ea55f69fb2405_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/33547a664eb880fd6722afaedd498e1706afb279d961ed4e161ea55f69fb2405_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/33547a664eb880fd6722afaedd498e1706afb279d961ed4e161ea55f69fb2405_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/33547a664eb880fd6722afaedd498e1706afb279d961ed4e161ea55f69fb2405_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/33547a664eb880fd6722afaedd498e1706afb279d961ed4e161ea55f69fb2405_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "b2b920200836ae4de2deaaeda43cbf0852389e2806df866ad7758c3844f757d9",
+      "formatter_template_url": "https://images-1.gog-statics.com/b2b920200836ae4de2deaaeda43cbf0852389e2806df866ad7758c3844f757d9_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/b2b920200836ae4de2deaaeda43cbf0852389e2806df866ad7758c3844f757d9_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/b2b920200836ae4de2deaaeda43cbf0852389e2806df866ad7758c3844f757d9_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/b2b920200836ae4de2deaaeda43cbf0852389e2806df866ad7758c3844f757d9_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/b2b920200836ae4de2deaaeda43cbf0852389e2806df866ad7758c3844f757d9_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/b2b920200836ae4de2deaaeda43cbf0852389e2806df866ad7758c3844f757d9_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/b2b920200836ae4de2deaaeda43cbf0852389e2806df866ad7758c3844f757d9_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "3fea4d350419a72ba0ec3907824bf43af4641153b7398d37d5aa67d5ff3982dc",
+      "formatter_template_url": "https://images-4.gog-statics.com/3fea4d350419a72ba0ec3907824bf43af4641153b7398d37d5aa67d5ff3982dc_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/3fea4d350419a72ba0ec3907824bf43af4641153b7398d37d5aa67d5ff3982dc_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/3fea4d350419a72ba0ec3907824bf43af4641153b7398d37d5aa67d5ff3982dc_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/3fea4d350419a72ba0ec3907824bf43af4641153b7398d37d5aa67d5ff3982dc_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/3fea4d350419a72ba0ec3907824bf43af4641153b7398d37d5aa67d5ff3982dc_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/3fea4d350419a72ba0ec3907824bf43af4641153b7398d37d5aa67d5ff3982dc_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/3fea4d350419a72ba0ec3907824bf43af4641153b7398d37d5aa67d5ff3982dc_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "317012401b8be8c76c0fe0dba0a93a4c75287941cbefce6791ffa2b44f7b3b13",
+      "formatter_template_url": "https://images-4.gog-statics.com/317012401b8be8c76c0fe0dba0a93a4c75287941cbefce6791ffa2b44f7b3b13_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/317012401b8be8c76c0fe0dba0a93a4c75287941cbefce6791ffa2b44f7b3b13_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/317012401b8be8c76c0fe0dba0a93a4c75287941cbefce6791ffa2b44f7b3b13_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/317012401b8be8c76c0fe0dba0a93a4c75287941cbefce6791ffa2b44f7b3b13_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/317012401b8be8c76c0fe0dba0a93a4c75287941cbefce6791ffa2b44f7b3b13_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/317012401b8be8c76c0fe0dba0a93a4c75287941cbefce6791ffa2b44f7b3b13_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/317012401b8be8c76c0fe0dba0a93a4c75287941cbefce6791ffa2b44f7b3b13_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "9a6961f80ae09008c02fb0c8413d9dc621b6546a6f2e2d3ab3ceccfae3fcf081",
+      "formatter_template_url": "https://images-4.gog-statics.com/9a6961f80ae09008c02fb0c8413d9dc621b6546a6f2e2d3ab3ceccfae3fcf081_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/9a6961f80ae09008c02fb0c8413d9dc621b6546a6f2e2d3ab3ceccfae3fcf081_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/9a6961f80ae09008c02fb0c8413d9dc621b6546a6f2e2d3ab3ceccfae3fcf081_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/9a6961f80ae09008c02fb0c8413d9dc621b6546a6f2e2d3ab3ceccfae3fcf081_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/9a6961f80ae09008c02fb0c8413d9dc621b6546a6f2e2d3ab3ceccfae3fcf081_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/9a6961f80ae09008c02fb0c8413d9dc621b6546a6f2e2d3ab3ceccfae3fcf081_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/9a6961f80ae09008c02fb0c8413d9dc621b6546a6f2e2d3ab3ceccfae3fcf081_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "c3cbd9360fefcc1a8fec522ebaf814243c0afe769f29ba49c7eebfd0ec7006bf",
+      "formatter_template_url": "https://images-4.gog-statics.com/c3cbd9360fefcc1a8fec522ebaf814243c0afe769f29ba49c7eebfd0ec7006bf_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/c3cbd9360fefcc1a8fec522ebaf814243c0afe769f29ba49c7eebfd0ec7006bf_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/c3cbd9360fefcc1a8fec522ebaf814243c0afe769f29ba49c7eebfd0ec7006bf_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/c3cbd9360fefcc1a8fec522ebaf814243c0afe769f29ba49c7eebfd0ec7006bf_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/c3cbd9360fefcc1a8fec522ebaf814243c0afe769f29ba49c7eebfd0ec7006bf_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/c3cbd9360fefcc1a8fec522ebaf814243c0afe769f29ba49c7eebfd0ec7006bf_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/c3cbd9360fefcc1a8fec522ebaf814243c0afe769f29ba49c7eebfd0ec7006bf_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "40704ad90f332ed4023cc751aba5249631eb00ff0b22b66388fab66fc527c1ad",
+      "formatter_template_url": "https://images-4.gog-statics.com/40704ad90f332ed4023cc751aba5249631eb00ff0b22b66388fab66fc527c1ad_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/40704ad90f332ed4023cc751aba5249631eb00ff0b22b66388fab66fc527c1ad_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/40704ad90f332ed4023cc751aba5249631eb00ff0b22b66388fab66fc527c1ad_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/40704ad90f332ed4023cc751aba5249631eb00ff0b22b66388fab66fc527c1ad_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/40704ad90f332ed4023cc751aba5249631eb00ff0b22b66388fab66fc527c1ad_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/40704ad90f332ed4023cc751aba5249631eb00ff0b22b66388fab66fc527c1ad_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/40704ad90f332ed4023cc751aba5249631eb00ff0b22b66388fab66fc527c1ad_ggvgl_2x.jpg"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "video_url": "https://www.youtube.com/embed/I-pfnPQAUgs?wmode=opaque&rel=0",
+      "thumbnail_url": "https://img.youtube.com/vi/I-pfnPQAUgs/hqdefault.jpg",
+      "provider": "youtube"
+    }
+  ],
+  "related_products": [],
+  "changelog": "<h4>Internal Update (29 May 2019)</h4><ul>\n<li>[WIN] removed legacy ATI fixes that could cause conflicts with modern GPU cards;</li>\n</ul>"
+}

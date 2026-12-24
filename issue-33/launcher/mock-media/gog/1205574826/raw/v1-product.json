@@ -1,0 +1,278 @@
+{
+  "id": 1205574826,
+  "title": "OCTOPATH TRAVELER II",
+  "purchase_link": "https://www.gog.com/en/checkout/manual/octopath_traveler_ii",
+  "slug": "octopath_traveler_ii",
+  "content_system_compatibility": {
+    "windows": true,
+    "osx": false,
+    "linux": false
+  },
+  "languages": {
+    "cn": "中文",
+    "de": "Deutsch",
+    "en": "English",
+    "es": "español",
+    "fr": "français",
+    "it": "italiano",
+    "jp": "日本語",
+    "ko": "한국어",
+    "zh": "中文(繁體)"
+  },
+  "links": {
+    "purchase_link": "https://www.gog.com/en/checkout/manual/octopath_traveler_ii",
+    "product_card": "https://www.gog.com/game/octopath_traveler_ii",
+    "support": "https://www.gog.com/support/octopath_traveler_ii",
+    "forum": "https://www.gog.com/forum/octopath_traveler"
+  },
+  "in_development": {
+    "active": false,
+    "until": null
+  },
+  "is_secret": false,
+  "is_installable": true,
+  "game_type": "game",
+  "is_pre_order": false,
+  "release_date": "2026-10-08T09:00:00+0200",
+  "images": {
+    "background": "//images-3.gog-statics.com/c91b1d6d81980cde1e0eff5f4d9625c71afd9e8127377381b50132e0651ae8a2.jpg",
+    "logo": "//images-2.gog-statics.com/330ea5c896ed57df82c023f659b9458e2476a4bce93b369f5fda905760703961_glx_logo.jpg",
+    "logo2x": "//images-2.gog-statics.com/330ea5c896ed57df82c023f659b9458e2476a4bce93b369f5fda905760703961_glx_logo_2x.jpg",
+    "sidebarIcon": "//images-4.gog-statics.com/8f99aa69bf587488687d887def9f8690eb4a8a4257561bd2f3c899fcdb3a8307_sbicon.png",
+    "sidebarIcon2x": "//images-3.gog-statics.com/8f99aa69bf587488687d887def9f8690eb4a8a4257561bd2f3c899fcdb3a8307_sbicon_2x.png",
+    "menuNotificationAv": "//images-2.gog-statics.com/8f99aa69bf587488687d887def9f8690eb4a8a4257561bd2f3c899fcdb3a8307_menu_notification_av.png",
+    "menuNotificationAv2": "//images-3.gog-statics.com/8f99aa69bf587488687d887def9f8690eb4a8a4257561bd2f3c899fcdb3a8307_menu_notification_av2.png",
+    "icon": "//images-3.gog-statics.com/8f99aa69bf587488687d887def9f8690eb4a8a4257561bd2f3c899fcdb3a8307.png"
+  },
+  "dlcs": [],
+  "downloads": {
+    "installers": [
+      {
+        "id": "installer_windows_en",
+        "name": "OCTOPATH TRAVELER II",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "1,0 GOG v1",
+        "total_size": 7504658432,
+        "files": [
+          {
+            "id": "en1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1205574826/downlink/installer/en1installer0"
+          },
+          {
+            "id": "en1installer1",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1205574826/downlink/installer/en1installer1"
+          },
+          {
+            "id": "en1installer2",
+            "size": 3209691136,
+            "downlink": "https://api.gog.com/products/1205574826/downlink/installer/en1installer2"
+          }
+        ]
+      }
+    ],
+    "patches": [],
+    "language_packs": [],
+    "bonus_content": []
+  },
+  "expanded_dlcs": [],
+  "description": {
+    "lead": "<p>\r\n<video style=\"display:block;margin:auto;width:100%;\" autoplay=\"autoplay\" loop=\"\" muted=\"\" preload=\"auto\"><source src=\"https://items.gog.com/octopath_traveler_ii/818502b4bcf14f3ac05c37937483d9b1-86899.webm\" type=\"video/webm\"></video>&nbsp;<br>\r\nThe story takes place in Solistia, a land comprising an eastern and western continent divided by the sea.&nbsp;<br>\r\n<br>\r\nIt is a bustling era, wherein large vessels navigate busy sea routes and the power of steam gives birth to new technologies.&nbsp;<br>\r\n<br>\r\nSome people thrill to glamorous stars of the stage and industry, while others are brought to tears by war, plague, and poverty.&nbsp;<br>\r\n<br>\r\nIn this faraway realm, eight travelers hailing from different regions venture forth for their own reasons. Step into their shoes and explore the land as you see fit, using their unique talents to aid you along your journey.&nbsp;<br>\r\n<br>\r\nEmbark on an adventure all your own.&nbsp;<br>\r\n<br>\r\n<img src=\"https://items.gog.com/octopath_traveler_ii/0cccf2b7b367845752a9f9165ede53e8-2e-avif-a29f8.png\">&nbsp;<br>\r\n&nbsp;\r\n</p>\r\n<ul>\r\n\t<li>Begin your adventure as one of eight new travelers, each with their own origins, motivations, and unique skills.<video style=\"display:block;margin:auto;width:100%;\" autoplay=\"autoplay\" loop=\"\" muted=\"\" preload=\"auto\"><source src=\"https://items.gog.com/octopath_traveler_ii/835714ae43cd42c45bef7adf4bc70a4b-2174a.webm\" type=\"video/webm\"></video></li>\r\n\t<li>The series’ HD-2D graphics, a fusion of retro pixel art and 3DCG, have reached even greater heights.</li>\r\n\t<li>The story takes place in Solistia, where diverse cultures thrive from east to west and the industries of the new era flourish. You can sail the seas and explore every corner of a world that changes from day to night.</li>\r\n\t<li>Each traveler has a unique set of Path Actions they can use to battle townspeople, obtain items, take others along in their travels, and more. Where will you go? What will you do? Every path is yours to take.</li>\r\n\t<li>Familiar mechanics from the original game have been preserved, like the freedom to develop your travelers’ jobs and skills, as well as the Break and Boost system that made battles so exhilarating. New mechanics have also been added.</li>\r\n</ul>\r\n<p>\r\n<br>\r\n<img src=\"https://items.gog.com/octopath_traveler_ii/7c00e9b8dba9dee9a4deaf60eb29dcf6-2e-avif-7f1f0.png\">&nbsp;<br>\r\n<video style=\"display:block;margin:auto;width:100%;\" autoplay=\"autoplay\" loop=\"\" muted=\"\" preload=\"auto\"><source src=\"https://items.gog.com/octopath_traveler_ii/7ca549396ab700f2915d775edb1ffbe8-b1c22.webm\" type=\"video/webm\"></video>\r\n</p>\r\n\r\n<p>\r\n&nbsp;\r\n</p>\r\n<ul>\r\n\t<li>Toggle between day and night with the push of a button to transform towns and the people within them. Path Actions will also vary by the time of day, enabling you to further explore the world.<br>\r\n&nbsp;</li>\r\n</ul>\r\n<p>\r\n<video style=\"display:block;margin:auto;width:100%;\" autoplay=\"autoplay\" loop=\"\" muted=\"\" preload=\"auto\"><source src=\"https://items.gog.com/octopath_traveler_ii/5867799292c8e1119c0d4fa864dd9750-9da08.webm\" type=\"video/webm\"></video>\r\n</p>\r\n\r\n<p>\r\n&nbsp;\r\n</p>\r\n<ul>\r\n\t<li>A new type of tale starring two travelers who now walk the same path<br>\r\n&nbsp;</li>\r\n</ul>\r\n<p>\r\n<video style=\"display:block;margin:auto;width:100%;\" autoplay=\"autoplay\" loop=\"\" muted=\"\" preload=\"auto\"><source src=\"https://items.gog.com/octopath_traveler_ii/b9f74da9bb478d5d4cdd3be8c2584c84-2eb25.webm\" type=\"video/webm\"></video>\r\n</p>\r\n\r\n<p>\r\n&nbsp;\r\n</p>\r\n<ul>\r\n\t<li>Each traveler possesses a unique latent power, which can be used to turn the tide of battle.<br>\r\n&nbsp;</li>\r\n</ul>\r\n<p>\r\n<video style=\"display:block;margin:auto;width:100%;\" autoplay=\"autoplay\" loop=\"\" muted=\"\" preload=\"auto\"><source src=\"https://items.gog.com/octopath_traveler_ii/93c968f0cc1c8a6cabc39d4fa7397c54-573a1.webm\" type=\"video/webm\"></video>\r\n</p>\r\n\r\n<p>\r\n&nbsp;\r\n</p>\r\n<ul>\r\n\t<li>Board canoes to cross rivers or sail the sea on a large vessel to voyage to every corner of the realm.</li>\r\n</ul>",
+    "full": "<p>\r\n<video style=\"display:block;margin:auto;width:100%;\" autoplay=\"autoplay\" loop=\"\" muted=\"\" preload=\"auto\"><source src=\"https://items.gog.com/octopath_traveler_ii/818502b4bcf14f3ac05c37937483d9b1-86899.webm\" type=\"video/webm\"></video>&nbsp;<br>\r\nThe story takes place in Solistia, a land comprising an eastern and western continent divided by the sea.&nbsp;<br>\r\n<br>\r\nIt is a bustling era, wherein large vessels navigate busy sea routes and the power of steam gives birth to new technologies.&nbsp;<br>\r\n<br>\r\nSome people thrill to glamorous stars of the stage and industry, while others are brought to tears by war, plague, and poverty.&nbsp;<br>\r\n<br>\r\nIn this faraway realm, eight travelers hailing from different regions venture forth for their own reasons. Step into their shoes and explore the land as you see fit, using their unique talents to aid you along your journey.&nbsp;<br>\r\n<br>\r\nEmbark on an adventure all your own.&nbsp;<br>\r\n<br>\r\n<img src=\"https://items.gog.com/octopath_traveler_ii/0cccf2b7b367845752a9f9165ede53e8-2e-avif-a29f8.png\">&nbsp;<br>\r\n&nbsp;\r\n</p>\r\n<ul>\r\n\t<li>Begin your adventure as one of eight new travelers, each with their own origins, motivations, and unique skills.<video style=\"display:block;margin:auto;width:100%;\" autoplay=\"autoplay\" loop=\"\" muted=\"\" preload=\"auto\"><source src=\"https://items.gog.com/octopath_traveler_ii/835714ae43cd42c45bef7adf4bc70a4b-2174a.webm\" type=\"video/webm\"></video></li>\r\n\t<li>The series’ HD-2D graphics, a fusion of retro pixel art and 3DCG, have reached even greater heights.</li>\r\n\t<li>The story takes place in Solistia, where diverse cultures thrive from east to west and the industries of the new era flourish. You can sail the seas and explore every corner of a world that changes from day to night.</li>\r\n\t<li>Each traveler has a unique set of Path Actions they can use to battle townspeople, obtain items, take others along in their travels, and more. Where will you go? What will you do? Every path is yours to take.</li>\r\n\t<li>Familiar mechanics from the original game have been preserved, like the freedom to develop your travelers’ jobs and skills, as well as the Break and Boost system that made battles so exhilarating. New mechanics have also been added.</li>\r\n</ul>\r\n<p>\r\n<br>\r\n<img src=\"https://items.gog.com/octopath_traveler_ii/7c00e9b8dba9dee9a4deaf60eb29dcf6-2e-avif-7f1f0.png\">&nbsp;<br>\r\n<video style=\"display:block;margin:auto;width:100%;\" autoplay=\"autoplay\" loop=\"\" muted=\"\" preload=\"auto\"><source src=\"https://items.gog.com/octopath_traveler_ii/7ca549396ab700f2915d775edb1ffbe8-b1c22.webm\" type=\"video/webm\"></video>\r\n</p>\r\n\r\n<p>\r\n&nbsp;\r\n</p>\r\n<ul>\r\n\t<li>Toggle between day and night with the push of a button to transform towns and the people within them. Path Actions will also vary by the time of day, enabling you to further explore the world.<br>\r\n&nbsp;</li>\r\n</ul>\r\n<p>\r\n<video style=\"display:block;margin:auto;width:100%;\" autoplay=\"autoplay\" loop=\"\" muted=\"\" preload=\"auto\"><source src=\"https://items.gog.com/octopath_traveler_ii/5867799292c8e1119c0d4fa864dd9750-9da08.webm\" type=\"video/webm\"></video>\r\n</p>\r\n\r\n<p>\r\n&nbsp;\r\n</p>\r\n<ul>\r\n\t<li>A new type of tale starring two travelers who now walk the same path<br>\r\n&nbsp;</li>\r\n</ul>\r\n<p>\r\n<video style=\"display:block;margin:auto;width:100%;\" autoplay=\"autoplay\" loop=\"\" muted=\"\" preload=\"auto\"><source src=\"https://items.gog.com/octopath_traveler_ii/b9f74da9bb478d5d4cdd3be8c2584c84-2eb25.webm\" type=\"video/webm\"></video>\r\n</p>\r\n\r\n<p>\r\n&nbsp;\r\n</p>\r\n<ul>\r\n\t<li>Each traveler possesses a unique latent power, which can be used to turn the tide of battle.<br>\r\n&nbsp;</li>\r\n</ul>\r\n<p>\r\n<video style=\"display:block;margin:auto;width:100%;\" autoplay=\"autoplay\" loop=\"\" muted=\"\" preload=\"auto\"><source src=\"https://items.gog.com/octopath_traveler_ii/93c968f0cc1c8a6cabc39d4fa7397c54-573a1.webm\" type=\"video/webm\"></video>\r\n</p>\r\n\r\n<p>\r\n&nbsp;\r\n</p>\r\n<ul>\r\n\t<li>Board canoes to cross rivers or sail the sea on a large vessel to voyage to every corner of the realm.</li>\r\n</ul>",
+    "whats_cool_about_it": ""
+  },
+  "screenshots": [
+    {
+      "image_id": "ec1b9dc1e0994569e1c477a271a6aafa4365a1f90fde83c20ff5adf032a64012",
+      "formatter_template_url": "https://images-4.gog-statics.com/ec1b9dc1e0994569e1c477a271a6aafa4365a1f90fde83c20ff5adf032a64012_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/ec1b9dc1e0994569e1c477a271a6aafa4365a1f90fde83c20ff5adf032a64012_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/ec1b9dc1e0994569e1c477a271a6aafa4365a1f90fde83c20ff5adf032a64012_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/ec1b9dc1e0994569e1c477a271a6aafa4365a1f90fde83c20ff5adf032a64012_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/ec1b9dc1e0994569e1c477a271a6aafa4365a1f90fde83c20ff5adf032a64012_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/ec1b9dc1e0994569e1c477a271a6aafa4365a1f90fde83c20ff5adf032a64012_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/ec1b9dc1e0994569e1c477a271a6aafa4365a1f90fde83c20ff5adf032a64012_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "6bafaf891ce402eaa550e96d36b367f54fbeeec116ef0da7cd389ad3f44c8af2",
+      "formatter_template_url": "https://images-3.gog-statics.com/6bafaf891ce402eaa550e96d36b367f54fbeeec116ef0da7cd389ad3f44c8af2_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/6bafaf891ce402eaa550e96d36b367f54fbeeec116ef0da7cd389ad3f44c8af2_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/6bafaf891ce402eaa550e96d36b367f54fbeeec116ef0da7cd389ad3f44c8af2_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/6bafaf891ce402eaa550e96d36b367f54fbeeec116ef0da7cd389ad3f44c8af2_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/6bafaf891ce402eaa550e96d36b367f54fbeeec116ef0da7cd389ad3f44c8af2_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/6bafaf891ce402eaa550e96d36b367f54fbeeec116ef0da7cd389ad3f44c8af2_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/6bafaf891ce402eaa550e96d36b367f54fbeeec116ef0da7cd389ad3f44c8af2_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "e0ef0de08a441cbce1005b06551c5f4049e378a428c5982dcc270e2742a970f6",
+      "formatter_template_url": "https://images-2.gog-statics.com/e0ef0de08a441cbce1005b06551c5f4049e378a428c5982dcc270e2742a970f6_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/e0ef0de08a441cbce1005b06551c5f4049e378a428c5982dcc270e2742a970f6_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/e0ef0de08a441cbce1005b06551c5f4049e378a428c5982dcc270e2742a970f6_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/e0ef0de08a441cbce1005b06551c5f4049e378a428c5982dcc270e2742a970f6_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/e0ef0de08a441cbce1005b06551c5f4049e378a428c5982dcc270e2742a970f6_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/e0ef0de08a441cbce1005b06551c5f4049e378a428c5982dcc270e2742a970f6_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/e0ef0de08a441cbce1005b06551c5f4049e378a428c5982dcc270e2742a970f6_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "b91521448097d7fe63adaf2ed8da5c6624afffa469c953595bd80a3ed08d8570",
+      "formatter_template_url": "https://images-1.gog-statics.com/b91521448097d7fe63adaf2ed8da5c6624afffa469c953595bd80a3ed08d8570_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/b91521448097d7fe63adaf2ed8da5c6624afffa469c953595bd80a3ed08d8570_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/b91521448097d7fe63adaf2ed8da5c6624afffa469c953595bd80a3ed08d8570_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/b91521448097d7fe63adaf2ed8da5c6624afffa469c953595bd80a3ed08d8570_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/b91521448097d7fe63adaf2ed8da5c6624afffa469c953595bd80a3ed08d8570_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/b91521448097d7fe63adaf2ed8da5c6624afffa469c953595bd80a3ed08d8570_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/b91521448097d7fe63adaf2ed8da5c6624afffa469c953595bd80a3ed08d8570_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "47fc3fa7a2e31749ea3c4c787ce0d81e47abf53afde26f984f92ad569a78ff86",
+      "formatter_template_url": "https://images-3.gog-statics.com/47fc3fa7a2e31749ea3c4c787ce0d81e47abf53afde26f984f92ad569a78ff86_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/47fc3fa7a2e31749ea3c4c787ce0d81e47abf53afde26f984f92ad569a78ff86_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/47fc3fa7a2e31749ea3c4c787ce0d81e47abf53afde26f984f92ad569a78ff86_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/47fc3fa7a2e31749ea3c4c787ce0d81e47abf53afde26f984f92ad569a78ff86_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/47fc3fa7a2e31749ea3c4c787ce0d81e47abf53afde26f984f92ad569a78ff86_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/47fc3fa7a2e31749ea3c4c787ce0d81e47abf53afde26f984f92ad569a78ff86_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/47fc3fa7a2e31749ea3c4c787ce0d81e47abf53afde26f984f92ad569a78ff86_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "e5eef43290d0f3374108f86e5a9f432c60232063b2373560230ede1a9867cf61",
+      "formatter_template_url": "https://images-3.gog-statics.com/e5eef43290d0f3374108f86e5a9f432c60232063b2373560230ede1a9867cf61_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/e5eef43290d0f3374108f86e5a9f432c60232063b2373560230ede1a9867cf61_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/e5eef43290d0f3374108f86e5a9f432c60232063b2373560230ede1a9867cf61_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/e5eef43290d0f3374108f86e5a9f432c60232063b2373560230ede1a9867cf61_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/e5eef43290d0f3374108f86e5a9f432c60232063b2373560230ede1a9867cf61_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/e5eef43290d0f3374108f86e5a9f432c60232063b2373560230ede1a9867cf61_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/e5eef43290d0f3374108f86e5a9f432c60232063b2373560230ede1a9867cf61_ggvgl_2x.jpg"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "video_url": "https://www.youtube.com/embed/cSjAvcRBmqI?wmode=opaque&rel=0",
+      "thumbnail_url": "https://img.youtube.com/vi/cSjAvcRBmqI/hqdefault.jpg",
+      "provider": "youtube"
+    }
+  ],
+  "related_products": [],
+  "changelog": "<h4>1,0 GOG v1 changelog (8 October 2026):</h4><ul><li>Full compatibility with Windows 10 and 11.</li><li>Added support for modern controllers (including Sony DualSense / DualShock 4, Microsoft Xbox Series / Xbox One / Xbox 360, Nintendo Switch 2 Pro / Switch Pro, Logitech F, Amazon Luna) with optimal button binding, hotplugging and wireless mode.</li><li>Validated stability.</li></ul>"
+}

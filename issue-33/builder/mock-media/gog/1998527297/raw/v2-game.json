@@ -1,0 +1,810 @@
+{
+  "inDevelopment": {
+    "active": false
+  },
+  "copyrights": "© 2015 Bethesda Softworks LLC, a ZeniMax Media company. Bethesda, Bethesda Softworks, Bethesda Game Studios, ZeniMax and related logos are registered\ntrademarks or trademarks of ZeniMax Media Inc. in the U.S. and/or other countries. Fallout, Vault Boy, and related logos are registered trademarks or trademarks of\nBethesda Softworks LLC in the U.S. and/or other countries. All other trademarks or trade names are the property of their respective owners. All Rights Reserved.",
+  "isUsingDosBox": false,
+  "technologies": [],
+  "releaseStatus": "default",
+  "description": "<p class=\"module\">Fallout 4: Game of the Year Edition currently doesn't include the Next Gen update.</p>\n<br>\n<p class=\"module\">Please note: With GOG GALAXY you can skip updates you dislike by either disabling the auto-update option (for your whole library or per game) or by using the <a href=\"https://support.gog.com/hc/articles/4419630535057-The-rollback-feature-reverting-to-a-previous-version-of-the-game\">Rollback Feature</a> and choosing the game version that you want to have. If you're using Offline Installers, game updates are done manually and always up to you.</p>\n\n<br>\n\n<p><img src=\"https://items.gog.com/fallout_4/fallout4_reviewscore_graphic-09.jpg\" /></p>\n<br>\n<hr>\n<b>Fallout 4: Game of the Year Edition</b> includes the base game and all the following add-ons:\n<br>\n<br>\n<ul class=\"bb_ul\">\n<li><b>Far Harbor</b> - A new case from Valentine’s Detective Agency leads you on a search for a young woman and a secret colony of synths. Travel off the coast of Maine to the mysterious island of Far Harbor, where higher levels of radiation have created a more feral world.</li>\n<li><b>Automatron</b> - The mysterious Mechanist has unleashed a horde of evil robots into the Commonwealth, including the devious Robobrain. Hunt them down and harvest their parts to build and mod your own custom robot companions.</li>\n<li><b>Nuka-World</b> - Take a trip to Nuka-World, a vast amusement park now a lawless city of Raiders. Explore an all-new region with an open wasteland and park zones like Safari Adventure, Dry Rock Gulch, Kiddie Kingdom, and the Galactic Zone.</li>\n<li><b>Wasteland Workshop</b> - With the Wasteland Workshop, design and set cages to capture live creatures – from raiders to Deathclaws! Tame them or have them face off in battle, even against your fellow settlers.</li>\n<li><b>Contraptions Workshop</b> - Machines that sort! Machines that build! Machines that combine! With Fallout 4 Contraptions, use conveyer belts, scaffolding kits, track kits, even logic gates to construct crazy and complex gadgets to improve your Wasteland settlements.</li>\n<li><b>Vault-Tec Workshop</b> - Build a brighter future underground with the all-new Vault-Tec Workshop. Create a massive Vault and attract new Dwellers using pre-war industrial kits complete with retro-nostalgic furniture, lighting, and art.</li>\n</ul>\n<br>\n<hr>\nBethesda Game Studios, the award-winning creators of Fallout 3 and The Elder Scrolls V: Skyrim, welcome you to the world of Fallout 4 – their most ambitious game ever, and the next generation of open-world gaming.\n<br>\n\n<br>\nAs the sole survivor of Vault 111, you enter a world destroyed by nuclear war. Every second is a fight for survival, and every choice is yours. Only you can rebuild and determine the fate of the Wasteland. Welcome home.<h4>Key Features:</h4><ul class=\"bb_ul\"><li><b>Freedom and Liberty!</b>\n<br>\nDo whatever you want in a massive open world with hundreds of locations, characters, and quests. Join multiple factions vying for power or go it alone, the choices are all yours.\n<br>\n\n<br>\n</li><li><b>You’re S.P.E.C.I.A.L!</b>\n<br>\nBe whoever you want with the S.P.E.C.I.A.L. character system. From a Power Armored soldier to the charismatic smooth talker, you can choose from hundreds of Perks and develop your own playstyle.\n<br>\n \n<br>\n</li><li><b>Super Deluxe Pixels!</b>\n<br>\nAn all-new next generation graphics and lighting engine brings to life the world of Fallout like never before. From the blasted forests of the Commonwealth to the ruins of Boston, every location is packed with dynamic detail. \n<br>\n\n<br>\n</li><li><b>Violence and V.A.T.S.!</b>\n<br>\nIntense first or third person combat can also be slowed down with the new dynamic Vault-Tec Assisted Targeting System (V.A.T.S) that lets you choose your attacks and enjoy cinematic carnage.\n<br>\n\n<br>\n</li><li><b>Collect and Build!</b>\n<br>\nCollect, upgrade, and build thousands of items in the most advanced crafting system ever. Weapons, armor, chemicals, and food are just the beginning - you can even build and manage entire settlements.</li></ul>\n<br>\n<p class=\"module\">Please note that the DRM-Free version of Fallout 4 GOTY does not include the Creation Club feature. For a premium modding experience, we recommend  <a href=\"https://www.nexusmods.com/fallout4\">Nexus Mods</a>, which provides free access to tens of thousands of amazing modifications, and hundreds of curated <a href=\"https://next.nexusmods.com/fallout4/collections\">collections</a>.</p>",
+  "size": 32974,
+  "overview": "<p class=\"module\">Fallout 4: Game of the Year Edition currently doesn't include the Next Gen update.</p>\n<br>\n<p class=\"module\">Please note: With GOG GALAXY you can skip updates you dislike by either disabling the auto-update option (for your whole library or per game) or by using the <a href=\"https://support.gog.com/hc/articles/4419630535057-The-rollback-feature-reverting-to-a-previous-version-of-the-game\">Rollback Feature</a> and choosing the game version that you want to have. If you're using Offline Installers, game updates are done manually and always up to you.</p>\n\n<br>\n\n<p><img src=\"https://items.gog.com/fallout_4/fallout4_reviewscore_graphic-09.jpg\" /></p>\n<br>\n<hr>\n<b>Fallout 4: Game of the Year Edition</b> includes the base game and all the following add-ons:\n<br>\n<br>\n<ul class=\"bb_ul\">\n<li><b>Far Harbor</b> - A new case from Valentine’s Detective Agency leads you on a search for a young woman and a secret colony of synths. Travel off the coast of Maine to the mysterious island of Far Harbor, where higher levels of radiation have created a more feral world.</li>\n<li><b>Automatron</b> - The mysterious Mechanist has unleashed a horde of evil robots into the Commonwealth, including the devious Robobrain. Hunt them down and harvest their parts to build and mod your own custom robot companions.</li>\n<li><b>Nuka-World</b> - Take a trip to Nuka-World, a vast amusement park now a lawless city of Raiders. Explore an all-new region with an open wasteland and park zones like Safari Adventure, Dry Rock Gulch, Kiddie Kingdom, and the Galactic Zone.</li>\n<li><b>Wasteland Workshop</b> - With the Wasteland Workshop, design and set cages to capture live creatures – from raiders to Deathclaws! Tame them or have them face off in battle, even against your fellow settlers.</li>\n<li><b>Contraptions Workshop</b> - Machines that sort! Machines that build! Machines that combine! With Fallout 4 Contraptions, use conveyer belts, scaffolding kits, track kits, even logic gates to construct crazy and complex gadgets to improve your Wasteland settlements.</li>\n<li><b>Vault-Tec Workshop</b> - Build a brighter future underground with the all-new Vault-Tec Workshop. Create a massive Vault and attract new Dwellers using pre-war industrial kits complete with retro-nostalgic furniture, lighting, and art.</li>\n</ul>\n<br>\n<hr>\nBethesda Game Studios, the award-winning creators of Fallout 3 and The Elder Scrolls V: Skyrim, welcome you to the world of Fallout 4 – their most ambitious game ever, and the next generation of open-world gaming.\n<br>\n\n<br>\nAs the sole survivor of Vault 111, you enter a world destroyed by nuclear war. Every second is a fight for survival, and every choice is yours. Only you can rebuild and determine the fate of the Wasteland. Welcome home.<h4>Key Features:</h4><ul class=\"bb_ul\"><li><b>Freedom and Liberty!</b>\n<br>\nDo whatever you want in a massive open world with hundreds of locations, characters, and quests. Join multiple factions vying for power or go it alone, the choices are all yours.\n<br>\n\n<br>\n</li><li><b>You’re S.P.E.C.I.A.L!</b>\n<br>\nBe whoever you want with the S.P.E.C.I.A.L. character system. From a Power Armored soldier to the charismatic smooth talker, you can choose from hundreds of Perks and develop your own playstyle.\n<br>\n \n<br>\n</li><li><b>Super Deluxe Pixels!</b>\n<br>\nAn all-new next generation graphics and lighting engine brings to life the world of Fallout like never before. From the blasted forests of the Commonwealth to the ruins of Boston, every location is packed with dynamic detail. \n<br>\n\n<br>\n</li><li><b>Violence and V.A.T.S.!</b>\n<br>\nIntense first or third person combat can also be slowed down with the new dynamic Vault-Tec Assisted Targeting System (V.A.T.S) that lets you choose your attacks and enjoy cinematic carnage.\n<br>\n\n<br>\n</li><li><b>Collect and Build!</b>\n<br>\nCollect, upgrade, and build thousands of items in the most advanced crafting system ever. Weapons, armor, chemicals, and food are just the beginning - you can even build and manage entire settlements.</li></ul>\n<br>\n<p class=\"module\">Please note that the DRM-Free version of Fallout 4 GOTY does not include the Creation Club feature. For a premium modding experience, we recommend  <a href=\"https://www.nexusmods.com/fallout4\">Nexus Mods</a>, which provides free access to tens of thousands of amazing modifications, and hundreds of curated <a href=\"https://next.nexusmods.com/fallout4/collections\">collections</a>.</p>",
+  "featuresDescription": "",
+  "_links": {
+    "self": {
+      "href": "https://api.gog.com/v2/games/1998527297?locale=en-US"
+    },
+    "store": {
+      "href": "https://www.gog.com/en/game/fallout_4_game_of_the_year_edition"
+    },
+    "support": {
+      "href": "https://www.gog.com/support/fallout_4_game_of_the_year_edition"
+    },
+    "forum": {
+      "href": "https://www.gog.com/forum/fallout_series"
+    },
+    "icon": {
+      "href": "https://images.gog-statics.com/4f164c1659b7f85790abe8484cd4de6068778c2dc0d62a34b301b4185c0e89bf.png"
+    },
+    "iconSquare": {
+      "href": "https://images.gog-statics.com/811ae070fcf4c2dd6dc664579412f90bb3b67642c4e894dd40e34e5a4b8bc7de.png"
+    },
+    "logo": {
+      "href": "https://images.gog-statics.com/83b0412cca5c0652035aa500314a126bfa2e4611bba5a380cf753297a1ab1802.png"
+    },
+    "boxArtImage": {
+      "href": "https://images.gog-statics.com/634bb301339d0a687a034801434197f88ded87326fcbe66338e8a798ffc64ad4.jpg"
+    },
+    "backgroundImage": {
+      "href": "https://images.gog-statics.com/def5acd30727d40c48673d991fc828abf75a8d6400a790c51fe19f0f1b94ee2e.jpg"
+    },
+    "galaxyBackgroundImage": {
+      "href": "https://images.gog-statics.com/a617fe8e9f37d4f66f2fe34d00efae0d44646e2ad8696c84012e498756310ce4.jpg"
+    },
+    "isRequiredByGames": [
+      {
+        "href": "https://api.gog.com/v2/games/1408237434?locale=en-US"
+      }
+    ],
+    "isIncludedInGames": [
+      {
+        "href": "https://api.gog.com/v2/games/1604726955?locale=en-US",
+        "id": 1604726955,
+        "releaseStatus": "default",
+        "isSecret": true
+      },
+      {
+        "href": "https://api.gog.com/v2/games/1827514625?locale=en-US",
+        "id": 1827514625,
+        "releaseStatus": "default",
+        "isSecret": true
+      }
+    ],
+    "isModifiedByGames": [
+      {
+        "href": "https://api.gog.com/v2/games/1897848199?locale=en-US",
+        "id": 1897848199,
+        "releaseStatus": "default",
+        "isSecret": false,
+        "rule": "and"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/2096457918?locale=en-US",
+        "id": 2096457918,
+        "releaseStatus": "default",
+        "isSecret": false,
+        "rule": "and"
+      }
+    ]
+  },
+  "_embedded": {
+    "product": {
+      "isAvailableForSale": true,
+      "isVisibleInCatalog": true,
+      "isPreorder": false,
+      "isVisibleInAccount": true,
+      "id": 1998527297,
+      "title": "Fallout 4: Game of the Year Edition",
+      "isInstallable": true,
+      "globalReleaseDate": "2015-11-10T00:00:00+01:00",
+      "hasProductCard": true,
+      "gogReleaseDate": "2023-08-17T15:50:00+02:00",
+      "category": "GAME",
+      "hasPatrons": false,
+      "hasHowLongToBeatInformation": true,
+      "hasDreamlistStories": true,
+      "hasOpenCriticInformation": true,
+      "hasFaqInformation": true,
+      "isSecret": true,
+      "_links": {
+        "image": {
+          "href": "https://images.gog-statics.com/8b074a51347f0377d0a60ac241e8c5535d829540fe9c2e7ddf9277e4cc6d53d1_{formatter}.png",
+          "templated": true,
+          "formatters": [
+            "800",
+            "1600",
+            "glx_logo",
+            "glx_logo_2x",
+            "product_630",
+            "product_630_2x"
+          ]
+        },
+        "checkout": {
+          "href": "https://www.gog.com/en/checkout/manual/1998527297"
+        },
+        "prices": {
+          "href": "https://api.gog.com/products/1998527297/prices?countryCode={country}",
+          "templated": true
+        }
+      }
+    },
+    "productType": "GAME",
+    "localizations": [
+      {
+        "_embedded": {
+          "language": {
+            "code": "br",
+            "name": "Portuguese (Brazilian)"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "de",
+            "name": "German"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "de",
+            "name": "German"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "es",
+            "name": "Spanish"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "es",
+            "name": "Spanish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "fr",
+            "name": "French"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "fr",
+            "name": "French"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "it",
+            "name": "Italian"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "it",
+            "name": "Italian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "pl",
+            "name": "Polish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "ru",
+            "name": "Russian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      }
+    ],
+    "videos": [
+      {
+        "provider": "youtube",
+        "videoId": "EgimUJoz2Zk",
+        "thumbnailId": "EgimUJoz2Zk",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/EgimUJoz2Zk?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/EgimUJoz2Zk/hqdefault.jpg"
+          }
+        }
+      }
+    ],
+    "bonuses": [],
+    "screenshots": [
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/7d890f4fd6cae24928c39263d6cc1be1d98f033d97a2bcbbabd8a27257a1a1cc_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/fb681f9ec219169674a65f1d59e2e95323840dec14bafb791b1802565b21ce2e_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/13e6b550e16944ad923c38f78afdac27371f5ead8c74960da8ca8ecc0013ecc2_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/74a643bd9078760178b5abd58764d74875165d18a3dbf43d1cc01d81a8c38c9a_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/fa3f573db170679b3f572135afa15d204bd454d7cc4e19db12fcc7a199cd7107_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/9f9b21e69addf88b99bd9dd8ac6c1546cf0b1f4c42094145b1fb364248d2029a_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/cc63089464cd54b9cbf883cca5f2554cba178a588037f5d1e41a08c3e6c9cde5_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/df0286f619b32b743d866613082d699a5f8156676deb5d4b168a3370b5b2e534_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/f11b2773c16dcf16eb5db4c6fc152a02fe6e4e4a2726c7eeeadd54191f1fbd04_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/de5b92e045f86bb3f5f9a2c5cb24e9c58ebe63bcbae4bfac46353431b87c0b8d_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/09e8e59ff909c5436a64f2609f0b7b9385449dac762ae3aa0fb56c9df56923a3_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/1b9d718890120f3493dcd8f3569312b1475e6001e609aec582357377315665c2_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/5157f66091a9a910bdf8b9ad7b94084236d04d560c7077fb1a8e07c347eddc4d_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/2a14826678b5466ac7ccf57756c22d3b0847fbc77e1a0282a4aec13f3c3c3fda_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/076cd11e6858e18e0059ff608fa179e76fe8144a2d731784db2e315585fec7ec_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/3cd6b6e4b0c1425c325adc4fc715694cd169a986fc5bebaf6033210b18718e87_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/b55f08f10bc05172b1051dd49038e2947a946cb1de129fe1c6d248af3092c1dd_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/e9d9242779d0c5f86fdb3c29ab626860bafdd510a74be1c23c9af7ac74f0e139_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/7ef103025cdd6bf795db2082bffe105d4b84b2032976db4357ae4a05da0222b2_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/04b82cd3826fa573c5deef88db29172985dfbccd606a0f2f977de4222d278ff1_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/68764afe439913c9e241ae400ab194f34a5048579c33b63551f5e1fc2097c802_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      }
+    ],
+    "publisher": {
+      "name": "Bethesda Softworks LLC",
+      "searchIndex": "bethesda-softworks-llc"
+    },
+    "publishers": [
+      {
+        "name": "Bethesda Softworks LLC",
+        "searchIndex": "bethesda-softworks-llc"
+      }
+    ],
+    "developers": [
+      {
+        "name": "Bethesda Game Studios",
+        "searchIndex": "bethesda-game-studios"
+      }
+    ],
+    "supportedOperatingSystems": [
+      {
+        "operatingSystem": {
+          "name": "windows",
+          "versions": "Windows"
+        },
+        "systemRequirements": [
+          {
+            "type": "minimum",
+            "description": "",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Windows 10 64-bit"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Intel Core i5-2300 2.8 GHz/AMD Phenom II X4 945 3.0 GHz or equivalent"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "8 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "NVIDIA GTX 550 Ti 2GB/AMD Radeon HD 7870 2GB or equivalent"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "35 GB available space"
+              }
+            ]
+          },
+          {
+            "type": "recommended",
+            "description": "",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Windows 10 64-bit"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Intel Core i7 4790 3.6 GHz/AMD FX-9590 4.7 GHz or equivalent"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "8 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "NVIDIA GTX 780 3GB/AMD Radeon R9 290X 4GB or equivalent"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": 57,
+        "name": "Role-playing",
+        "level": 1,
+        "slug": "rpg"
+      },
+      {
+        "id": 64,
+        "name": "Action",
+        "level": 2,
+        "slug": "action"
+      },
+      {
+        "id": 123,
+        "name": "Open World",
+        "level": 3,
+        "slug": "open-world"
+      }
+    ],
+    "properties": [
+      {
+        "name": "Action",
+        "slug": "action"
+      },
+      {
+        "name": "Story Rich",
+        "slug": "story-rich"
+      },
+      {
+        "name": "Atmospheric",
+        "slug": "atmospheric"
+      },
+      {
+        "name": "Role-playing",
+        "slug": "role-playing"
+      },
+      {
+        "name": "Exploration",
+        "slug": "exploration"
+      },
+      {
+        "name": "Sci-fi",
+        "slug": "sci-fi"
+      },
+      {
+        "name": "First-Person",
+        "slug": "first-person"
+      },
+      {
+        "name": "Great Soundtrack",
+        "slug": "great-soundtrack"
+      },
+      {
+        "name": "Third Person",
+        "slug": "third-person"
+      },
+      {
+        "name": "Open World",
+        "slug": "open-world"
+      },
+      {
+        "name": "Sandbox",
+        "slug": "sandbox"
+      },
+      {
+        "name": "Survival",
+        "slug": "survival"
+      },
+      {
+        "name": "FPS",
+        "slug": "fps"
+      },
+      {
+        "name": "Post-apocalyptic",
+        "slug": "post-apocalyptic"
+      },
+      {
+        "name": "GeForce NOW",
+        "slug": "geforce-now"
+      }
+    ],
+    "esrbRating": {
+      "category": {
+        "name": "Mature 17+",
+        "id": 18
+      },
+      "contentDescriptors": [
+        {
+          "descriptor": "Intense Violence",
+          "id": 26
+        },
+        {
+          "descriptor": "Blood and Gore",
+          "id": 31
+        },
+        {
+          "descriptor": "Strong Language",
+          "id": 46
+        },
+        {
+          "descriptor": "Use of Drugs",
+          "id": 56
+        }
+      ],
+      "ageRating": 17
+    },
+    "pegiRating": {
+      "ageRating": 18,
+      "contentDescriptors": [
+        {
+          "descriptor": "Bad Language"
+        },
+        {
+          "descriptor": "Violence"
+        }
+      ]
+    },
+    "gogRating": {
+      "ageRating": 18
+    },
+    "features": [
+      {
+        "name": "Achievements",
+        "id": "achievements"
+      },
+      {
+        "name": "Cloud saves",
+        "id": "cloud_saves"
+      },
+      {
+        "name": "Controller support",
+        "id": "controller_support"
+      },
+      {
+        "name": "Overlay",
+        "id": "overlay"
+      },
+      {
+        "name": "Single-player",
+        "id": "single"
+      }
+    ],
+    "editions": [],
+    "globalWishlist": {
+      "globalWishlistId": "51152851410782109"
+    }
+  }
+}

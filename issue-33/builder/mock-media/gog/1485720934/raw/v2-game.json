@@ -1,0 +1,856 @@
+{
+  "inDevelopment": {
+    "active": false
+  },
+  "copyrights": "© 2025 Warhorse Studios s.r.o. Published by Deep Silver. Deep Silver is a division of PLAION. Deep Silver and Plaion and their respective logos are trademarks of Plaion GmbH, Embracer Platz 1, 6604 Hoefen, Austria. Warhorse and Kingdom Come: Deliverance are registered trademarks of Warhorse Studios s.r.o. Portions of this software are included under license © 2019-2025 Crytek GmbH. All rights reserved. Crytek, Cryengine and their respective logos are trademarks of Crytek GmbH. All other trademarks, logos and copyrights are property of their respective owners. All rights reserved.",
+  "isUsingDosBox": false,
+  "technologies": [],
+  "releaseStatus": "default",
+  "description": "\nLive a life medieval with the unforgettable RPG experience of Kingdom Come: Deliverance II. Immerse yourself in a thrilling adventure - through the eyes of Henry - as you embark on a quest of epic proportions.<br>\n<br>\n<b>The Royal Edition</b> includes the base game, all the exciting story DLC and additional expansion sets to make your Middle Ages journey truly unforgettable.<br>\n<br>\n<b>Kingdom Come: Deliverance II Royal Edition</b> contains:\n<ul>\n<li><a href=\"https://www.gog.com/game/kingdom_come_deliverance_ii_gallant_huntsmans_kit\">Gallant Huntsman’s Kit</a></li>\n<li><a href=\"https://www.gog.com/game/kingdom_come_deliverance_ii_shields_of_seasons_passing\">Shields of Seasons Passing</a></li>\n<li><a href=\"https://www.gog.com/game/kingdom_come_deliverance_ii_the_lions_crest\">The Lion’s Crest</a></li>\n<li><a href=\"https://www.gog.com/game/kingdom_come_deliverance_ii_brushes_with_death\">Brushes with Death</a></li>\n<li><a href=\"https://www.gog.com/game/kingdom_come_deliverance_ii_legacy_of_the_forge\">Legacy of the Forge</a></li>\n<li><a href=\"https://www.gog.com/game/kingdom_come_deliverance_ii_mysteria_ecclesiae\">Mysteria Ecclesiae</a></li>\n</ul>\n<br>\n<p class=\"module\">PLAION’s Player Account system Prism Ray Online Services (“PROS”) is not implemented in the GOG version of Kingdom Come: Deliverance II. As such, any bonus content that relies on PROS to unlock will not be available in the GOG version.</p>",
+  "size": 0,
+  "overview": "\nLive a life medieval with the unforgettable RPG experience of Kingdom Come: Deliverance II. Immerse yourself in a thrilling adventure - through the eyes of Henry - as you embark on a quest of epic proportions.<br>\n<br>\n<b>The Royal Edition</b> includes the base game, all the exciting story DLC and additional expansion sets to make your Middle Ages journey truly unforgettable.<br>\n<br>\n<b>Kingdom Come: Deliverance II Royal Edition</b> contains:\n<ul>\n<li><a href=\"https://www.gog.com/game/kingdom_come_deliverance_ii_gallant_huntsmans_kit\">Gallant Huntsman’s Kit</a></li>\n<li><a href=\"https://www.gog.com/game/kingdom_come_deliverance_ii_shields_of_seasons_passing\">Shields of Seasons Passing</a></li>\n<li><a href=\"https://www.gog.com/game/kingdom_come_deliverance_ii_the_lions_crest\">The Lion’s Crest</a></li>\n<li><a href=\"https://www.gog.com/game/kingdom_come_deliverance_ii_brushes_with_death\">Brushes with Death</a></li>\n<li><a href=\"https://www.gog.com/game/kingdom_come_deliverance_ii_legacy_of_the_forge\">Legacy of the Forge</a></li>\n<li><a href=\"https://www.gog.com/game/kingdom_come_deliverance_ii_mysteria_ecclesiae\">Mysteria Ecclesiae</a></li>\n</ul>\n<br>\n<p class=\"module\">PLAION’s Player Account system Prism Ray Online Services (“PROS”) is not implemented in the GOG version of Kingdom Come: Deliverance II. As such, any bonus content that relies on PROS to unlock will not be available in the GOG version.</p>",
+  "featuresDescription": "",
+  "_links": {
+    "self": {
+      "href": "https://api.gog.com/v2/games/1485720934?locale=en-US"
+    },
+    "store": {
+      "href": "https://www.gog.com/en/game/kingdom_come_deliverance_ii_royal_edition"
+    },
+    "support": {
+      "href": "https://www.gog.com/support/kingdom_come_deliverance_ii_royal_edition"
+    },
+    "forum": {
+      "href": "https://www.gog.com/forum/kingdom_come_deliverance_ii"
+    },
+    "icon": {
+      "href": "https://images.gog-statics.com/29aa3744ca03bd9ee530022b3c27ba1b54fd55b8410039d7f09dc8647cc0830e.png"
+    },
+    "iconSquare": {
+      "href": "https://images.gog-statics.com/98089587cbd7bbc0f7cf2898e42195ae3fb2971a3715b8102043acc66190620a.png"
+    },
+    "logo": {
+      "href": "https://images.gog-statics.com/e6448427222c7e63bf376518b9262773ac7187d5e41ad91c3389f3df7245c964.png"
+    },
+    "boxArtImage": {
+      "href": "https://images.gog-statics.com/8b8b632cdfd9ab96c673ba9691043024372385eda1639b8dd33e4a529b62f1d8.jpg"
+    },
+    "backgroundImage": {
+      "href": "https://images.gog-statics.com/b512f61f53e736018039cd207a17025f7e9b07cc773b7ebfebdc32d99b4d2299.jpg"
+    },
+    "galaxyBackgroundImage": {
+      "href": "https://images.gog-statics.com/97a6101969f6f44ad52f2f57a60a8fe373e65e4536933d5b346d77b8a175b143.jpg"
+    },
+    "includesGames": [
+      {
+        "href": "https://api.gog.com/v2/games/1223179941?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/1248083010?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/1340091827?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/1427462703?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/1485865958?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/1576730773?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/1712194210?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/1741646252?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/1774073357?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/1816578202?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/1893634777?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/2057803684?locale=en-US"
+      }
+    ],
+    "isIncludedInGames": [
+      {
+        "href": "https://api.gog.com/v2/games/1419973910?locale=en-US",
+        "id": 1419973910,
+        "releaseStatus": "default",
+        "isSecret": true
+      }
+    ]
+  },
+  "_embedded": {
+    "product": {
+      "isAvailableForSale": true,
+      "isVisibleInCatalog": true,
+      "isPreorder": false,
+      "isVisibleInAccount": true,
+      "id": 1485720934,
+      "title": "Kingdom Come: Deliverance II Royal Edition",
+      "isInstallable": true,
+      "globalReleaseDate": "2025-02-04T00:00:00+01:00",
+      "hasProductCard": true,
+      "gogReleaseDate": "2025-03-28T14:50:00+01:00",
+      "category": "PACK",
+      "hasPatrons": false,
+      "hasHowLongToBeatInformation": true,
+      "hasDreamlistStories": true,
+      "hasOpenCriticInformation": true,
+      "hasFaqInformation": true,
+      "isSecret": false,
+      "_links": {
+        "image": {
+          "href": "https://images.gog-statics.com/326029a858e0e9add303ed2844ec5c460656e62fe4d70cf664868d46477d4f4c_{formatter}.png",
+          "templated": true,
+          "formatters": [
+            "800",
+            "1600",
+            "glx_logo",
+            "glx_logo_2x",
+            "product_630",
+            "product_630_2x"
+          ]
+        },
+        "checkout": {
+          "href": "https://www.gog.com/en/checkout/manual/1485720934"
+        },
+        "prices": {
+          "href": "https://api.gog.com/products/1485720934/prices?countryCode={country}",
+          "templated": true
+        }
+      }
+    },
+    "productType": "PACK",
+    "localizations": [
+      {
+        "_embedded": {
+          "language": {
+            "code": "br",
+            "name": "Portuguese (Brazilian)"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "cn",
+            "name": "Chinese Simplified"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "cz",
+            "name": "Czech"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "cz",
+            "name": "Czech"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "de",
+            "name": "German"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "de",
+            "name": "German"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "es",
+            "name": "Spanish"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "es",
+            "name": "Spanish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "fr",
+            "name": "French"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "fr",
+            "name": "French"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "it",
+            "name": "Italian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "jp",
+            "name": "Japanese"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "jp",
+            "name": "Japanese"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "ko",
+            "name": "Korean"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "pl",
+            "name": "Polish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "ru",
+            "name": "Russian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "tr",
+            "name": "Turkish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "uk",
+            "name": "Ukrainian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "zh",
+            "name": "Chinese Traditional"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      }
+    ],
+    "videos": [
+      {
+        "provider": "youtube",
+        "videoId": "Fm5dvk2BkcQ",
+        "thumbnailId": "Fm5dvk2BkcQ",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/Fm5dvk2BkcQ?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/Fm5dvk2BkcQ/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "CjXj3zQoRtU",
+        "thumbnailId": "CjXj3zQoRtU",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/CjXj3zQoRtU?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/CjXj3zQoRtU/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "0AJtNECnTeM",
+        "thumbnailId": "0AJtNECnTeM",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/0AJtNECnTeM?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/0AJtNECnTeM/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "xvUjAW-4FQc",
+        "thumbnailId": "xvUjAW-4FQc",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/xvUjAW-4FQc?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/xvUjAW-4FQc/hqdefault.jpg"
+          }
+        }
+      }
+    ],
+    "bonuses": [],
+    "screenshots": [
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/e9a8457099d4ae8109835ae3aef947e7c94558ab84a17fb5fedf4bf6a63a708b_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/ba82dec4085b8912c751dcd0c6e6b3373e4394604b35278c112f4239eaded822_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/48372fdc3a6982fbd9bb1f0aba4216ef2f9cac831031f0cb25be98644446059f_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/e29847188050043f17e8e6d4f05c8488a3e36b697975818d15f8f217d6b64cc6_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/c78fcdd4ec480aaf6a92baa0642ece3efd17523c6e53c8f95d545e16462f0352_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/6bebfde34ade28a2e3079a8e0a95bcf946b77883a3d42a1fd49073f59c0d7381_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/3b32fb86da767d42b82c39542278a0e8e1373f07a5179c030b2062031228368a_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/e28363b5ae716e7ac4a4d9746882a2a220282a9938773ab082d57fdeb43821c5_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/2023b1f863fd2e939f23b352fe2a1941a77f5fdd0dbccb92f1459a41bed7abe4_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/537ea186282d35fe7cf9bc40860d316cf022047cd1557792305834eed906dae5_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/1f55407045d438acfba5459e52f9c414086a2bf3e30b37cb38fcdca2bbca1f62_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/48bd1afc24024b0034bf1f5d58aaac1fbd2cfe6e9d6648739e1318599952435d_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      }
+    ],
+    "publisher": {
+      "name": "Deep Silver",
+      "searchIndex": "deep-silver"
+    },
+    "publishers": [
+      {
+        "name": "Deep Silver",
+        "searchIndex": "deep-silver"
+      }
+    ],
+    "developers": [
+      {
+        "name": "Warhorse Studios",
+        "searchIndex": "warhorse-studios"
+      }
+    ],
+    "supportedOperatingSystems": [
+      {
+        "operatingSystem": {
+          "name": "windows",
+          "versions": "Windows"
+        },
+        "systemRequirements": [
+          {
+            "type": "minimum",
+            "description": "",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Windows 10 64-bit (or newer)"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Intel Core i5-8400, AMD Ryzen 5 2600"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "16 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "NVIDIA GeForce GTX 1060 (6GB), AMD Radeon RX 580"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "100 GB available space"
+              }
+            ]
+          },
+          {
+            "type": "recommended",
+            "description": "",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Windows 10 64-bit (or newer)"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Intel Core i7-13700K, AMD Ryzen 7 7800X3D"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "32 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "NVIDIA GeForce RTX 4070, AMD Radeon RX 7800 XT"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "100 GB available space"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": 74,
+        "name": "Historical",
+        "level": 3,
+        "slug": "historical"
+      },
+      {
+        "id": 87,
+        "name": "Adventure",
+        "level": 1,
+        "slug": "adventure"
+      },
+      {
+        "id": 97,
+        "name": "Role-playing",
+        "level": 2,
+        "slug": "rpg"
+      }
+    ],
+    "properties": [
+      {
+        "name": "Adventure",
+        "slug": "adventure"
+      },
+      {
+        "name": "Story Rich",
+        "slug": "story-rich"
+      },
+      {
+        "name": "Atmospheric",
+        "slug": "atmospheric"
+      },
+      {
+        "name": "Role-playing",
+        "slug": "role-playing"
+      },
+      {
+        "name": "Exploration",
+        "slug": "exploration"
+      },
+      {
+        "name": "First-Person",
+        "slug": "first-person"
+      },
+      {
+        "name": "Choices Matter",
+        "slug": "choices-matter"
+      },
+      {
+        "name": "Open World",
+        "slug": "open-world"
+      },
+      {
+        "name": "Historical",
+        "slug": "historical"
+      },
+      {
+        "name": "Medieval",
+        "slug": "medieval"
+      },
+      {
+        "name": "Crafting",
+        "slug": "crafting"
+      },
+      {
+        "name": "Realistic",
+        "slug": "realistic"
+      }
+    ],
+    "esrbRating": {
+      "category": {
+        "name": "Mature 17+",
+        "id": 18
+      },
+      "contentDescriptors": [
+        {
+          "descriptor": "Intense Violence",
+          "id": 26
+        },
+        {
+          "descriptor": "Blood and Gore",
+          "id": 31
+        },
+        {
+          "descriptor": "Partial Nudity",
+          "id": 37
+        },
+        {
+          "descriptor": "Sexual Content",
+          "id": 41
+        },
+        {
+          "descriptor": "Strong Language",
+          "id": 46
+        },
+        {
+          "descriptor": "Use of Alcohol",
+          "id": 54
+        },
+        {
+          "descriptor": "Interactive Elements: In-Game Purchases",
+          "id": 473
+        }
+      ],
+      "ageRating": 17
+    },
+    "pegiRating": {
+      "ageRating": 18,
+      "contentDescriptors": [
+        {
+          "descriptor": "Bad Language"
+        },
+        {
+          "descriptor": "Drugs"
+        },
+        {
+          "descriptor": "Violence"
+        },
+        {
+          "descriptor": "In-Game Purchases"
+        }
+      ]
+    },
+    "uskRating": {
+      "ageRating": 18,
+      "category": {
+        "name": "Not approved for young persons aged under 18"
+      }
+    },
+    "features": [
+      {
+        "name": "Achievements",
+        "id": "achievements"
+      },
+      {
+        "name": "Controller support",
+        "id": "controller_support"
+      },
+      {
+        "name": "Single-player",
+        "id": "single"
+      }
+    ],
+    "editions": [
+      {
+        "id": 1076704248,
+        "name": "Standard Edition",
+        "bonuses": [],
+        "hasProductCard": true,
+        "_links": {
+          "self": {
+            "href": "https://www.gog.com/en/game/kingdom_come_deliverance_ii"
+          },
+          "prices": {
+            "href": "https://api.gog.com/products/1076704248/prices?countryCode={country}",
+            "templated": true
+          }
+        }
+      },
+      {
+        "id": 1485720934,
+        "name": "Royal Edition",
+        "bonuses": [],
+        "hasProductCard": true,
+        "_links": {
+          "self": {
+            "href": "https://www.gog.com/en/game/kingdom_come_deliverance_ii_royal_edition"
+          },
+          "prices": {
+            "href": "https://api.gog.com/products/1485720934/prices?countryCode={country}",
+            "templated": true
+          }
+        }
+      }
+    ]
+  }
+}

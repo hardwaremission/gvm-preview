@@ -1,0 +1,994 @@
+{
+  "inDevelopment": {
+    "active": false
+  },
+  "copyrights": "©2016 Larian Studios. All rights reserved. Divinity, Divinity: Original Sin and Larian are registered trademarks of Larian Studios Games Ltd.",
+  "isUsingDosBox": false,
+  "technologies": [],
+  "releaseStatus": "default",
+  "description": "\n\nThe eagerly anticipated sequel to the award-winning RPG. Gather your party. Master deep, tactical combat. Join up to 3 other players - but know that only one of you will have the chance to become a God.<br>\n<img src=\"https://items.gog.com/dos2/new/B.png\" style=\"margin: 5px 10px 5px 0px; width: 600px\"><br><br>\nThe Divine is dead. The Void approaches. And the powers lying dormant within you are soon to awaken. The battle for Divinity has begun. Choose wisely and trust sparingly; darkness lurks within every heart.\n<br><br>\n<img src=\"https://items.gog.com/dos2/new/en/SteamGif-Titlev3_2_GyP-(ENG).gif\" style=\"margin: 5px 10px 5px 0px; width: 600px\">\n<h3>Who will you be?</h3>\nA flesh-eating Elf, an Imperial Lizard or an Undead, risen from the grave? Discover how the world reacts differently to who - or what - you are.\n<br><br>\n<h3>It’s time for a new Divinity!</h3>\nGather your party and develop relationships with your companions. Blast your opponents in deep, tactical, turn-based combat. Use the environment as a weapon, use height to your advantage, and manipulate the elements themselves to seal your victory.\n<h3>Ascend as the god that Rivellon so desperately needs.</h3>\nExplore the vast and layered world of Rivellon alone or in a party of up to 4 players in drop-in/drop-out cooperative play. Go anywhere, unleash your imagination, and explore endless ways to interact with the world. Beyond Rivellon, there’s more to explore in the brand-new PvP and Game Master modes.\n<img src=\"https://items.gog.com/dos2/new/en/SteamGif-Titlev3_1_BecomeDivine(ENG).gif\" style=\"margin: 5px 10px 5px 0px; width: 600px\">\n<img src=\"https://items.gog.com/separator.jpg\" style=\"margin: 5px 0px 5px 0px; width: 600px\">\n<br><br>\n<i>“One of the most captivating role-playing games ever made”</i><br>\n<b>10/10</b> – <a href=\"https://www.gamespot.com/reviews/divinity-original-sin-2-review/1900-6416769/\">GameSpot</a>\n<br><br>\n<i>“Larian's epic sequel is one of the best RPGs of the decade.”</i><br>\n<b>9.6/10</b> – <a href=\"http://www.ign.com/articles/2017/09/21/divinity-original-sin-2-review\">IGN</a>\n<br><br>\n<i>“One of the greatest PC RPGs of all time”</i><br>\n<b>9.75/10</b> – <a href=\"http://www.gameinformer.com/games/divinity_original_sin_2/b/pc/archive/2017/09/18/a-godly-ascension.aspx\">Game Informer</a><br>\n<img src=\"https://items.gog.com/separator.jpg\" style=\"margin: 5px 0px 5px 0px; width: 600px\">\n<br>\n<ul><li><p style=\"text-align:justify; font-size:13px; padding-bottom: 0.5px;\"><b>Choose your race and origin.</b> Choose from 6 unique origin characters with their own backgrounds and quests, or create your own as a Human, Lizard, Elf, Dwarf, or Undead. All choices have consequences.</p></li><li><p style=\"text-align:justify; font-size:13px; padding-bottom: 0.5px;\"><b>Unlimited freedom to explore and experiment.</b> Go anywhere, talk to anyone, and interact with everything! Kill any NPC without sacrificing your progress, and speak to every animal. Even ghosts might be hiding a secret or two…</p></li><li><p style=\"text-align:justify; font-size:13px; padding-bottom: 0.5px;\"><b>The next generation of turn-based combat.</b> Blast your opponents with elemental combinations. Use height to your advantage. Master over 200 skills in 12 skill schools. But beware - the game’s AI 2.0 is our most devious invention to date.</p></li><li><p style=\"text-align:justify; font-size:13px; padding-bottom: 0.5px;\"><b>Up to 4-player online and split-screen multiplayer.</b> Play with your friends online or in local split-screen with full controller support.</p></li><li><p style=\"text-align:justify; font-size:13px; padding-bottom: 0.5px;\"><b>Game Master Mode</b>: Take your adventures to the next level and craft your own stories with the Game Master Mode.</p></li></ul>",
+  "size": 48584,
+  "overview": "\n\nThe eagerly anticipated sequel to the award-winning RPG. Gather your party. Master deep, tactical combat. Join up to 3 other players - but know that only one of you will have the chance to become a God.<br>\n<img src=\"https://items.gog.com/dos2/new/B.png\" style=\"margin: 5px 10px 5px 0px; width: 600px\"><br><br>\nThe Divine is dead. The Void approaches. And the powers lying dormant within you are soon to awaken. The battle for Divinity has begun. Choose wisely and trust sparingly; darkness lurks within every heart.\n<br><br>\n<img src=\"https://items.gog.com/dos2/new/en/SteamGif-Titlev3_2_GyP-(ENG).gif\" style=\"margin: 5px 10px 5px 0px; width: 600px\">\n<h3>Who will you be?</h3>\nA flesh-eating Elf, an Imperial Lizard or an Undead, risen from the grave? Discover how the world reacts differently to who - or what - you are.\n<br><br>\n<h3>It’s time for a new Divinity!</h3>\nGather your party and develop relationships with your companions. Blast your opponents in deep, tactical, turn-based combat. Use the environment as a weapon, use height to your advantage, and manipulate the elements themselves to seal your victory.\n<h3>Ascend as the god that Rivellon so desperately needs.</h3>\nExplore the vast and layered world of Rivellon alone or in a party of up to 4 players in drop-in/drop-out cooperative play. Go anywhere, unleash your imagination, and explore endless ways to interact with the world. Beyond Rivellon, there’s more to explore in the brand-new PvP and Game Master modes.\n<img src=\"https://items.gog.com/dos2/new/en/SteamGif-Titlev3_1_BecomeDivine(ENG).gif\" style=\"margin: 5px 10px 5px 0px; width: 600px\">\n<img src=\"https://items.gog.com/separator.jpg\" style=\"margin: 5px 0px 5px 0px; width: 600px\">\n<br><br>\n<i>“One of the most captivating role-playing games ever made”</i><br>\n<b>10/10</b> – <a href=\"https://www.gamespot.com/reviews/divinity-original-sin-2-review/1900-6416769/\">GameSpot</a>\n<br><br>\n<i>“Larian's epic sequel is one of the best RPGs of the decade.”</i><br>\n<b>9.6/10</b> – <a href=\"http://www.ign.com/articles/2017/09/21/divinity-original-sin-2-review\">IGN</a>\n<br><br>\n<i>“One of the greatest PC RPGs of all time”</i><br>\n<b>9.75/10</b> – <a href=\"http://www.gameinformer.com/games/divinity_original_sin_2/b/pc/archive/2017/09/18/a-godly-ascension.aspx\">Game Informer</a><br>\n<img src=\"https://items.gog.com/separator.jpg\" style=\"margin: 5px 0px 5px 0px; width: 600px\">\n<br>\n<ul><li><p style=\"text-align:justify; font-size:13px; padding-bottom: 0.5px;\"><b>Choose your race and origin.</b> Choose from 6 unique origin characters with their own backgrounds and quests, or create your own as a Human, Lizard, Elf, Dwarf, or Undead. All choices have consequences.</p></li><li><p style=\"text-align:justify; font-size:13px; padding-bottom: 0.5px;\"><b>Unlimited freedom to explore and experiment.</b> Go anywhere, talk to anyone, and interact with everything! Kill any NPC without sacrificing your progress, and speak to every animal. Even ghosts might be hiding a secret or two…</p></li><li><p style=\"text-align:justify; font-size:13px; padding-bottom: 0.5px;\"><b>The next generation of turn-based combat.</b> Blast your opponents with elemental combinations. Use height to your advantage. Master over 200 skills in 12 skill schools. But beware - the game’s AI 2.0 is our most devious invention to date.</p></li><li><p style=\"text-align:justify; font-size:13px; padding-bottom: 0.5px;\"><b>Up to 4-player online and split-screen multiplayer.</b> Play with your friends online or in local split-screen with full controller support.</p></li><li><p style=\"text-align:justify; font-size:13px; padding-bottom: 0.5px;\"><b>Game Master Mode</b>: Take your adventures to the next level and craft your own stories with the Game Master Mode.</p></li></ul>",
+  "featuresDescription": "",
+  "_links": {
+    "self": {
+      "href": "https://api.gog.com/v2/games/1584823040?locale=en-US"
+    },
+    "store": {
+      "href": "https://www.gog.com/en/game/divinity_original_sin_2"
+    },
+    "support": {
+      "href": "https://www.gog.com/support/divinity_original_sin_2"
+    },
+    "forum": {
+      "href": "https://www.gog.com/forum/divinity_original_sin_2"
+    },
+    "icon": {
+      "href": "https://images.gog-statics.com/ff7dfc7949e6819604aeb1d8c12bf15ae18d3d1642030c13fc3e21004c87fef9.png"
+    },
+    "iconSquare": {
+      "href": "https://images.gog-statics.com/74a22463f11e13bb2e9b8c0de1ee746332bf5db99aab1d3f48047845a963fa71.png"
+    },
+    "logo": {
+      "href": "https://images.gog-statics.com/a12253819426d17583f6d2afd23bcbfb7febdd5ee2f9e4c43c49fcb7c5c43e0c.png"
+    },
+    "boxArtImage": {
+      "href": "https://images.gog-statics.com/67f47fd304abe5ad7bd7f4a4f624037d3b7d96c4da9006eaf767aeb01dd14a75.jpg"
+    },
+    "backgroundImage": {
+      "href": "https://images.gog-statics.com/1d6297ef8372d921b5e7f3a10174f2d2260a9263682f6e4c56120a55071c1d49.jpg"
+    },
+    "galaxyBackgroundImage": {
+      "href": "https://images.gog-statics.com/ffd365ad459049353acf12763a238e502638ff3e60a7d4888556132da1e527b7.jpg"
+    },
+    "isRequiredByGames": [
+      {
+        "href": "https://api.gog.com/v2/games/1326441817?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/1615856005?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/2027346477?locale=en-US"
+      }
+    ],
+    "isIncludedInGames": [
+      {
+        "href": "https://api.gog.com/v2/games/1330235937?locale=en-US",
+        "id": 1330235937,
+        "releaseStatus": "default",
+        "isSecret": false
+      },
+      {
+        "href": "https://api.gog.com/v2/games/1714213170?locale=en-US",
+        "id": 1714213170,
+        "releaseStatus": "default",
+        "isSecret": true
+      }
+    ]
+  },
+  "_embedded": {
+    "product": {
+      "isAvailableForSale": true,
+      "isVisibleInCatalog": true,
+      "isPreorder": false,
+      "isVisibleInAccount": true,
+      "id": 1584823040,
+      "title": "Divinity: Original Sin 2 - Definitive Edition",
+      "isInstallable": true,
+      "globalReleaseDate": "2017-09-14T00:00:00+02:00",
+      "hasProductCard": true,
+      "gogReleaseDate": "2017-09-14T16:55:00+02:00",
+      "category": "GAME",
+      "hasPatrons": false,
+      "hasHowLongToBeatInformation": true,
+      "hasDreamlistStories": true,
+      "hasOpenCriticInformation": true,
+      "hasFaqInformation": true,
+      "isSecret": false,
+      "_links": {
+        "image": {
+          "href": "https://images.gog-statics.com/8b875b32d64740d89f040de98b3be41148b1fcf16702e2c97c9bb5434efffea5_{formatter}.png",
+          "templated": true,
+          "formatters": [
+            "800",
+            "1600",
+            "glx_logo",
+            "glx_logo_2x",
+            "product_630",
+            "product_630_2x"
+          ]
+        },
+        "checkout": {
+          "href": "https://www.gog.com/en/checkout/manual/1584823040"
+        },
+        "prices": {
+          "href": "https://api.gog.com/products/1584823040/prices?countryCode={country}",
+          "templated": true
+        }
+      }
+    },
+    "productType": "GAME",
+    "localizations": [
+      {
+        "_embedded": {
+          "language": {
+            "code": "br",
+            "name": "Portuguese (Brazilian)"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "cn",
+            "name": "Chinese Simplified"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "cz",
+            "name": "Czech"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "de",
+            "name": "German"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "es",
+            "name": "Spanish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "fr",
+            "name": "French"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "it",
+            "name": "Italian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "jp",
+            "name": "Japanese"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "ko",
+            "name": "Korean"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "pl",
+            "name": "Polish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "ru",
+            "name": "Russian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "zh",
+            "name": "Chinese Traditional"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      }
+    ],
+    "videos": [
+      {
+        "provider": "youtube",
+        "videoId": "KOWor0Oqc9o",
+        "thumbnailId": "KOWor0Oqc9o",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/KOWor0Oqc9o?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/KOWor0Oqc9o/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "5ga2b2FTpMk",
+        "thumbnailId": "5ga2b2FTpMk",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/5ga2b2FTpMk?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/5ga2b2FTpMk/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "R15Z2hTcpjA",
+        "thumbnailId": "R15Z2hTcpjA",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/R15Z2hTcpjA?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/R15Z2hTcpjA/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "sE6kYSj0E-0",
+        "thumbnailId": "sE6kYSj0E-0",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/sE6kYSj0E-0?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/sE6kYSj0E-0/hqdefault.jpg"
+          }
+        }
+      }
+    ],
+    "bonuses": [
+      {
+        "id": 78073,
+        "name": "manual",
+        "type": {
+          "name": "manuals",
+          "slug": "manuals"
+        }
+      },
+      {
+        "id": 78153,
+        "name": "editor",
+        "type": {
+          "name": "game add-ons",
+          "slug": "game-add-ons"
+        }
+      },
+      {
+        "id": 80860,
+        "name": "editor (definitive edition)",
+        "type": {
+          "name": "game add-ons",
+          "slug": "game-add-ons"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/9a42e6d25c65a6e930ae879435586f74c82e623d96f34ba62a1f365e7155e723_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/5e01024dc95a0c219c6e069ebb785584768c08e332410d7e1ef86a54c3532b82_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/5b61c05ad0268996bd024ff471c8984620b5a82337ef22afd103b1a940493726_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/2e7f4890037702bb7ca17553db3a778876ca6060133aa40bd65ee81d3ea07957_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/08201ed4045b8f9bcc01575f524862a7a47b74a45add06eac69502656d575490_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/21dcf9374608cbb35142f8416c1098318664df23b4c62b812604d1193158453a_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/e0c1eabe59d05172d1e17ce556012958e3c7c2a489dc255f342c287fba57dd18_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/cb53082132305c9b3718cb016c8457e30e840d719a822cf9ba0ec650f42897b1_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/915cd55455bfc3a21e3abfdd9e857142c37aa70abd4910366f7fd6836f8d4811_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/02b6991ffa74660fe9e5f794291d6569096f82f4d0e0661401899eb1770149ba_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/77ac1a414235936c9faa48f77988d621827269f895ce304d872c24d1da669f49_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/e9666d4b4992d0838d4276222f4c0769beea3f4e88979d3f380992a61155d47c_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      }
+    ],
+    "publisher": {
+      "name": "Larian Studios",
+      "searchIndex": "larian-studios"
+    },
+    "publishers": [
+      {
+        "name": "Larian Studios",
+        "searchIndex": "larian-studios"
+      }
+    ],
+    "developers": [
+      {
+        "name": "Larian Studios",
+        "searchIndex": "larian-studios"
+      }
+    ],
+    "supportedOperatingSystems": [
+      {
+        "operatingSystem": {
+          "name": "windows",
+          "versions": "Windows"
+        },
+        "systemRequirements": [
+          {
+            "type": "minimum",
+            "description": "7 SP1 / 8.1 / 10 (64-bit only)<br>\nProcessor: Intel Core i5 or equivalent<br>\nMemory: 4 GB RAM<br>\nGraphics:  NVIDIA® GeForce® GTX 550 or ATI™ Radeon™ HD 6XXX or higher<br>\nDirectX: Version 11<br>\nStorage: 60 GB available space<br>\nMouse, Keyboard",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Windows 7 SP1 / 8.1 / 10 (64-bit)"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Intel Core i5 or equivalent"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "4 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "NVIDIA® GeForce® GTX 550 or ATI™ Radeon™ HD 6XXX or higher"
+              },
+              {
+                "id": "directx",
+                "name": "DirectX:",
+                "description": "Version 11"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "60 GB available space"
+              }
+            ]
+          },
+          {
+            "type": "recommended",
+            "description": "7 SP1 / 8.1 / 10 (64-bit only)<br>\nProcessor:  Intel Core i7 or equivalent<br>\nMemory: 8 GB RAM<br>\nGraphics: NVIDIA GeForce GTX 770 / AMD R9 280<br>\nDirectX: Version 11<br>\nStorage: 60 GB available space<br>\nMouse, Keyboard",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Windows 7 SP1 / 8.1 / 10 (64-bit)"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Processor:  Intel Core i7 or equivalent"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "8 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "NVIDIA GeForce GTX 770 / AMD R9 280"
+              },
+              {
+                "id": "directx",
+                "name": "DirectX:",
+                "description": "Version 11"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "60 GB available space"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "operatingSystem": {
+          "name": "osx",
+          "versions": "Mac OS X"
+        },
+        "systemRequirements": [
+          {
+            "type": "minimum",
+            "description": "",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "OSX 10.13.6 High Sierra"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Core i5"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "8 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "HD Graphics 5000 or Radeon R9 M290X"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "20 GB available space"
+              },
+              {
+                "id": "other",
+                "name": "Other:",
+                "description": "Nvidia GPUs are not supported at this time and will likely result in graphical distortion or artefacts.\r\n\r\nSupported: MacBook Pro: all since late 2016; MacBook Air: all since mid 2017; iMac: with AMD GPUs since late 2013; Mac Pro: all since late 2013; Mac mini: all since 2018;"
+              }
+            ]
+          },
+          {
+            "type": "recommended",
+            "description": "",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "OSX 10.14.2 Mojave"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Core i5"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "8 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "HD Graphics 630+ or Radeon Pro 560 or eGPU"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "20 GB available space"
+              },
+              {
+                "id": "other",
+                "name": "Other:",
+                "description": "Nvidia GPUs are not supported at this time and will likely result in graphical distortion or artefacts."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": 57,
+        "name": "Role-playing",
+        "level": 1,
+        "slug": "rpg"
+      },
+      {
+        "id": 63,
+        "name": "Turn-based",
+        "level": 2,
+        "slug": "turnbased"
+      },
+      {
+        "id": 71,
+        "name": "Fantasy",
+        "level": 3,
+        "slug": "fantasy"
+      }
+    ],
+    "properties": [
+      {
+        "name": "Fantasy",
+        "slug": "fantasy"
+      },
+      {
+        "name": "Story Rich",
+        "slug": "story-rich"
+      },
+      {
+        "name": "Atmospheric",
+        "slug": "atmospheric"
+      },
+      {
+        "name": "Role-playing",
+        "slug": "role-playing"
+      },
+      {
+        "name": "Exploration",
+        "slug": "exploration"
+      },
+      {
+        "name": "Turn-Based",
+        "slug": "turn-based"
+      },
+      {
+        "name": "Female Protagonist",
+        "slug": "female-protagonist"
+      },
+      {
+        "name": "Choices Matter",
+        "slug": "choices-matter"
+      },
+      {
+        "name": "Magic",
+        "slug": "magic"
+      },
+      {
+        "name": "Isometric",
+        "slug": "isometric"
+      },
+      {
+        "name": "Romance",
+        "slug": "romance"
+      },
+      {
+        "name": "Local Co-Op",
+        "slug": "local-co-op"
+      },
+      {
+        "name": "Tactical RPG",
+        "slug": "tactical-rpg"
+      },
+      {
+        "name": "LGBTQ+",
+        "slug": "lgbtq-plus"
+      },
+      {
+        "name": "CRPG",
+        "slug": "crpg"
+      },
+      {
+        "name": "Local Multiplayer",
+        "slug": "local-multiplayer"
+      }
+    ],
+    "esrbRating": {
+      "category": {
+        "name": "Mature 17+",
+        "id": 18
+      },
+      "contentDescriptors": [
+        {
+          "descriptor": "Violence",
+          "id": 25
+        },
+        {
+          "descriptor": "Blood and Gore",
+          "id": 31
+        },
+        {
+          "descriptor": "Sexual Themes",
+          "id": 35
+        },
+        {
+          "descriptor": "Language",
+          "id": 44
+        },
+        {
+          "descriptor": "Online Interactions Not Rated by the ESRB",
+          "id": 72
+        }
+      ],
+      "ageRating": 17
+    },
+    "pegiRating": {
+      "ageRating": 18,
+      "contentDescriptors": []
+    },
+    "brRating": {
+      "ageRating": 14,
+      "contentDescriptors": [
+        {
+          "descriptor": "Conteúdo Sexual\r"
+        },
+        {
+          "descriptor": "Linguagem Imprópria\r"
+        },
+        {
+          "descriptor": "Violência\r"
+        }
+      ]
+    },
+    "features": [
+      {
+        "name": "Achievements",
+        "id": "achievements"
+      },
+      {
+        "name": "Cloud saves",
+        "id": "cloud_saves"
+      },
+      {
+        "name": "Controller support",
+        "id": "controller_support"
+      },
+      {
+        "name": "Co-op",
+        "id": "coop"
+      },
+      {
+        "name": "Multi-player",
+        "id": "multi"
+      },
+      {
+        "name": "Overlay",
+        "id": "overlay"
+      },
+      {
+        "name": "Single-player",
+        "id": "single"
+      }
+    ],
+    "editions": [
+      {
+        "id": 1584823040,
+        "name": "Definitive Edition",
+        "bonuses": [
+          {
+            "id": 78073,
+            "name": "manual",
+            "type": {
+              "name": "manuals",
+              "slug": "manuals"
+            }
+          },
+          {
+            "id": 78153,
+            "name": "editor",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          },
+          {
+            "id": 80860,
+            "name": "editor (definitive edition)",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          }
+        ],
+        "hasProductCard": true,
+        "_links": {
+          "self": {
+            "href": "https://www.gog.com/en/game/divinity_original_sin_2"
+          },
+          "prices": {
+            "href": "https://api.gog.com/products/1584823040/prices?countryCode={country}",
+            "templated": true
+          }
+        }
+      },
+      {
+        "id": 1330235937,
+        "name": "Divine Edition",
+        "bonuses": [
+          {
+            "id": 77963,
+            "name": "lorebooks",
+            "type": {
+              "name": "guides & reference",
+              "slug": "guides-reference"
+            }
+          },
+          {
+            "id": 77973,
+            "name": "artbook",
+            "type": {
+              "name": "guides & reference",
+              "slug": "guides-reference"
+            }
+          },
+          {
+            "id": 78003,
+            "name": "map",
+            "type": {
+              "name": "guides & reference",
+              "slug": "guides-reference"
+            }
+          },
+          {
+            "id": 78073,
+            "name": "manual",
+            "type": {
+              "name": "manuals",
+              "slug": "manuals"
+            }
+          },
+          {
+            "id": 78153,
+            "name": "editor",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          },
+          {
+            "id": 80860,
+            "name": "editor (definitive edition)",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          },
+          {
+            "id": 78033,
+            "name": "lorebooks",
+            "type": {
+              "name": "guides & reference",
+              "slug": "guides-reference"
+            }
+          },
+          {
+            "id": 78053,
+            "name": "soundtrack (FLAC)",
+            "type": {
+              "name": "audio",
+              "slug": "audio"
+            }
+          },
+          {
+            "id": 78063,
+            "name": "concept arts",
+            "type": {
+              "name": "artworks",
+              "slug": "artworks"
+            }
+          }
+        ],
+        "hasProductCard": true,
+        "_links": {
+          "self": {
+            "href": "https://www.gog.com/en/game/divinity_original_sin_2_divine_edition"
+          },
+          "prices": {
+            "href": "https://api.gog.com/products/1330235937/prices?countryCode={country}",
+            "templated": true
+          }
+        }
+      }
+    ],
+    "series": {
+      "id": 3,
+      "name": "Divinity"
+    }
+  }
+}

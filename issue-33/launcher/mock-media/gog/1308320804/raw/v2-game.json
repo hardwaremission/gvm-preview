@@ -1,0 +1,939 @@
+{
+  "inDevelopment": {
+    "active": false
+  },
+  "copyrights": "Hollow Knight is © Copyright Team Cherry 2017",
+  "isUsingDosBox": false,
+  "technologies": [],
+  "releaseStatus": "default",
+  "description": "\n<h4><b>Hollow Knight Expands with Free Content</b></h4>\n<br>\n<img src=\"https://items.gog.com/hollow_knight/banner_gg.png\" >\n<br><br>\n<b>Godmaster</b> - Take your place amongst the Gods. New Characters and Quest. New Boss Fights. Available now!\n<br><br>\n<img src=\"https://items.gog.com/hollow_knight/banner_lifeblood.png\" >\n<br><br>\n<b>Lifeblood</b> - A Kingdom Upgraded! New Boss. Upgraded Bosses. Tweaks and Refinements across the whole game.\n<br><br>\n<img src=\"https://items.gog.com/hollow_knight/banner_grimm.png\">\n<br><br>\n<b>The Grimm Troupe</b> - Light the Nightmare Lantern. Summon the Troupe. New Major Quest. New Boss Fights. New Charms. New Enemies. New Friends.\n<br><br>\n<img src=\"https://items.gog.com/hollow_knight/banner_hidden_dreams.png\">\n<br><br>\n<b>Hidden Dreams</b> - Mighty new foes emerge! New Boss fights. New Upgrades. New Music.\n<br><br>\n\n<center><img src=\"https://items.gog.com/hollow_knight/spacer2.png\"></center>\n\n<h4><b>Brave the Depths of a Forgotten Kingdom</b></h4>\n<br>\nBeneath the fading town of Dirtmouth sleeps an ancient, ruined kingdom. Many are drawn below the surface, searching for riches, or glory, or answers to old secrets.\n<br><br>\n<b>Hollow Knight</b> is a classically styled 2D action adventure across a vast interconnected world. Explore twisting caverns, ancient cities and deadly wastes; battle tainted creatures and befriend bizarre bugs; and solve ancient mysteries at the kingdom's heart.\n<br><br>\n<img src=\"https://items.gog.com/hollow_knight/1.png\">\n<br><br>\n<center><img src=\"https://items.gog.com/hollow_knight/spacer2.png\"></center>\n<h4><b>Game Features</b></h4><br>\n<ul>\n<li>Classic side-scrolling action, with all the modern trimmings.</li>\n<li>Tightly tuned 2D controls. Dodge, dash and slash your way through even the most deadly adversaries.</li>\n<li>Explore a vast interconnected world of forgotten highways, overgrown wilds and ruined cities.</li>\n<li>Forge your own path! The world of Hallownest is expansive and open. Choose which paths you take, which enemies you face and find your own way forward.</li>\n<li>Evolve with powerful new skills and abilities! Gain spells, strength and speed. Leap to new heights on ethereal wings. Dash forward in a blazing flash. Blast foes with Fiery Soul!</li>\n<li>Equip Charms! Ancient relics that offer bizarre new powers and abilities. Choose your favourites and make your journey unique!</li>\n<li>An enormous cast of cute and creepy characters all brought to life with traditional 2D frame-by-frame animation.</li>\n<li>Over 130 enemies! 30 epic bosses! Face ferocious beasts and vanquish ancient knights on your quest through the kingdom. Track down every last twisted foe and add them to your Hunter's Journal! </li>\n<li>Leap into minds with the Dream Nail. Uncover a whole other side to the characters you meet and the enemies you face.</li>\n<li>Beautiful painted landscapes, with extravagant parallax, give a unique sense of depth to a side-on world.</li>\n<li>Chart your journey with extensive mapping tools. Buy compasses, quills, maps and pins to enhance your understanding of Hollow Knight’s many twisting landscapes.</li>\n<li>A haunting, intimate score accompanies the player on their journey, composed by Christopher Larkin. The score echoes the majesty and sadness of a civilisation brought to ruin.</li>\n<li>Complete Hollow Knight to unlock Steel Soul Mode, the ultimate challenge!</li>\n</ul>\n<br>\n<img src=\"https://items.gog.com/hollow_knight/2.png\">\n<img src=\"https://items.gog.com/hollow_knight/3.png\">\n<br><br>\n\n<center><img src=\"https://items.gog.com/hollow_knight/spacer2.png\"></center>\n\n<h4><b>An Evocative Hand-Crafted World</b></h4><br>\nThe world of <b>Hollow Knight</b> is brought to life in vivid, moody detail, its caverns alive with bizarre and terrifying creatures, each animated by hand in a traditional 2D style.\n<br><br>\nEvery new area you’ll discover is beautifully unique and strange, teeming with new creatures and characters. Take in the sights and uncover new wonders hidden off of the beaten path.\n<br><br>\nIf you like classic gameplay, cute but creepy characters, epic adventure and beautiful, gothic worlds, then <b>Hollow Knight</b> awaits!\n<br><br>\n<img src=\"https://items.gog.com/hollow_knight/4.png\">\n<img src=\"https://items.gog.com/hollow_knight/5.png\">\n<img src=\"https://items.gog.com/hollow_knight/6.png\">\n<img src=\"https://items.gog.com/hollow_knight/7.png\">",
+  "size": 1354,
+  "overview": "\n<h4><b>Hollow Knight Expands with Free Content</b></h4>\n<br>\n<img src=\"https://items.gog.com/hollow_knight/banner_gg.png\" >\n<br><br>\n<b>Godmaster</b> - Take your place amongst the Gods. New Characters and Quest. New Boss Fights. Available now!\n<br><br>\n<img src=\"https://items.gog.com/hollow_knight/banner_lifeblood.png\" >\n<br><br>\n<b>Lifeblood</b> - A Kingdom Upgraded! New Boss. Upgraded Bosses. Tweaks and Refinements across the whole game.\n<br><br>\n<img src=\"https://items.gog.com/hollow_knight/banner_grimm.png\">\n<br><br>\n<b>The Grimm Troupe</b> - Light the Nightmare Lantern. Summon the Troupe. New Major Quest. New Boss Fights. New Charms. New Enemies. New Friends.\n<br><br>\n<img src=\"https://items.gog.com/hollow_knight/banner_hidden_dreams.png\">\n<br><br>\n<b>Hidden Dreams</b> - Mighty new foes emerge! New Boss fights. New Upgrades. New Music.\n<br><br>\n\n<center><img src=\"https://items.gog.com/hollow_knight/spacer2.png\"></center>\n\n<h4><b>Brave the Depths of a Forgotten Kingdom</b></h4>\n<br>\nBeneath the fading town of Dirtmouth sleeps an ancient, ruined kingdom. Many are drawn below the surface, searching for riches, or glory, or answers to old secrets.\n<br><br>\n<b>Hollow Knight</b> is a classically styled 2D action adventure across a vast interconnected world. Explore twisting caverns, ancient cities and deadly wastes; battle tainted creatures and befriend bizarre bugs; and solve ancient mysteries at the kingdom's heart.\n<br><br>\n<img src=\"https://items.gog.com/hollow_knight/1.png\">\n<br><br>\n<center><img src=\"https://items.gog.com/hollow_knight/spacer2.png\"></center>\n<h4><b>Game Features</b></h4><br>\n<ul>\n<li>Classic side-scrolling action, with all the modern trimmings.</li>\n<li>Tightly tuned 2D controls. Dodge, dash and slash your way through even the most deadly adversaries.</li>\n<li>Explore a vast interconnected world of forgotten highways, overgrown wilds and ruined cities.</li>\n<li>Forge your own path! The world of Hallownest is expansive and open. Choose which paths you take, which enemies you face and find your own way forward.</li>\n<li>Evolve with powerful new skills and abilities! Gain spells, strength and speed. Leap to new heights on ethereal wings. Dash forward in a blazing flash. Blast foes with Fiery Soul!</li>\n<li>Equip Charms! Ancient relics that offer bizarre new powers and abilities. Choose your favourites and make your journey unique!</li>\n<li>An enormous cast of cute and creepy characters all brought to life with traditional 2D frame-by-frame animation.</li>\n<li>Over 130 enemies! 30 epic bosses! Face ferocious beasts and vanquish ancient knights on your quest through the kingdom. Track down every last twisted foe and add them to your Hunter's Journal! </li>\n<li>Leap into minds with the Dream Nail. Uncover a whole other side to the characters you meet and the enemies you face.</li>\n<li>Beautiful painted landscapes, with extravagant parallax, give a unique sense of depth to a side-on world.</li>\n<li>Chart your journey with extensive mapping tools. Buy compasses, quills, maps and pins to enhance your understanding of Hollow Knight’s many twisting landscapes.</li>\n<li>A haunting, intimate score accompanies the player on their journey, composed by Christopher Larkin. The score echoes the majesty and sadness of a civilisation brought to ruin.</li>\n<li>Complete Hollow Knight to unlock Steel Soul Mode, the ultimate challenge!</li>\n</ul>\n<br>\n<img src=\"https://items.gog.com/hollow_knight/2.png\">\n<img src=\"https://items.gog.com/hollow_knight/3.png\">\n<br><br>\n\n<center><img src=\"https://items.gog.com/hollow_knight/spacer2.png\"></center>\n\n<h4><b>An Evocative Hand-Crafted World</b></h4><br>\nThe world of <b>Hollow Knight</b> is brought to life in vivid, moody detail, its caverns alive with bizarre and terrifying creatures, each animated by hand in a traditional 2D style.\n<br><br>\nEvery new area you’ll discover is beautifully unique and strange, teeming with new creatures and characters. Take in the sights and uncover new wonders hidden off of the beaten path.\n<br><br>\nIf you like classic gameplay, cute but creepy characters, epic adventure and beautiful, gothic worlds, then <b>Hollow Knight</b> awaits!\n<br><br>\n<img src=\"https://items.gog.com/hollow_knight/4.png\">\n<img src=\"https://items.gog.com/hollow_knight/5.png\">\n<img src=\"https://items.gog.com/hollow_knight/6.png\">\n<img src=\"https://items.gog.com/hollow_knight/7.png\">",
+  "featuresDescription": "",
+  "_links": {
+    "self": {
+      "href": "https://api.gog.com/v2/games/1308320804?locale=en-US"
+    },
+    "store": {
+      "href": "https://www.gog.com/en/game/hollow_knight"
+    },
+    "support": {
+      "href": "https://www.gog.com/support/hollow_knight"
+    },
+    "forum": {
+      "href": "https://www.gog.com/forum/hollow_knight"
+    },
+    "icon": {
+      "href": "https://images.gog-statics.com/72cb1fcc17bab2312690ff0dcac072491b0400633f64c0c5cf9199ed3c298b79.png"
+    },
+    "iconSquare": {
+      "href": "https://images.gog-statics.com/32169444674e654e90c69913dd982570c27be3d22cd4b5d6201f472c4e9f1c1c.png"
+    },
+    "logo": {
+      "href": "https://images.gog-statics.com/284150bf0e0f99576231c8212e2977b49b1b23937cf8878a1ae8d0eb2187e6ff.png"
+    },
+    "boxArtImage": {
+      "href": "https://images.gog-statics.com/f4d36161412a6f30994503f3208ba285391b9eaf38bb879b4cf0fca2beabbaef.jpg"
+    },
+    "backgroundImage": {
+      "href": "https://images.gog-statics.com/613e614f0db93a535591d0658029013a6e78e681cc89d589759da91e4388382f.jpg"
+    },
+    "galaxyBackgroundImage": {
+      "href": "https://images.gog-statics.com/79019bedff2a52b4252bfbab89344a9b0da906e4b1555028fce87d7798b3568c.jpg"
+    },
+    "isRequiredByGames": [
+      {
+        "href": "https://api.gog.com/v2/games/1450472929?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/1984697392?locale=en-US"
+      }
+    ],
+    "isIncludedInGames": [
+      {
+        "href": "https://api.gog.com/v2/games/1255753774?locale=en-US",
+        "id": 1255753774,
+        "releaseStatus": "default",
+        "isSecret": true
+      },
+      {
+        "href": "https://api.gog.com/v2/games/2031197911?locale=en-US",
+        "id": 2031197911,
+        "releaseStatus": "unavailable",
+        "isSecret": false
+      }
+    ]
+  },
+  "_embedded": {
+    "product": {
+      "isAvailableForSale": true,
+      "isVisibleInCatalog": true,
+      "isPreorder": false,
+      "isVisibleInAccount": true,
+      "id": 1308320804,
+      "title": "Hollow Knight",
+      "isInstallable": true,
+      "globalReleaseDate": "2017-02-24T00:00:00+01:00",
+      "hasProductCard": true,
+      "gogReleaseDate": "2017-02-24T18:55:00+01:00",
+      "category": "GAME",
+      "hasPatrons": false,
+      "hasHowLongToBeatInformation": true,
+      "hasDreamlistStories": true,
+      "hasOpenCriticInformation": true,
+      "hasFaqInformation": true,
+      "isSecret": false,
+      "_links": {
+        "image": {
+          "href": "https://images.gog-statics.com/e0a2e359588dcfd93af4fdf058f48ca8f77a79ad5c015d9f30bbda6190f1b777_{formatter}.png",
+          "templated": true,
+          "formatters": [
+            "800",
+            "1600",
+            "glx_logo",
+            "glx_logo_2x",
+            "product_630",
+            "product_630_2x"
+          ]
+        },
+        "checkout": {
+          "href": "https://www.gog.com/en/checkout/manual/1308320804"
+        },
+        "prices": {
+          "href": "https://api.gog.com/products/1308320804/prices?countryCode={country}",
+          "templated": true
+        }
+      }
+    },
+    "productType": "GAME",
+    "localizations": [
+      {
+        "_embedded": {
+          "language": {
+            "code": "br",
+            "name": "Portuguese (Brazilian)"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "cn",
+            "name": "Chinese Simplified"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "de",
+            "name": "German"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "es",
+            "name": "Spanish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "fr",
+            "name": "French"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "it",
+            "name": "Italian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "jp",
+            "name": "Japanese"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "ko",
+            "name": "Korean"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "ru",
+            "name": "Russian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      }
+    ],
+    "videos": [
+      {
+        "provider": "youtube",
+        "videoId": "jFwdbtqsM8c",
+        "thumbnailId": "jFwdbtqsM8c",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/jFwdbtqsM8c?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/jFwdbtqsM8c/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "4wR_FHpA-zU",
+        "thumbnailId": "4wR_FHpA-zU",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/4wR_FHpA-zU?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/4wR_FHpA-zU/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "T0pF-DuZ1qw",
+        "thumbnailId": "T0pF-DuZ1qw",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/T0pF-DuZ1qw?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/T0pF-DuZ1qw/hqdefault.jpg"
+          }
+        }
+      }
+    ],
+    "bonuses": [
+      {
+        "id": 102566,
+        "name": "Hollow Knight",
+        "type": {
+          "name": "game add-ons",
+          "slug": "game-add-ons"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/7ea90bf1c58ce2687e54a1989d1144420815b4b95a24183ebb2da1967a575cf1_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/2a7e5c5c7f354168589194417cf0aa2f3af9ac3ffc820c0a8cc4ed70c3d7a588_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/1e1daac5103b5add0adbbfc485878a408012a557ffe830d57cd6f94e4c1b0419_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/bf7f6c99f312771b166ab5ffb110ae3ba8ede5ab3dcd729852512a7af2f38b3b_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/b02afd18dc033c8afd82aaa1d2d39d72c384a4a458ce021e246b180b0a888759_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/9ed4acab6801ea47c6d8c5f3f0ad52ea102e65e750c7c5a8ec13999b471c97f6_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/098fc83f268ee0066fe1fb87bb896438e62cdc0575a36f5a7ac6133ad5d10621_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/296a180c5e68a0f24a21e8d9ae9c3878623ee99fe06c6091d558a2e866aa8976_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/d8d2a28660407932d8c721e363f032207f7feaadcc5067f23fbc6b921b732ee8_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/9239fade664996123568b9f582b08a161b3b2b5c27073eace399a3d30d369c7c_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/ea187d9d9b2661acf031767eb07aab354ae586a7499f6485c6f035eafd71faa4_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/b568cc3d1b9cb1ba6f2cd235d43a8ec4589af3c6e80c770c3d714f9f3167e160_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/c830259956266fbd5167b83c23a813979a6a83b248bab783b626810067d499ba_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/e12dd3a4dc7378d7a26d95f7fd09f3cc16d7d450979313e9c93bed566816eb4c_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/a80e69f012539cfe0349cadcf7f97b24b1c8f22e22c7619223fbc17c5bde6a86_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      }
+    ],
+    "publisher": {
+      "name": "Team Cherry",
+      "searchIndex": "team-cherry"
+    },
+    "publishers": [
+      {
+        "name": "Team Cherry",
+        "searchIndex": "team-cherry"
+      }
+    ],
+    "developers": [
+      {
+        "name": "Team Cherry",
+        "searchIndex": "team-cherry"
+      }
+    ],
+    "supportedOperatingSystems": [
+      {
+        "operatingSystem": {
+          "name": "windows",
+          "versions": "Windows"
+        },
+        "systemRequirements": [
+          {
+            "type": "minimum",
+            "description": "7 / 8 / 10<br>\nProcessor: Intel Core 2 Duo E5200<br>\nMemory: 4 GB RAM<br>\nGraphics: GeForce 9800GTX (1GB)<br>\nDirectX: Version 10<br>\nStorage: 9 GB available space<br>\nAdditional Notes: 1080p, 16:9 recommended",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Windows 7 / 8 / 10"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Intel Core 2 Duo E5200"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "4 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "GeForce 9800GTX (1GB)"
+              },
+              {
+                "id": "directx",
+                "name": "DirectX:",
+                "description": "Version 10"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "9 GB available space"
+              },
+              {
+                "id": "other",
+                "name": "Other:",
+                "description": "1080p, 16:9 recommended"
+              }
+            ]
+          },
+          {
+            "type": "recommended",
+            "description": "10<br>\nProcessor: Intel Core i5<br>\nMemory: 8 GB RAM<br>\nGraphics: GeForce GTX 560<br>\nDirectX: Version 11<br>\nStorage: 9 GB available space<br>\nAdditional Notes: 1080p, 16:9 recommended",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Windows 10"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Processor: Intel Core i5"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "8 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "GeForce GTX 560"
+              },
+              {
+                "id": "directx",
+                "name": "DirectX:",
+                "description": "Version 11"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "9 GB available space"
+              },
+              {
+                "id": "other",
+                "name": "Other:",
+                "description": "1080p, 16:9 recommended"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "operatingSystem": {
+          "name": "linux",
+          "versions": "Linux"
+        },
+        "systemRequirements": [
+          {
+            "type": "minimum",
+            "description": "Ubuntu 14.04, 16.04 or later<br>\nProcessor: Intel Core i3<br>\nMemory: 4 GB RAM<br>\nGraphics: GeForce GTX 470<br>\nStorage: 9 GB available space<br>\nAdditional Notes: 1080p, 16:9 recommended",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Ubuntu 14.04, 16.04 or later"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Intel Core i3"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "4 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "GeForce GTX 470"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "9 GB available space"
+              },
+              {
+                "id": "other",
+                "name": "Other:",
+                "description": "1080p, 16:9 recommended"
+              }
+            ]
+          },
+          {
+            "type": "recommended",
+            "description": "Ubuntu 14.04, 16.04 or later<br>\nProcessor: Intel Core i5<br>\nMemory: 8 GB RAM<br>\nGraphics: GeForce GTX 570<br>\nStorage: 9 GB available space<br>\nAdditional Notes: 1080p, 16:9 recommended",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Ubuntu 14.04, 16.04 or later"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Intel Core i5"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "8 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "GeForce GTX 570"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "9 GB available space"
+              },
+              {
+                "id": "other",
+                "name": "Other:",
+                "description": "1080p, 16:9 recommended"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "operatingSystem": {
+          "name": "osx",
+          "versions": "Mac OS X"
+        },
+        "systemRequirements": [
+          {
+            "type": "minimum",
+            "description": "10.9+<br>\nProcessor: Intel Core i3<br>\nMemory: 4 GB RAM<br>\nGraphics: GeForce GTX 470<br>\nStorage: 9 GB available space<br>\nAdditional Notes: 1080p, 16:9 recommended",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "10.13+"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Intel Core i3"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "4 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "GeForce GTX 470"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "9 GB available space"
+              },
+              {
+                "id": "other",
+                "name": "Other:",
+                "description": "1080p, 16:9 recommended"
+              }
+            ]
+          },
+          {
+            "type": "recommended",
+            "description": "10.12 Sierra<br>\nProcessor: Intel Core i5<br>\nMemory: 8 GB RAM<br>\nGraphics: GeForce GTX 570<br>\nStorage: 9 GB available space<br>\nAdditional Notes: 1080p, 16:9 recommended",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "10.13+"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Intel Core i5"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "8 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "GeForce GTX 570"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "9 GB available space"
+              },
+              {
+                "id": "other",
+                "name": "Other:",
+                "description": "1080p, 16:9 recommended"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": 64,
+        "name": "Action",
+        "level": 2,
+        "slug": "action"
+      },
+      {
+        "id": 87,
+        "name": "Adventure",
+        "level": 1,
+        "slug": "adventure"
+      },
+      {
+        "id": 133,
+        "name": "Metroidvania",
+        "level": 3,
+        "slug": "metroidvania"
+      }
+    ],
+    "properties": [
+      {
+        "name": "Adventure",
+        "slug": "adventure"
+      },
+      {
+        "name": "Action",
+        "slug": "action"
+      },
+      {
+        "name": "Indie",
+        "slug": "indie"
+      },
+      {
+        "name": "Fantasy",
+        "slug": "fantasy"
+      },
+      {
+        "name": "Story Rich",
+        "slug": "story-rich"
+      },
+      {
+        "name": "Atmospheric",
+        "slug": "atmospheric"
+      },
+      {
+        "name": "2D",
+        "slug": "two-dimensional"
+      },
+      {
+        "name": "Exploration",
+        "slug": "exploration"
+      },
+      {
+        "name": "Dark",
+        "slug": "dark"
+      },
+      {
+        "name": "Great Soundtrack",
+        "slug": "great-soundtrack"
+      },
+      {
+        "name": "Open World",
+        "slug": "open-world"
+      },
+      {
+        "name": "Platformer",
+        "slug": "platformer"
+      },
+      {
+        "name": "Multiple Endings",
+        "slug": "multiple-endings"
+      },
+      {
+        "name": "Difficult",
+        "slug": "difficult"
+      },
+      {
+        "name": "Cartoony",
+        "slug": "cartoony"
+      },
+      {
+        "name": "LGBTQ+",
+        "slug": "lgbtq-plus"
+      },
+      {
+        "name": "Metroidvania",
+        "slug": "metroidvania"
+      },
+      {
+        "name": "Souls-like",
+        "slug": "souls-like"
+      }
+    ],
+    "pegiRating": {
+      "ageRating": 7,
+      "contentDescriptors": []
+    },
+    "features": [
+      {
+        "name": "Achievements",
+        "id": "achievements"
+      },
+      {
+        "name": "Cloud saves",
+        "id": "cloud_saves"
+      },
+      {
+        "name": "Controller support",
+        "id": "controller_support"
+      },
+      {
+        "name": "Overlay",
+        "id": "overlay"
+      },
+      {
+        "name": "Single-player",
+        "id": "single"
+      }
+    ],
+    "editions": [
+      {
+        "id": 1308320804,
+        "name": "Standard Edition",
+        "bonuses": [
+          {
+            "id": 102566,
+            "name": "Hollow Knight",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          }
+        ],
+        "hasProductCard": true,
+        "_links": {
+          "self": {
+            "href": "https://www.gog.com/en/game/hollow_knight"
+          },
+          "prices": {
+            "href": "https://api.gog.com/products/1308320804/prices?countryCode={country}",
+            "templated": true
+          }
+        }
+      },
+      {
+        "id": 1255753774,
+        "name": "Game & Soundtracks",
+        "bonuses": [
+          {
+            "id": 102566,
+            "name": "Hollow Knight",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          },
+          {
+            "id": 102581,
+            "name": "Gods & Nightmares OST",
+            "type": {
+              "name": "audio",
+              "slug": "audio"
+            }
+          },
+          {
+            "id": 102584,
+            "name": "Hollow Knight OST",
+            "type": {
+              "name": "audio",
+              "slug": "audio"
+            }
+          }
+        ],
+        "hasProductCard": true,
+        "_links": {
+          "self": {
+            "href": "https://www.gog.com/en/game/hollow_knight_soundtracks"
+          },
+          "prices": {
+            "href": "https://api.gog.com/products/1255753774/prices?countryCode={country}",
+            "templated": true
+          }
+        }
+      }
+    ]
+  }
+}

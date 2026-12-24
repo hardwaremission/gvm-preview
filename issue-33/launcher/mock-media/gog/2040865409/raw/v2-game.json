@@ -1,0 +1,786 @@
+{
+  "inDevelopment": {
+    "active": false
+  },
+  "copyrights": "This game may contain content not appropriate for all ages (e.g. realistic violence, blood, use of tobacco, consumption of alcohol, mention of illegal drugs, crude language).\r\n<br><br>\r\n11 BIT STUDIOS®, THE ALTERS® are registered trademarks of 11 BIT STUDIOS S.A.<br>\r\n© 11 BIT STUDIOS S.A. All other marks and trademarks are the property of their respective owners. All rights reserved.",
+  "isUsingDosBox": false,
+  "technologies": [],
+  "releaseStatus": "default",
+  "bundleType": "partial_bundle",
+  "description": "<figure class=\"image\"><img src=\"https://items.gog.com/the_alters/958d40105130f3dcabecbe683c463067-2e-avif-c2bd0.png\"></figure>\r\n<p>\r\n&nbsp;\r\n</p>\r\n\r\n<p>\r\nDive into an emotional sci-fi story and alter your experience even further, with the Deluxe Edition of the game.\r\n</p>\r\n\r\n<p>\r\n&nbsp;\r\n</p>\r\n\r\n<p>\r\nThis inspiring collection includes:\r\n</p>\r\n\r\n<p>\r\n&nbsp;\r\n</p>\r\n<ul>\r\n\t<li><a href=\"https://www.gog.com/game/the_alters\">The Alters</a></li>\r\n\t<li><a href=\"https://www.gog.com/game/the_alters_last_variable\">The Alters: Last Variable DLC</a></li>\r\n\t<li>The Alters: Deluxe Outfits</li>\r\n\t<li><a href=\"https://www.gog.com/game/the_alters_original_soundtrack\">The Alters: Original Soundtrack</a></li>\r\n</ul><h4>The Alters</h4>\r\n<p>\r\n&nbsp;\r\n</p>\r\n\r\n<p>\r\nExplore an emotional sci-fi game with a unique blend of survival, adventure, and base-building elements. Help Jan Dolski, the sole survivor of an ill-fated space expedition, create alternative versions of himself to escape a hostile planet and tackle personal turmoils with this unconventional crew.\r\n</p>\r\n<h4>The Alters: Last Variable</h4>\r\n<p>\r\n&nbsp;\r\n</p>\r\n\r\n<p>\r\nContinue Jan Scientist's story as he stays behind to unlock the planet's secrets. Build an underground base, assemble a crew of specialised Scientist alters, master Terraformation, invent new technologies, and conduct research that could define a legacy.\r\n</p>\r\n<h4>The Alters: Deluxe Outfits</h4>\r\n<p>\r\n&nbsp;\r\n</p>\r\n\r\n<p>\r\nYour journey across an inhospitable alien planet can gain neat, unexpected colors. Choose alternative, gold- and silver-embellished versions of the main character’s tracksuit and spacesuit for your Alters, and bring a futuristic, reflective look to their wardrobe.\r\n</p>\r\n<h4>The Alters: Original Soundtrack</h4>\r\n<p>\r\n&nbsp;\r\n</p>\r\n\r\n<p>\r\nSet out on a space expedition with sounds of mystery intertwined with deep personal questions. In The Alters, award-winning composer Piotr Musiał joins forces with 11 bit studios to deliver a music score (MP3 and WAV formats) that will shake you to the core.\r\n</p>",
+  "size": 0,
+  "overview": "<figure class=\"image\"><img src=\"https://items.gog.com/the_alters/958d40105130f3dcabecbe683c463067-2e-avif-c2bd0.png\"></figure>\r\n<p>\r\n&nbsp;\r\n</p>\r\n\r\n<p>\r\nDive into an emotional sci-fi story and alter your experience even further, with the Deluxe Edition of the game.\r\n</p>\r\n\r\n<p>\r\n&nbsp;\r\n</p>\r\n\r\n<p>\r\nThis inspiring collection includes:\r\n</p>\r\n\r\n<p>\r\n&nbsp;\r\n</p>\r\n<ul>\r\n\t<li><a href=\"https://www.gog.com/game/the_alters\">The Alters</a></li>\r\n\t<li><a href=\"https://www.gog.com/game/the_alters_last_variable\">The Alters: Last Variable DLC</a></li>\r\n\t<li>The Alters: Deluxe Outfits</li>\r\n\t<li><a href=\"https://www.gog.com/game/the_alters_original_soundtrack\">The Alters: Original Soundtrack</a></li>\r\n</ul><h4>The Alters</h4>\r\n<p>\r\n&nbsp;\r\n</p>\r\n\r\n<p>\r\nExplore an emotional sci-fi game with a unique blend of survival, adventure, and base-building elements. Help Jan Dolski, the sole survivor of an ill-fated space expedition, create alternative versions of himself to escape a hostile planet and tackle personal turmoils with this unconventional crew.\r\n</p>\r\n<h4>The Alters: Last Variable</h4>\r\n<p>\r\n&nbsp;\r\n</p>\r\n\r\n<p>\r\nContinue Jan Scientist's story as he stays behind to unlock the planet's secrets. Build an underground base, assemble a crew of specialised Scientist alters, master Terraformation, invent new technologies, and conduct research that could define a legacy.\r\n</p>\r\n<h4>The Alters: Deluxe Outfits</h4>\r\n<p>\r\n&nbsp;\r\n</p>\r\n\r\n<p>\r\nYour journey across an inhospitable alien planet can gain neat, unexpected colors. Choose alternative, gold- and silver-embellished versions of the main character’s tracksuit and spacesuit for your Alters, and bring a futuristic, reflective look to their wardrobe.\r\n</p>\r\n<h4>The Alters: Original Soundtrack</h4>\r\n<p>\r\n&nbsp;\r\n</p>\r\n\r\n<p>\r\nSet out on a space expedition with sounds of mystery intertwined with deep personal questions. In The Alters, award-winning composer Piotr Musiał joins forces with 11 bit studios to deliver a music score (MP3 and WAV formats) that will shake you to the core.\r\n</p>",
+  "featuresDescription": "",
+  "additionalRequirements": "<p>\r\n<b>ACCEPTANCE OF </b><a href=\"https://items.gog.com/11_bit_universal_EULA.pdf\"><b>END USER LICENSE AGREEMENT</b></a><b> REQUIRED TO PLAY</b>\r\n</p>",
+  "_links": {
+    "self": {
+      "href": "https://api.gog.com/v2/games/2040865409?locale=en-US"
+    },
+    "store": {
+      "href": "https://www.gog.com/en/game/the_alters_deluxe_edition"
+    },
+    "support": {
+      "href": "https://www.gog.com/support/the_alters_deluxe_edition"
+    },
+    "forum": {
+      "href": "https://www.gog.com/forum/the_alters"
+    },
+    "icon": {
+      "href": "https://images.gog-statics.com/1d3c42a492c349a2571abc7a3a53d07a84c949b134f25e7af001a62d4805399e.png"
+    },
+    "logo": {
+      "href": "https://images.gog-statics.com/da537547a46466a01af4da507db222e8091a1b256becfd3b28218695c39a89e6.png"
+    },
+    "boxArtImage": {
+      "href": "https://images.gog-statics.com/6883a9d93beceee0e525586176d67d10175ee702428163dd101c90aab8fd1222.jpg"
+    },
+    "backgroundImage": {
+      "href": "https://images.gog-statics.com/e574eb142befc0bb077fffcc87b1ad4838d484ccbbff7498b385b747db1925da.jpg"
+    },
+    "galaxyBackgroundImage": {
+      "href": "https://images.gog-statics.com/81f2919750d0e4eec248747b3d5d11f6e9f4661ec993eb9767fb12332e6c6575.jpg"
+    },
+    "includesGames": [
+      {
+        "href": "https://api.gog.com/v2/games/1855265933?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/2096767202?locale=en-US"
+      }
+    ]
+  },
+  "_embedded": {
+    "product": {
+      "isAvailableForSale": true,
+      "isVisibleInCatalog": true,
+      "isPreorder": false,
+      "isVisibleInAccount": true,
+      "id": 2040865409,
+      "title": "The Alters: Deluxe Edition",
+      "isInstallable": true,
+      "globalReleaseDate": "2025-06-13T00:00:00+02:00",
+      "hasProductCard": true,
+      "gogReleaseDate": "2025-06-13T13:55:00+02:00",
+      "category": "PACK",
+      "hasPatrons": false,
+      "hasHowLongToBeatInformation": true,
+      "hasDreamlistStories": true,
+      "hasOpenCriticInformation": true,
+      "hasFaqInformation": true,
+      "isSecret": true,
+      "_links": {
+        "image": {
+          "href": "https://images.gog-statics.com/211e263d6c45fa3a9a6f3ca9ee299d27ee289403a601fa7b7de72fa8c20bf7c9_{formatter}.png",
+          "templated": true,
+          "formatters": [
+            "800",
+            "1600",
+            "glx_logo",
+            "glx_logo_2x",
+            "product_630",
+            "product_630_2x"
+          ]
+        },
+        "checkout": {
+          "href": "https://www.gog.com/en/checkout/manual/2040865409"
+        },
+        "prices": {
+          "href": "https://api.gog.com/products/2040865409/prices?countryCode={country}",
+          "templated": true
+        }
+      }
+    },
+    "productType": "PACK",
+    "localizations": [
+      {
+        "_embedded": {
+          "language": {
+            "code": "br",
+            "name": "Portuguese (Brazilian)"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "cn",
+            "name": "Chinese Simplified"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "de",
+            "name": "German"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "es",
+            "name": "Spanish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "fr",
+            "name": "French"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "jp",
+            "name": "Japanese"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "ko",
+            "name": "Korean"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "pl",
+            "name": "Polish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "ru",
+            "name": "Russian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "tr",
+            "name": "Turkish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "uk",
+            "name": "Ukrainian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      }
+    ],
+    "videos": [
+      {
+        "provider": "youtube",
+        "videoId": "pPRqJCs_BH0",
+        "thumbnailId": "pPRqJCs_BH0",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/pPRqJCs_BH0?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/pPRqJCs_BH0/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "qBcLNDWidQI",
+        "thumbnailId": "qBcLNDWidQI",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/qBcLNDWidQI?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/qBcLNDWidQI/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "r7wAn1affCo",
+        "thumbnailId": "r7wAn1affCo",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/r7wAn1affCo?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/r7wAn1affCo/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "3Ce5kduNST0",
+        "thumbnailId": "3Ce5kduNST0",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/3Ce5kduNST0?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/3Ce5kduNST0/hqdefault.jpg"
+          }
+        }
+      }
+    ],
+    "bonuses": [
+      {
+        "id": 100435,
+        "name": "Deluxe Outfits",
+        "type": {
+          "name": "game add-ons",
+          "slug": "game-add-ons"
+        }
+      },
+      {
+        "id": 100438,
+        "name": "Last Variable DLC",
+        "type": {
+          "name": "game add-ons",
+          "slug": "game-add-ons"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/961b68be2d6934aae0517360a3f8bb90c7be3b28b30b79d60d824fc8172f13c8_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/a70bd47d2429f43ebff20041fbccdd46bdb0dc75f353a8953e54c1fe68ba4549_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/2302f7f37ee1613075780dc1b0c26c75928b5d0eaf62c05698237a61be31dc32_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/f0acfbd94f6f58a06e435c04efa68a55c30818f36891b92a3593ce8c12ac51d3_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/e5a558ec4f6351d88e4d150eadec8a310645da1a9d374e566d91a90d1256df59_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/714edaa582678cc443667aa4c40ae397fb7d0233807b29f1151c1341edecd457_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/ccc191d25573fbb4846e61000a4bbb1bcd2064c1ccc97b3874ac3555fd0a4e61_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/607b21b8166c237f9f6359ef82c823e14adab1f58df5cb656daa82c0b8330863_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/a3f701e4fa7a245d65cac67ef3599844a056d99bcd665327e50902f5b0ae2dcc_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/51d8ebef7fd2506124ac95ac4fdc94ff8bfd03f2f34c288ace5755b674f75b64_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/d9d1f9ceb583884eed74564bb6998e83dc28fdd146fa9963639df597262edaf6_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      }
+    ],
+    "publisher": {
+      "name": "11 bit studios",
+      "searchIndex": "11-bit-studios"
+    },
+    "publishers": [
+      {
+        "name": "11 bit studios",
+        "searchIndex": "11-bit-studios"
+      }
+    ],
+    "developers": [
+      {
+        "name": "11 bit studios",
+        "searchIndex": "11-bit-studios"
+      }
+    ],
+    "supportedOperatingSystems": [
+      {
+        "operatingSystem": {
+          "name": "windows",
+          "versions": "Windows"
+        },
+        "systemRequirements": [
+          {
+            "type": "minimum",
+            "description": "",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Windows 10 or later, 64-bit"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "AMD Ryzen 5 1600, Intel Core i7-6700"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "16 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "AMD Radeon RX 570, nVidia GeForce GTX 1060, Intel Arc A570. 6+ GB video memory"
+              },
+              {
+                "id": "network",
+                "name": "Network:",
+                "description": "Version 12"
+              },
+              {
+                "id": "directx",
+                "name": "DirectX:",
+                "description": "50 GB available space"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "SSD Disk"
+              }
+            ]
+          },
+          {
+            "type": "recommended",
+            "description": "",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Windows 10 or later, 64-bit"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "AMD Ryzen 7 5800X, Intel Core i7-8700K"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "16 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "AMD Radeon RX 6600 XT, nVidia GeForce RTX 2070, Intel Arc A770. 8+ GB video memory"
+              },
+              {
+                "id": "network",
+                "name": "Network:",
+                "description": "Version 12"
+              },
+              {
+                "id": "directx",
+                "name": "DirectX:",
+                "description": "50 GB available space"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "SSD Disk. Graphics (4K): AMD Radeon RX 6800 XT, nVidia GeForce RTX 3080. 10+ GB video memory"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": 87,
+        "name": "Adventure",
+        "level": 1,
+        "slug": "adventure"
+      },
+      {
+        "id": 89,
+        "name": "Building",
+        "level": 2,
+        "slug": "building"
+      },
+      {
+        "id": 102,
+        "name": "Survival",
+        "level": 3,
+        "slug": "survival"
+      }
+    ],
+    "properties": [
+      {
+        "name": "Adventure",
+        "slug": "adventure"
+      },
+      {
+        "name": "Story Rich",
+        "slug": "story-rich"
+      },
+      {
+        "name": "Atmospheric",
+        "slug": "atmospheric"
+      },
+      {
+        "name": "Exploration",
+        "slug": "exploration"
+      },
+      {
+        "name": "Sci-fi",
+        "slug": "sci-fi"
+      },
+      {
+        "name": "Simulation",
+        "slug": "simulation"
+      },
+      {
+        "name": "Science",
+        "slug": "science"
+      },
+      {
+        "name": "Third Person",
+        "slug": "third-person"
+      },
+      {
+        "name": "Management",
+        "slug": "management"
+      },
+      {
+        "name": "OST",
+        "slug": "ost"
+      },
+      {
+        "name": "Survival",
+        "slug": "survival"
+      },
+      {
+        "name": "Resource Management",
+        "slug": "resource-management"
+      },
+      {
+        "name": "Building",
+        "slug": "building"
+      },
+      {
+        "name": "Space",
+        "slug": "space"
+      },
+      {
+        "name": "Crafting",
+        "slug": "crafting"
+      },
+      {
+        "name": "Base Building",
+        "slug": "base-building"
+      },
+      {
+        "name": "Emotional",
+        "slug": "emotional"
+      },
+      {
+        "name": "Psychological",
+        "slug": "psychological"
+      },
+      {
+        "name": "Philosophical",
+        "slug": "philosophical"
+      }
+    ],
+    "features": [
+      {
+        "name": "Achievements",
+        "id": "achievements"
+      },
+      {
+        "name": "Cloud saves",
+        "id": "cloud_saves"
+      },
+      {
+        "name": "Controller support",
+        "id": "controller_support"
+      },
+      {
+        "name": "Overlay",
+        "id": "overlay"
+      },
+      {
+        "name": "Single-player",
+        "id": "single"
+      }
+    ],
+    "editions": [
+      {
+        "id": 1855265933,
+        "name": "Standard Edition",
+        "bonuses": [
+          {
+            "id": 100441,
+            "name": "The Alters",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          }
+        ],
+        "hasProductCard": true,
+        "_links": {
+          "self": {
+            "href": "https://www.gog.com/en/game/the_alters"
+          },
+          "prices": {
+            "href": "https://api.gog.com/products/1855265933/prices?countryCode={country}",
+            "templated": true
+          }
+        }
+      },
+      {
+        "id": 2040865409,
+        "name": "Deluxe Edition",
+        "bonuses": [
+          {
+            "id": 100441,
+            "name": "The Alters",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          },
+          {
+            "id": 100408,
+            "name": "Soundtrack (MP3)",
+            "type": {
+              "name": "audio",
+              "slug": "audio"
+            }
+          },
+          {
+            "id": 100411,
+            "name": "Soundtrack (FLAC)",
+            "type": {
+              "name": "audio",
+              "slug": "audio"
+            }
+          },
+          {
+            "id": 100414,
+            "name": "Soundtrack (WAV)",
+            "type": {
+              "name": "audio",
+              "slug": "audio"
+            }
+          },
+          {
+            "id": 100435,
+            "name": "Deluxe Outfits",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          },
+          {
+            "id": 100438,
+            "name": "Last Variable DLC",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          }
+        ],
+        "hasProductCard": true,
+        "_links": {
+          "self": {
+            "href": "https://www.gog.com/en/game/the_alters_deluxe_edition"
+          },
+          "prices": {
+            "href": "https://api.gog.com/products/2040865409/prices?countryCode={country}",
+            "templated": true
+          }
+        }
+      }
+    ]
+  }
+}

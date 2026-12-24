@@ -1,0 +1,847 @@
+{
+  "id": 1242384383,
+  "title": "Dragon's Dogma: Dark Arisen",
+  "purchase_link": "https://www.gog.com/en/checkout/manual/dragons_dogma_dark_arisen",
+  "slug": "dragons_dogma_dark_arisen",
+  "content_system_compatibility": {
+    "windows": true,
+    "osx": false,
+    "linux": false
+  },
+  "languages": {
+    "de": "Deutsch",
+    "en": "English",
+    "es": "español",
+    "fr": "français",
+    "it": "italiano",
+    "jp": "日本語"
+  },
+  "links": {
+    "purchase_link": "https://www.gog.com/en/checkout/manual/dragons_dogma_dark_arisen",
+    "product_card": "https://www.gog.com/game/dragons_dogma_dark_arisen",
+    "support": "https://www.gog.com/support/dragons_dogma_dark_arisen",
+    "forum": "https://www.gog.com/forum/dragons_dogma_dark_arisen"
+  },
+  "in_development": {
+    "active": false,
+    "until": null
+  },
+  "is_secret": false,
+  "is_installable": true,
+  "game_type": "game",
+  "is_pre_order": false,
+  "release_date": "2017-06-05T14:50:00+0200",
+  "images": {
+    "background": "//images-2.gog-statics.com/c75d43d1ca6bbf8ee02addf8e4434c5622c64f0b28d75c2416413cf323055868.jpg",
+    "logo": "//images-3.gog-statics.com/584f5d8883c707f2c1c8a0e47c91174b4269b1c2748e2241d3df42739339d5af_glx_logo.jpg",
+    "logo2x": "//images-1.gog-statics.com/584f5d8883c707f2c1c8a0e47c91174b4269b1c2748e2241d3df42739339d5af_glx_logo_2x.jpg",
+    "sidebarIcon": "//images-2.gog-statics.com/bea15b1570dc93a99a6ed62c5c3db4537d2737cb6b6d4c2583bf6ce724187f59_sbicon.png",
+    "sidebarIcon2x": "//images-2.gog-statics.com/bea15b1570dc93a99a6ed62c5c3db4537d2737cb6b6d4c2583bf6ce724187f59_sbicon_2x.png",
+    "menuNotificationAv": "//images-2.gog-statics.com/bea15b1570dc93a99a6ed62c5c3db4537d2737cb6b6d4c2583bf6ce724187f59_menu_notification_av.png",
+    "menuNotificationAv2": "//images-2.gog-statics.com/bea15b1570dc93a99a6ed62c5c3db4537d2737cb6b6d4c2583bf6ce724187f59_menu_notification_av2.png",
+    "icon": "//images-1.gog-statics.com/bea15b1570dc93a99a6ed62c5c3db4537d2737cb6b6d4c2583bf6ce724187f59.png"
+  },
+  "dlcs": [],
+  "downloads": {
+    "installers": [
+      {
+        "id": "installer_windows_de",
+        "name": "Dragon's Dogma: Dark Arisen",
+        "os": "windows",
+        "language": "de",
+        "language_full": "Deutsch",
+        "version": "1.0.0.18",
+        "total_size": 20813185024,
+        "files": [
+          {
+            "id": "de1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/de1installer0"
+          },
+          {
+            "id": "de1installer1",
+            "size": 4292870144,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/de1installer1"
+          },
+          {
+            "id": "de1installer2",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/de1installer2"
+          },
+          {
+            "id": "de1installer3",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/de1installer3"
+          },
+          {
+            "id": "de1installer4",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/de1installer4"
+          },
+          {
+            "id": "de1installer5",
+            "size": 3637510144,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/de1installer5"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_en",
+        "name": "Dragon's Dogma: Dark Arisen",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "1.0.0.18",
+        "total_size": 20791164928,
+        "files": [
+          {
+            "id": "en1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/en1installer0"
+          },
+          {
+            "id": "en1installer1",
+            "size": 4292870144,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/en1installer1"
+          },
+          {
+            "id": "en1installer2",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/en1installer2"
+          },
+          {
+            "id": "en1installer3",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/en1installer3"
+          },
+          {
+            "id": "en1installer4",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/en1installer4"
+          },
+          {
+            "id": "en1installer5",
+            "size": 3615490048,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/en1installer5"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_es",
+        "name": "Dragon's Dogma: Dark Arisen",
+        "os": "windows",
+        "language": "es",
+        "language_full": "español",
+        "version": "1.0.0.18",
+        "total_size": 20791164928,
+        "files": [
+          {
+            "id": "es1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/es1installer0"
+          },
+          {
+            "id": "es1installer1",
+            "size": 4292870144,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/es1installer1"
+          },
+          {
+            "id": "es1installer2",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/es1installer2"
+          },
+          {
+            "id": "es1installer3",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/es1installer3"
+          },
+          {
+            "id": "es1installer4",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/es1installer4"
+          },
+          {
+            "id": "es1installer5",
+            "size": 3615490048,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/es1installer5"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_fr",
+        "name": "Dragon's Dogma: Dark Arisen",
+        "os": "windows",
+        "language": "fr",
+        "language_full": "français",
+        "version": "1.0.0.18",
+        "total_size": 20813185024,
+        "files": [
+          {
+            "id": "fr1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/fr1installer0"
+          },
+          {
+            "id": "fr1installer1",
+            "size": 4292870144,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/fr1installer1"
+          },
+          {
+            "id": "fr1installer2",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/fr1installer2"
+          },
+          {
+            "id": "fr1installer3",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/fr1installer3"
+          },
+          {
+            "id": "fr1installer4",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/fr1installer4"
+          },
+          {
+            "id": "fr1installer5",
+            "size": 3637510144,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/fr1installer5"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_it",
+        "name": "Dragon's Dogma: Dark Arisen",
+        "os": "windows",
+        "language": "it",
+        "language_full": "italiano",
+        "version": "1.0.0.18",
+        "total_size": 20791164928,
+        "files": [
+          {
+            "id": "it1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/it1installer0"
+          },
+          {
+            "id": "it1installer1",
+            "size": 4292870144,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/it1installer1"
+          },
+          {
+            "id": "it1installer2",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/it1installer2"
+          },
+          {
+            "id": "it1installer3",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/it1installer3"
+          },
+          {
+            "id": "it1installer4",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/it1installer4"
+          },
+          {
+            "id": "it1installer5",
+            "size": 3615490048,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/it1installer5"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_jp",
+        "name": "Dragon's Dogma: Dark Arisen",
+        "os": "windows",
+        "language": "jp",
+        "language_full": "日本語",
+        "version": "1.0.0.18",
+        "total_size": 20791164928,
+        "files": [
+          {
+            "id": "jp1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/jp1installer0"
+          },
+          {
+            "id": "jp1installer1",
+            "size": 4292870144,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/jp1installer1"
+          },
+          {
+            "id": "jp1installer2",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/jp1installer2"
+          },
+          {
+            "id": "jp1installer3",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/jp1installer3"
+          },
+          {
+            "id": "jp1installer4",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/jp1installer4"
+          },
+          {
+            "id": "jp1installer5",
+            "size": 3615490048,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/installer/jp1installer5"
+          }
+        ]
+      }
+    ],
+    "patches": [
+      {
+        "id": "en1patch0",
+        "name": "1.0.0.18",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "12349 -> 12573",
+        "total_size": 3145728,
+        "files": [
+          {
+            "id": "en1patch0",
+            "size": 3145728,
+            "downlink": "https://api.gog.com/products/1242384383/downlink/patch/en1patch0"
+          }
+        ]
+      }
+    ],
+    "language_packs": [],
+    "bonus_content": []
+  },
+  "expanded_dlcs": [],
+  "description": {
+    "lead": "Set in a huge open world, <strong>Dragon’s Dogma: Dark Arisen</strong> presents a rewarding action combat experience. Players embark on an epic adventure in a rich, living world with three AI companions, known as Pawns. These partners fight independently, demonstrating prowess and ability that they have developed based on traits learned from each player. Players can share these Pawns online and reap rewards of treasure, tips and strategy hints for taking down the terrifying enemies. Pawns can also be borrowed when specific skills are needed to complete various challenging quests.\n<br>\n<ul><li><b>Dynamic combat experience</b> – Cut off the four heads of a Hydra, climb atop griffins and fight airborne, or defeat dragons and other creatures by finding out their weaknesses.</li><li><b>Tons of content</b> – Includes all previously released DLCs, pre-order bonuses, retailer-exclusives, and the Dark Arisen expansion content. Features the highly praised combat experience and rich customization, plus a huge underground realm to explore with terrifying monsters.</li><li><b>Customization options galore</b> – Nine different vocations for players to choose from with a variety of skill options for each, armor that can be upgraded and enhanced, plus Pawn companions that can be trained to fit your desired combat style.</li><li><b>Stunning visuals</b> – Beautiful high res graphics with increased fidelity.</li><li><b>Full GOG GALAXY platform support</b> – Includes Achievements, Cloud Save, Pawn Hiring between players, Trading, and Leaderboards.</li><li><b>Expanded controller support</b> – In addition to supporting the traditional keyboard and mouse control scheme, the game natively supports Xbox 360, Xbox One, and other DirectInput-based game pads such as the DualShock controller.</li><li><b>New Achievements</b> - 9 brand new Achievements for both new and returning Dragon’s Dogma fans! Get ready to delve deep into Bitterblack Isle…</li></ul>",
+    "full": "Set in a huge open world, <strong>Dragon’s Dogma: Dark Arisen</strong> presents a rewarding action combat experience. Players embark on an epic adventure in a rich, living world with three AI companions, known as Pawns. These partners fight independently, demonstrating prowess and ability that they have developed based on traits learned from each player. Players can share these Pawns online and reap rewards of treasure, tips and strategy hints for taking down the terrifying enemies. Pawns can also be borrowed when specific skills are needed to complete various challenging quests.\n<br>\n<ul><li><b>Dynamic combat experience</b> – Cut off the four heads of a Hydra, climb atop griffins and fight airborne, or defeat dragons and other creatures by finding out their weaknesses.</li><li><b>Tons of content</b> – Includes all previously released DLCs, pre-order bonuses, retailer-exclusives, and the Dark Arisen expansion content. Features the highly praised combat experience and rich customization, plus a huge underground realm to explore with terrifying monsters.</li><li><b>Customization options galore</b> – Nine different vocations for players to choose from with a variety of skill options for each, armor that can be upgraded and enhanced, plus Pawn companions that can be trained to fit your desired combat style.</li><li><b>Stunning visuals</b> – Beautiful high res graphics with increased fidelity.</li><li><b>Full GOG GALAXY platform support</b> – Includes Achievements, Cloud Save, Pawn Hiring between players, Trading, and Leaderboards.</li><li><b>Expanded controller support</b> – In addition to supporting the traditional keyboard and mouse control scheme, the game natively supports Xbox 360, Xbox One, and other DirectInput-based game pads such as the DualShock controller.</li><li><b>New Achievements</b> - 9 brand new Achievements for both new and returning Dragon’s Dogma fans! Get ready to delve deep into Bitterblack Isle…</li></ul>\n<br>\n<ul><li><b>Dynamic combat experience</b> – Cut off the four heads of a Hydra, climb atop griffins and fight airborne, or defeat dragons and other creatures by finding out their weaknesses.</li><li><br><b>Tons of content</b> – Includes all previously released DLCs, pre-order bonuses, retailer-exclusives, and the Dark Arisen expansion content. Features the highly praised combat experience and rich customization, plus a huge underground realm to explore with terrifying monsters.</li><li><br><b>Customization options galore</b> – Nine different vocations for players to choose from with a variety of skill options for each, armor that can be upgraded and enhanced, plus Pawn companions that can be trained to fit your desired combat style.</li><li><br><b>Stunning visuals</b> – Beautiful high res graphics with increased fidelity.</li><li><br><b>Full GOG GALAXY platform support</b> – Includes Achievements, Cloud Save, Pawn Hiring between players, Trading, and Leaderboards.</li><li><br><b>Expanded controller support</b> – In addition to supporting the traditional keyboard and mouse control scheme, the game natively supports Xbox 360, Xbox One, and other DirectInput-based game pads such as the DualShock controller.</li><li><br><b>New Achievements</b> - 9 brand new Achievements for both new and returning Dragon’s Dogma fans! Get ready to delve deep into Bitterblack Isle…</li></ul>",
+    "whats_cool_about_it": "<b>Dynamic combat experience</b> – Cut off the four heads of a Hydra, climb atop griffins and fight airborne, or defeat dragons and other creatures by finding out their weaknesses.\n<br><b>Tons of content</b> – Includes all previously released DLCs, pre-order bonuses, retailer-exclusives, and the Dark Arisen expansion content. Features the highly praised combat experience and rich customization, plus a huge underground realm to explore with terrifying monsters.\n<br><b>Customization options galore</b> – Nine different vocations for players to choose from with a variety of skill options for each, armor that can be upgraded and enhanced, plus Pawn companions that can be trained to fit your desired combat style.\n<br><b>Stunning visuals</b> – Beautiful high res graphics with increased fidelity.\n<br><b>Full GOG GALAXY platform support</b> – Includes Achievements, Cloud Save, Pawn Hiring between players, Trading, and Leaderboards.\n<br><b>Expanded controller support</b> – In addition to supporting the traditional keyboard and mouse control scheme, the game natively supports Xbox 360, Xbox One, and other DirectInput-based game pads such as the DualShock controller.\n<br><b>New Achievements</b> - 9 brand new Achievements for both new and returning Dragon’s Dogma fans! Get ready to delve deep into Bitterblack Isle…"
+  },
+  "screenshots": [
+    {
+      "image_id": "45e7723f34f2252bca4c188b641fcf24503193aa9716e76a8b46a59d31230945",
+      "formatter_template_url": "https://images-1.gog-statics.com/45e7723f34f2252bca4c188b641fcf24503193aa9716e76a8b46a59d31230945_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/45e7723f34f2252bca4c188b641fcf24503193aa9716e76a8b46a59d31230945_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/45e7723f34f2252bca4c188b641fcf24503193aa9716e76a8b46a59d31230945_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/45e7723f34f2252bca4c188b641fcf24503193aa9716e76a8b46a59d31230945_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/45e7723f34f2252bca4c188b641fcf24503193aa9716e76a8b46a59d31230945_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/45e7723f34f2252bca4c188b641fcf24503193aa9716e76a8b46a59d31230945_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/45e7723f34f2252bca4c188b641fcf24503193aa9716e76a8b46a59d31230945_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "d20e95900beaa6fee70a431ecb3ce562aacbc1eefe8950579ceb66d84f90534c",
+      "formatter_template_url": "https://images-3.gog-statics.com/d20e95900beaa6fee70a431ecb3ce562aacbc1eefe8950579ceb66d84f90534c_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/d20e95900beaa6fee70a431ecb3ce562aacbc1eefe8950579ceb66d84f90534c_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/d20e95900beaa6fee70a431ecb3ce562aacbc1eefe8950579ceb66d84f90534c_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/d20e95900beaa6fee70a431ecb3ce562aacbc1eefe8950579ceb66d84f90534c_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/d20e95900beaa6fee70a431ecb3ce562aacbc1eefe8950579ceb66d84f90534c_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/d20e95900beaa6fee70a431ecb3ce562aacbc1eefe8950579ceb66d84f90534c_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/d20e95900beaa6fee70a431ecb3ce562aacbc1eefe8950579ceb66d84f90534c_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "040658a2143c3ad49ec24ceb37649005ac2865675c1ea4e7ed35a751de420746",
+      "formatter_template_url": "https://images-4.gog-statics.com/040658a2143c3ad49ec24ceb37649005ac2865675c1ea4e7ed35a751de420746_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/040658a2143c3ad49ec24ceb37649005ac2865675c1ea4e7ed35a751de420746_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/040658a2143c3ad49ec24ceb37649005ac2865675c1ea4e7ed35a751de420746_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/040658a2143c3ad49ec24ceb37649005ac2865675c1ea4e7ed35a751de420746_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/040658a2143c3ad49ec24ceb37649005ac2865675c1ea4e7ed35a751de420746_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/040658a2143c3ad49ec24ceb37649005ac2865675c1ea4e7ed35a751de420746_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/040658a2143c3ad49ec24ceb37649005ac2865675c1ea4e7ed35a751de420746_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "672cec22c869b977e7842bb8556c8f098fa04bead3a62b463c3fd390952b7887",
+      "formatter_template_url": "https://images-1.gog-statics.com/672cec22c869b977e7842bb8556c8f098fa04bead3a62b463c3fd390952b7887_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/672cec22c869b977e7842bb8556c8f098fa04bead3a62b463c3fd390952b7887_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/672cec22c869b977e7842bb8556c8f098fa04bead3a62b463c3fd390952b7887_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/672cec22c869b977e7842bb8556c8f098fa04bead3a62b463c3fd390952b7887_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/672cec22c869b977e7842bb8556c8f098fa04bead3a62b463c3fd390952b7887_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/672cec22c869b977e7842bb8556c8f098fa04bead3a62b463c3fd390952b7887_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/672cec22c869b977e7842bb8556c8f098fa04bead3a62b463c3fd390952b7887_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "1e49b76ac80380109ba2b4f1bbc1a6d632e3530ab059fb27022cbff1918d05ee",
+      "formatter_template_url": "https://images-2.gog-statics.com/1e49b76ac80380109ba2b4f1bbc1a6d632e3530ab059fb27022cbff1918d05ee_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/1e49b76ac80380109ba2b4f1bbc1a6d632e3530ab059fb27022cbff1918d05ee_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/1e49b76ac80380109ba2b4f1bbc1a6d632e3530ab059fb27022cbff1918d05ee_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/1e49b76ac80380109ba2b4f1bbc1a6d632e3530ab059fb27022cbff1918d05ee_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/1e49b76ac80380109ba2b4f1bbc1a6d632e3530ab059fb27022cbff1918d05ee_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/1e49b76ac80380109ba2b4f1bbc1a6d632e3530ab059fb27022cbff1918d05ee_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/1e49b76ac80380109ba2b4f1bbc1a6d632e3530ab059fb27022cbff1918d05ee_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "f55de8fb0ce4b15d86851bf1eb9a9d1e352784812122b28691ddbc1127a70823",
+      "formatter_template_url": "https://images-2.gog-statics.com/f55de8fb0ce4b15d86851bf1eb9a9d1e352784812122b28691ddbc1127a70823_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/f55de8fb0ce4b15d86851bf1eb9a9d1e352784812122b28691ddbc1127a70823_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/f55de8fb0ce4b15d86851bf1eb9a9d1e352784812122b28691ddbc1127a70823_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/f55de8fb0ce4b15d86851bf1eb9a9d1e352784812122b28691ddbc1127a70823_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/f55de8fb0ce4b15d86851bf1eb9a9d1e352784812122b28691ddbc1127a70823_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/f55de8fb0ce4b15d86851bf1eb9a9d1e352784812122b28691ddbc1127a70823_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/f55de8fb0ce4b15d86851bf1eb9a9d1e352784812122b28691ddbc1127a70823_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "075c9b7321f6652d663ad73807edb5030ab43ce57d61c6c09e1c91e6146221d7",
+      "formatter_template_url": "https://images-2.gog-statics.com/075c9b7321f6652d663ad73807edb5030ab43ce57d61c6c09e1c91e6146221d7_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/075c9b7321f6652d663ad73807edb5030ab43ce57d61c6c09e1c91e6146221d7_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/075c9b7321f6652d663ad73807edb5030ab43ce57d61c6c09e1c91e6146221d7_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/075c9b7321f6652d663ad73807edb5030ab43ce57d61c6c09e1c91e6146221d7_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/075c9b7321f6652d663ad73807edb5030ab43ce57d61c6c09e1c91e6146221d7_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/075c9b7321f6652d663ad73807edb5030ab43ce57d61c6c09e1c91e6146221d7_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/075c9b7321f6652d663ad73807edb5030ab43ce57d61c6c09e1c91e6146221d7_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "a930859a82ba6672acb30303d972efe030df0ce0669fc3ca99ce1dc56b044c0d",
+      "formatter_template_url": "https://images-2.gog-statics.com/a930859a82ba6672acb30303d972efe030df0ce0669fc3ca99ce1dc56b044c0d_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/a930859a82ba6672acb30303d972efe030df0ce0669fc3ca99ce1dc56b044c0d_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/a930859a82ba6672acb30303d972efe030df0ce0669fc3ca99ce1dc56b044c0d_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/a930859a82ba6672acb30303d972efe030df0ce0669fc3ca99ce1dc56b044c0d_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/a930859a82ba6672acb30303d972efe030df0ce0669fc3ca99ce1dc56b044c0d_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/a930859a82ba6672acb30303d972efe030df0ce0669fc3ca99ce1dc56b044c0d_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/a930859a82ba6672acb30303d972efe030df0ce0669fc3ca99ce1dc56b044c0d_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "599827659ade67abaf4ae83b94b5f58f22241dfe0330a706bbf0082a6a057148",
+      "formatter_template_url": "https://images-1.gog-statics.com/599827659ade67abaf4ae83b94b5f58f22241dfe0330a706bbf0082a6a057148_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/599827659ade67abaf4ae83b94b5f58f22241dfe0330a706bbf0082a6a057148_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/599827659ade67abaf4ae83b94b5f58f22241dfe0330a706bbf0082a6a057148_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/599827659ade67abaf4ae83b94b5f58f22241dfe0330a706bbf0082a6a057148_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/599827659ade67abaf4ae83b94b5f58f22241dfe0330a706bbf0082a6a057148_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/599827659ade67abaf4ae83b94b5f58f22241dfe0330a706bbf0082a6a057148_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/599827659ade67abaf4ae83b94b5f58f22241dfe0330a706bbf0082a6a057148_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "d5454e7ef5a2ad49de0a93640d646e7b9177d048a559c723132dd5836a38beda",
+      "formatter_template_url": "https://images-4.gog-statics.com/d5454e7ef5a2ad49de0a93640d646e7b9177d048a559c723132dd5836a38beda_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/d5454e7ef5a2ad49de0a93640d646e7b9177d048a559c723132dd5836a38beda_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/d5454e7ef5a2ad49de0a93640d646e7b9177d048a559c723132dd5836a38beda_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/d5454e7ef5a2ad49de0a93640d646e7b9177d048a559c723132dd5836a38beda_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/d5454e7ef5a2ad49de0a93640d646e7b9177d048a559c723132dd5836a38beda_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/d5454e7ef5a2ad49de0a93640d646e7b9177d048a559c723132dd5836a38beda_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/d5454e7ef5a2ad49de0a93640d646e7b9177d048a559c723132dd5836a38beda_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "c886bd844728ee420b49f97ced2a64ea9494811c8cdd46ebffc222e9bdd9ab71",
+      "formatter_template_url": "https://images-3.gog-statics.com/c886bd844728ee420b49f97ced2a64ea9494811c8cdd46ebffc222e9bdd9ab71_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/c886bd844728ee420b49f97ced2a64ea9494811c8cdd46ebffc222e9bdd9ab71_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/c886bd844728ee420b49f97ced2a64ea9494811c8cdd46ebffc222e9bdd9ab71_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/c886bd844728ee420b49f97ced2a64ea9494811c8cdd46ebffc222e9bdd9ab71_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/c886bd844728ee420b49f97ced2a64ea9494811c8cdd46ebffc222e9bdd9ab71_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/c886bd844728ee420b49f97ced2a64ea9494811c8cdd46ebffc222e9bdd9ab71_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/c886bd844728ee420b49f97ced2a64ea9494811c8cdd46ebffc222e9bdd9ab71_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "8a419736463d92c8104cf1cad183e24be0327814bc4b767e0ee952616de0e8b5",
+      "formatter_template_url": "https://images-1.gog-statics.com/8a419736463d92c8104cf1cad183e24be0327814bc4b767e0ee952616de0e8b5_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/8a419736463d92c8104cf1cad183e24be0327814bc4b767e0ee952616de0e8b5_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/8a419736463d92c8104cf1cad183e24be0327814bc4b767e0ee952616de0e8b5_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/8a419736463d92c8104cf1cad183e24be0327814bc4b767e0ee952616de0e8b5_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/8a419736463d92c8104cf1cad183e24be0327814bc4b767e0ee952616de0e8b5_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/8a419736463d92c8104cf1cad183e24be0327814bc4b767e0ee952616de0e8b5_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/8a419736463d92c8104cf1cad183e24be0327814bc4b767e0ee952616de0e8b5_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "1d07cc9a2088a501c81827aabf46dc370f378f32b5ea84e64a66a1a0e8a92100",
+      "formatter_template_url": "https://images-3.gog-statics.com/1d07cc9a2088a501c81827aabf46dc370f378f32b5ea84e64a66a1a0e8a92100_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/1d07cc9a2088a501c81827aabf46dc370f378f32b5ea84e64a66a1a0e8a92100_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/1d07cc9a2088a501c81827aabf46dc370f378f32b5ea84e64a66a1a0e8a92100_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/1d07cc9a2088a501c81827aabf46dc370f378f32b5ea84e64a66a1a0e8a92100_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/1d07cc9a2088a501c81827aabf46dc370f378f32b5ea84e64a66a1a0e8a92100_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/1d07cc9a2088a501c81827aabf46dc370f378f32b5ea84e64a66a1a0e8a92100_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/1d07cc9a2088a501c81827aabf46dc370f378f32b5ea84e64a66a1a0e8a92100_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "58eee5399bb1f81faf275ef062ee6434be3af9940af0785dcd93da6e07808dd9",
+      "formatter_template_url": "https://images-1.gog-statics.com/58eee5399bb1f81faf275ef062ee6434be3af9940af0785dcd93da6e07808dd9_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/58eee5399bb1f81faf275ef062ee6434be3af9940af0785dcd93da6e07808dd9_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/58eee5399bb1f81faf275ef062ee6434be3af9940af0785dcd93da6e07808dd9_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/58eee5399bb1f81faf275ef062ee6434be3af9940af0785dcd93da6e07808dd9_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/58eee5399bb1f81faf275ef062ee6434be3af9940af0785dcd93da6e07808dd9_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/58eee5399bb1f81faf275ef062ee6434be3af9940af0785dcd93da6e07808dd9_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/58eee5399bb1f81faf275ef062ee6434be3af9940af0785dcd93da6e07808dd9_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "2baec193343e54dc8e6d2eccc30e6cd09be3b766f1e12962270b7c4de6add7f6",
+      "formatter_template_url": "https://images-3.gog-statics.com/2baec193343e54dc8e6d2eccc30e6cd09be3b766f1e12962270b7c4de6add7f6_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/2baec193343e54dc8e6d2eccc30e6cd09be3b766f1e12962270b7c4de6add7f6_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/2baec193343e54dc8e6d2eccc30e6cd09be3b766f1e12962270b7c4de6add7f6_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/2baec193343e54dc8e6d2eccc30e6cd09be3b766f1e12962270b7c4de6add7f6_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/2baec193343e54dc8e6d2eccc30e6cd09be3b766f1e12962270b7c4de6add7f6_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/2baec193343e54dc8e6d2eccc30e6cd09be3b766f1e12962270b7c4de6add7f6_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/2baec193343e54dc8e6d2eccc30e6cd09be3b766f1e12962270b7c4de6add7f6_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "fe8de6c2bf5c323f5173bf063d5263484feeb556e1fd06fe5343f091297a4fd2",
+      "formatter_template_url": "https://images-1.gog-statics.com/fe8de6c2bf5c323f5173bf063d5263484feeb556e1fd06fe5343f091297a4fd2_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/fe8de6c2bf5c323f5173bf063d5263484feeb556e1fd06fe5343f091297a4fd2_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/fe8de6c2bf5c323f5173bf063d5263484feeb556e1fd06fe5343f091297a4fd2_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/fe8de6c2bf5c323f5173bf063d5263484feeb556e1fd06fe5343f091297a4fd2_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/fe8de6c2bf5c323f5173bf063d5263484feeb556e1fd06fe5343f091297a4fd2_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/fe8de6c2bf5c323f5173bf063d5263484feeb556e1fd06fe5343f091297a4fd2_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/fe8de6c2bf5c323f5173bf063d5263484feeb556e1fd06fe5343f091297a4fd2_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "faf701925493eabe4213f024b8b5091cc215ef6d60cfaa11e60828a6f3ba3b17",
+      "formatter_template_url": "https://images-3.gog-statics.com/faf701925493eabe4213f024b8b5091cc215ef6d60cfaa11e60828a6f3ba3b17_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/faf701925493eabe4213f024b8b5091cc215ef6d60cfaa11e60828a6f3ba3b17_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/faf701925493eabe4213f024b8b5091cc215ef6d60cfaa11e60828a6f3ba3b17_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/faf701925493eabe4213f024b8b5091cc215ef6d60cfaa11e60828a6f3ba3b17_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/faf701925493eabe4213f024b8b5091cc215ef6d60cfaa11e60828a6f3ba3b17_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/faf701925493eabe4213f024b8b5091cc215ef6d60cfaa11e60828a6f3ba3b17_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/faf701925493eabe4213f024b8b5091cc215ef6d60cfaa11e60828a6f3ba3b17_ggvgl_2x.jpg"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "video_url": "https://fast.wistia.net/embed/iframe/dwip3x0m3y",
+      "thumbnail_url": "https://embed-ssl.wistia.com/deliveries/3e8099a7412b3f6712ab2c7660074b2a5ce0c888.jpg",
+      "provider": "wistia"
+    },
+    {
+      "video_url": "https://www.youtube.com/embed/BLXBi_cnxec?wmode=opaque&rel=0",
+      "thumbnail_url": "https://img.youtube.com/vi/BLXBi_cnxec/hqdefault.jpg",
+      "provider": "youtube"
+    }
+  ],
+  "related_products": [],
+  "changelog": "<h4>Update 1.0.18 (8th June 2017)</h4><ul>\n<li>fixed an issue with saves sometimes becoming corrupted while switching between offline and online modes</li>\n</ul>"
+}
