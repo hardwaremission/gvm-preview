@@ -1,0 +1,1241 @@
+{
+  "inDevelopment": {
+    "active": false
+  },
+  "copyrights": "© 2023 CD PROJEKT S.A. All rights reserved. CD PROJEKT, the CD PROJEKT logo, Cyberpunk, Cyberpunk 2077, the Cyberpunk 2077 logo, Johnny Silverhand, Phantom Liberty and the SAMURAI logo are trademarks and/or registered trademarks of CD PROJEKT S.A. in the US and/or other countries.",
+  "isUsingDosBox": false,
+  "technologies": [],
+  "releaseStatus": "default",
+  "bundleType": "standard_bundle",
+  "description": "<p>\r\n<img src=\"https://items.gog.com/not_a_cp_pl/en11.png\">\r\n</p>\r\n\r\n<p>\r\n&nbsp;\r\n</p>\r\n\r\n<p>\r\nCyberpunk 2077 is an open-world, action-adventure RPG set in Night City, a megalopolis obsessed with power, glamour, and body modification. Play as V, a cyberpunk mercenary, and take on the most powerful forces of the city in a fight for glory and survival. Legends will be made here. What will yours be?&nbsp;<br>\r\n<br>\r\n<img src=\"https://items.gog.com/not_a_cp_ue/Cyberpunk2077_UE_970x300_EXPERIENCE_EN.png\"> <img src=\"https://items.gog.com/not_a_cp_ue/Cyberpunk2077_UE_970x300_CREATE_EN.png\"> <img src=\"https://items.gog.com/not_a_cp_ue/Cyberpunk2077_UE_970x300_FUTURE_EN.png\"> <img src=\"https://items.gog.com/not_a_cp_ue/Cyberpunk2077_UE_970x300_LEGEND_EN.png\"> <img src=\"https://items.gog.com/not_a_cp_ue/Cyberpunk2077_UE_970x300_STORY_EN.png\"> <img src=\"https://items.gog.com/not_a_cp_ue/Cyberpunk2077_UE_970x300_ITEMS_EN.png\">\r\n</p>",
+  "size": 0,
+  "overview": "<p>\r\n<img src=\"https://items.gog.com/not_a_cp_pl/en11.png\">\r\n</p>\r\n\r\n<p>\r\n&nbsp;\r\n</p>\r\n\r\n<p>\r\nCyberpunk 2077 is an open-world, action-adventure RPG set in Night City, a megalopolis obsessed with power, glamour, and body modification. Play as V, a cyberpunk mercenary, and take on the most powerful forces of the city in a fight for glory and survival. Legends will be made here. What will yours be?&nbsp;<br>\r\n<br>\r\n<img src=\"https://items.gog.com/not_a_cp_ue/Cyberpunk2077_UE_970x300_EXPERIENCE_EN.png\"> <img src=\"https://items.gog.com/not_a_cp_ue/Cyberpunk2077_UE_970x300_CREATE_EN.png\"> <img src=\"https://items.gog.com/not_a_cp_ue/Cyberpunk2077_UE_970x300_FUTURE_EN.png\"> <img src=\"https://items.gog.com/not_a_cp_ue/Cyberpunk2077_UE_970x300_LEGEND_EN.png\"> <img src=\"https://items.gog.com/not_a_cp_ue/Cyberpunk2077_UE_970x300_STORY_EN.png\"> <img src=\"https://items.gog.com/not_a_cp_ue/Cyberpunk2077_UE_970x300_ITEMS_EN.png\">\r\n</p>",
+  "featuresDescription": "",
+  "_links": {
+    "self": {
+      "href": "https://api.gog.com/v2/games/1274966284?locale=en-US"
+    },
+    "store": {
+      "href": "https://www.gog.com/en/game/cyberpunk_2077_ultimate_edition"
+    },
+    "support": {
+      "href": "https://www.gog.com/support/cyberpunk_2077_ultimate_edition"
+    },
+    "forum": {
+      "href": "https://www.gog.com/forum/cyberpunk_2077"
+    },
+    "icon": {
+      "href": "https://images.gog-statics.com/9eaa509e5197ccaea584448964880640dc52a5a46a867507de2cd5e9b4997250.png"
+    },
+    "iconSquare": {
+      "href": "https://images.gog-statics.com/7b62bd1cf14963aa68f05683b434168ebec7fcbbb6f52cfb90ffe4edc6bc954e.png"
+    },
+    "logo": {
+      "href": "https://images.gog-statics.com/3e9fd0728cf8903162b52842f55f9ed01aef9ea0de6f7dadf48d92e61bd5d67a.png"
+    },
+    "boxArtImage": {
+      "href": "https://images.gog-statics.com/499f5ff7f05b67c5d0cdcf94ac60915b4ac7c4bd8b5ad3b94585c5f4945cbf38.jpg"
+    },
+    "backgroundImage": {
+      "href": "https://images.gog-statics.com/3cda9e3401ceee851d044f8816efeb070419bd2ca426060baf640f96507cce5c.jpg"
+    },
+    "galaxyBackgroundImage": {
+      "href": "https://images.gog-statics.com/262d408c0d0a5edc2bf69ca026e00261c574ac250d5c3cb19d4c21beee420e54.jpg"
+    },
+    "includesGames": [
+      {
+        "href": "https://api.gog.com/v2/games/1256837418?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/1423049311?locale=en-US"
+      }
+    ]
+  },
+  "_embedded": {
+    "product": {
+      "isAvailableForSale": true,
+      "isVisibleInCatalog": true,
+      "isPreorder": false,
+      "isVisibleInAccount": true,
+      "id": 1274966284,
+      "title": "Cyberpunk 2077: Ultimate Edition",
+      "isInstallable": true,
+      "globalReleaseDate": "2023-09-26T00:00:00+02:00",
+      "hasProductCard": true,
+      "gogReleaseDate": "2023-09-26T00:50:00+02:00",
+      "category": "PACK",
+      "hasPatrons": false,
+      "hasHowLongToBeatInformation": true,
+      "hasDreamlistStories": true,
+      "hasOpenCriticInformation": true,
+      "hasFaqInformation": true,
+      "isSecret": true,
+      "_links": {
+        "image": {
+          "href": "https://images.gog-statics.com/257b1513b1de9146a3e003b3766f14b0073f0152c4eddc01223dc3585ba50320_{formatter}.png",
+          "templated": true,
+          "formatters": [
+            "800",
+            "1600",
+            "glx_logo",
+            "glx_logo_2x",
+            "product_630",
+            "product_630_2x"
+          ]
+        },
+        "checkout": {
+          "href": "https://www.gog.com/en/checkout/manual/1274966284"
+        },
+        "prices": {
+          "href": "https://api.gog.com/products/1274966284/prices?countryCode={country}",
+          "templated": true
+        }
+      }
+    },
+    "productType": "PACK",
+    "localizations": [
+      {
+        "_embedded": {
+          "language": {
+            "code": "ar",
+            "name": "Arabic"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "br",
+            "name": "Portuguese (Brazilian)"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "br",
+            "name": "Portuguese (Brazilian)"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "cn",
+            "name": "Chinese Simplified"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "cn",
+            "name": "Chinese Simplified"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "cz",
+            "name": "Czech"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "de",
+            "name": "German"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "de",
+            "name": "German"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "es",
+            "name": "Spanish"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "es",
+            "name": "Spanish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "es_mx",
+            "name": "Latin American Spanish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "fr",
+            "name": "French"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "fr",
+            "name": "French"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "hu",
+            "name": "Hungarian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "it",
+            "name": "Italian"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "it",
+            "name": "Italian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "jp",
+            "name": "Japanese"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "jp",
+            "name": "Japanese"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "ko",
+            "name": "Korean"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "ko",
+            "name": "Korean"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "pl",
+            "name": "Polish"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "pl",
+            "name": "Polish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "ru",
+            "name": "Russian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "th",
+            "name": "Thai"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "tr",
+            "name": "Turkish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "uk",
+            "name": "Ukrainian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "zh",
+            "name": "Chinese Traditional"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      }
+    ],
+    "videos": [
+      {
+        "provider": "youtube",
+        "videoId": "X7OHx3MfJUQ",
+        "thumbnailId": "X7OHx3MfJUQ",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/X7OHx3MfJUQ?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/X7OHx3MfJUQ/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "Gl7DW-GFKks",
+        "thumbnailId": "Gl7DW-GFKks",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/Gl7DW-GFKks?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/Gl7DW-GFKks/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "tId4cs3ml-E",
+        "thumbnailId": "tId4cs3ml-E",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/tId4cs3ml-E?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/tId4cs3ml-E/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "zBrkG3aeWCc",
+        "thumbnailId": "zBrkG3aeWCc",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/zBrkG3aeWCc?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/zBrkG3aeWCc/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "oA-MJpUXZFM",
+        "thumbnailId": "oA-MJpUXZFM",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/oA-MJpUXZFM?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/oA-MJpUXZFM/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "OW6KJ0vjPz8",
+        "thumbnailId": "OW6KJ0vjPz8",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/OW6KJ0vjPz8?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/OW6KJ0vjPz8/hqdefault.jpg"
+          }
+        }
+      }
+    ],
+    "bonuses": [
+      {
+        "id": 99772,
+        "name": "Cyberpunk 2077: Phantom Liberty",
+        "type": {
+          "name": "game add-ons",
+          "slug": "game-add-ons"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/459b8cac440be3b3f8cb5a19af7f11d03cca6de40cc2cafb017e9d186f85ca6c_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/5dbab7de0eedc99eb56bf6b8955d1210e02f9cb8185536ca8c4c89027ed89a1c_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/b96734393278bf263dfd147b9e50e1754625a215148f124cecc2c590d2733063_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/77b31924112af1ede0e5190309b2175111f66131a3007b1b72fb72d19178c428_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/8d6f8992f5edab39ca561d64383fd58e8d90e73f14620ef6fae4f3715d332893_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/fd4e6a6b719325815041aeb5c42e6221a8e27d44a257648afbdf23883ee0f13d_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/7150e272aa0bd44df91e4650114943b59f815bbbc2db307b5816d7d2910faaf4_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/7a9f1285ce5046b9c9d2894b743539b78c727761ed043b1387b1e8bcdfcc40cd_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/a2a74855404675ac3dde643e9bbaa1b6f8575f2c4962524d76ad7d9012ee3b70_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/a6291d4afa1d02dc2cb71316715aa1d80a83135764246192173bbcd302640a32_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/b7a5e64bfdfc4b416db833ce1d2ab020aded2a258a4482bd3b87703366b9ae3c_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/47273062ebf3ec500d319ccb988125ac5ee546126a93ae97e7c9dca4ef575df7_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/9e0b6f7504fdc66deecaa96855181c6e662c5520e02df49656fd95b6c035e659_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      }
+    ],
+    "publisher": {
+      "name": "CD PROJEKT RED",
+      "searchIndex": "cd-projekt-red"
+    },
+    "publishers": [
+      {
+        "name": "CD PROJEKT RED",
+        "searchIndex": "cd-projekt-red"
+      }
+    ],
+    "developers": [
+      {
+        "name": "CD PROJEKT RED",
+        "searchIndex": "cd-projekt-red"
+      }
+    ],
+    "supportedOperatingSystems": [
+      {
+        "operatingSystem": {
+          "name": "windows",
+          "versions": "Windows"
+        },
+        "systemRequirements": [
+          {
+            "type": "minimum",
+            "description": "",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "64-bit Windows 11"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Core i7-6700 or Ryzen 5 1600"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "12 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "GeForce GTX 1060 6GB or Radeon RX 580 8GB or Arc A380"
+              },
+              {
+                "id": "directx",
+                "name": "DirectX:",
+                "description": "Version 12"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "70 GB SSD"
+              }
+            ]
+          },
+          {
+            "type": "recommended",
+            "description": "",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "64-bit Windows 11"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "16 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "GeForce RTX 2060 SUPER or Radeon RX 5700 or Arc A770"
+              },
+              {
+                "id": "directx",
+                "name": "DirectX:",
+                "description": "Version 12"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "70 GB SSD"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "operatingSystem": {
+          "name": "osx",
+          "versions": "Mac OS X"
+        },
+        "systemRequirements": [
+          {
+            "type": "minimum",
+            "description": "",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "15.5 or later"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "M1"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "16 GB RAM"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "92 GB available space"
+              }
+            ]
+          },
+          {
+            "type": "recommended",
+            "description": "",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "15.5 or later"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "M3 Pro"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "18 GB RAM"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "92 GB available space"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": 57,
+        "name": "Role-playing",
+        "level": 1,
+        "slug": "rpg"
+      },
+      {
+        "id": 64,
+        "name": "Action",
+        "level": 2,
+        "slug": "action"
+      },
+      {
+        "id": 72,
+        "name": "Sci-fi",
+        "level": 3,
+        "slug": "scifi"
+      }
+    ],
+    "properties": [
+      {
+        "name": "Action",
+        "slug": "action"
+      },
+      {
+        "name": "Story Rich",
+        "slug": "story-rich"
+      },
+      {
+        "name": "Atmospheric",
+        "slug": "atmospheric"
+      },
+      {
+        "name": "Role-playing",
+        "slug": "role-playing"
+      },
+      {
+        "name": "Sci-fi",
+        "slug": "sci-fi"
+      },
+      {
+        "name": "First-Person",
+        "slug": "first-person"
+      },
+      {
+        "name": "Science",
+        "slug": "science"
+      },
+      {
+        "name": "Choices Matter",
+        "slug": "choices-matter"
+      },
+      {
+        "name": "Great Soundtrack",
+        "slug": "great-soundtrack"
+      },
+      {
+        "name": "Open World",
+        "slug": "open-world"
+      },
+      {
+        "name": "Mature",
+        "slug": "mature"
+      },
+      {
+        "name": "Nudity",
+        "slug": "nudity"
+      },
+      {
+        "name": "Violent",
+        "slug": "violent"
+      },
+      {
+        "name": "Multiple Endings",
+        "slug": "multiple-endings"
+      },
+      {
+        "name": "FPS",
+        "slug": "fps"
+      },
+      {
+        "name": "Cyberpunk",
+        "slug": "cyberpunk"
+      }
+    ],
+    "esrbRating": {
+      "category": {
+        "name": "Mature 17+",
+        "id": 18
+      },
+      "contentDescriptors": [
+        {
+          "descriptor": "Intense Violence",
+          "id": 26
+        },
+        {
+          "descriptor": "Blood and Gore",
+          "id": 31
+        },
+        {
+          "descriptor": "Strong Sexual Content",
+          "id": 36
+        },
+        {
+          "descriptor": "Nudity",
+          "id": 38
+        },
+        {
+          "descriptor": "Strong Language",
+          "id": 46
+        },
+        {
+          "descriptor": "Use of Drugs and Alcohol",
+          "id": 57
+        }
+      ],
+      "ageRating": 17
+    },
+    "pegiRating": {
+      "ageRating": 18,
+      "contentDescriptors": [
+        {
+          "descriptor": "Bad Language"
+        },
+        {
+          "descriptor": "Sex"
+        },
+        {
+          "descriptor": "Violence"
+        }
+      ]
+    },
+    "uskRating": {
+      "ageRating": 18,
+      "category": {
+        "name": "Not approved for young persons aged under 18"
+      }
+    },
+    "brRating": {
+      "ageRating": 18,
+      "contentDescriptors": [
+        {
+          "descriptor": "Conteúdo Sexual\r"
+        },
+        {
+          "descriptor": "Drogas\r"
+        },
+        {
+          "descriptor": "Violência Extrema\r"
+        }
+      ]
+    },
+    "gogRating": {
+      "ageRating": 18
+    },
+    "features": [
+      {
+        "name": "Achievements",
+        "id": "achievements"
+      },
+      {
+        "name": "Cloud saves",
+        "id": "cloud_saves"
+      },
+      {
+        "name": "Controller support",
+        "id": "controller_support"
+      },
+      {
+        "name": "Overlay",
+        "id": "overlay"
+      },
+      {
+        "name": "Single-player",
+        "id": "single"
+      }
+    ],
+    "editions": [
+      {
+        "id": 2093619782,
+        "name": "Base Edition",
+        "bonuses": [
+          {
+            "id": 87256,
+            "name": "Soundtrack (WAV)",
+            "type": {
+              "name": "audio",
+              "slug": "audio"
+            }
+          },
+          {
+            "id": 87259,
+            "name": "Soundtrack (MP3)",
+            "type": {
+              "name": "audio",
+              "slug": "audio"
+            }
+          },
+          {
+            "id": 87262,
+            "name": "Soundtrack (FLAC)",
+            "type": {
+              "name": "audio",
+              "slug": "audio"
+            }
+          },
+          {
+            "id": 87265,
+            "name": "Cyberpunk 2077 Sourcebook (English)",
+            "type": {
+              "name": "guides & reference",
+              "slug": "guides-reference"
+            }
+          },
+          {
+            "id": 87268,
+            "name": "Cyberpunk 2077 Sourcebook (Polish)",
+            "type": {
+              "name": "guides & reference",
+              "slug": "guides-reference"
+            }
+          },
+          {
+            "id": 87271,
+            "name": "wallpapers (en)",
+            "type": {
+              "name": "wallpapers",
+              "slug": "wallpapers"
+            }
+          },
+          {
+            "id": 87286,
+            "name": "Cyberpunk 2077: Big City Dreams - Digital Comic",
+            "type": {
+              "name": "artworks",
+              "slug": "artworks"
+            }
+          },
+          {
+            "id": 87289,
+            "name": "Avatars",
+            "type": {
+              "name": "avatars",
+              "slug": "avatars"
+            }
+          },
+          {
+            "id": 87292,
+            "name": "Posters",
+            "type": {
+              "name": "artworks",
+              "slug": "artworks"
+            }
+          },
+          {
+            "id": 95863,
+            "name": "Cyberpunk 2077 Legacy 1.63",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          },
+          {
+            "id": 99065,
+            "name": "Cyberpunk RED Easy Mode Guide",
+            "type": {
+              "name": "guides & reference",
+              "slug": "guides-reference"
+            }
+          }
+        ],
+        "hasProductCard": true,
+        "_links": {
+          "self": {
+            "href": "https://www.gog.com/en/game/cyberpunk_2077"
+          },
+          "prices": {
+            "href": "https://api.gog.com/products/2093619782/prices?countryCode={country}",
+            "templated": true
+          }
+        }
+      },
+      {
+        "id": 1274966284,
+        "name": "Ultimate Edition",
+        "bonuses": [
+          {
+            "id": 99772,
+            "name": "Cyberpunk 2077: Phantom Liberty",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          },
+          {
+            "id": 87256,
+            "name": "Soundtrack (WAV)",
+            "type": {
+              "name": "audio",
+              "slug": "audio"
+            }
+          },
+          {
+            "id": 87259,
+            "name": "Soundtrack (MP3)",
+            "type": {
+              "name": "audio",
+              "slug": "audio"
+            }
+          },
+          {
+            "id": 87262,
+            "name": "Soundtrack (FLAC)",
+            "type": {
+              "name": "audio",
+              "slug": "audio"
+            }
+          },
+          {
+            "id": 87265,
+            "name": "Cyberpunk 2077 Sourcebook (English)",
+            "type": {
+              "name": "guides & reference",
+              "slug": "guides-reference"
+            }
+          },
+          {
+            "id": 87268,
+            "name": "Cyberpunk 2077 Sourcebook (Polish)",
+            "type": {
+              "name": "guides & reference",
+              "slug": "guides-reference"
+            }
+          },
+          {
+            "id": 87271,
+            "name": "wallpapers (en)",
+            "type": {
+              "name": "wallpapers",
+              "slug": "wallpapers"
+            }
+          },
+          {
+            "id": 87286,
+            "name": "Cyberpunk 2077: Big City Dreams - Digital Comic",
+            "type": {
+              "name": "artworks",
+              "slug": "artworks"
+            }
+          },
+          {
+            "id": 87289,
+            "name": "Avatars",
+            "type": {
+              "name": "avatars",
+              "slug": "avatars"
+            }
+          },
+          {
+            "id": 87292,
+            "name": "Posters",
+            "type": {
+              "name": "artworks",
+              "slug": "artworks"
+            }
+          },
+          {
+            "id": 95863,
+            "name": "Cyberpunk 2077 Legacy 1.63",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          },
+          {
+            "id": 99065,
+            "name": "Cyberpunk RED Easy Mode Guide",
+            "type": {
+              "name": "guides & reference",
+              "slug": "guides-reference"
+            }
+          }
+        ],
+        "hasProductCard": true,
+        "_links": {
+          "self": {
+            "href": "https://www.gog.com/en/game/cyberpunk_2077_ultimate_edition"
+          },
+          "prices": {
+            "href": "https://api.gog.com/products/1274966284/prices?countryCode={country}",
+            "templated": true
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "id": "gog-1323465345",
+  "gogId": "1323465345",
+  "slug": "octopath_traveler",
+  "title": "OCTOPATH TRAVELER™",
+  "releaseDate": "2026-10-08T09:00:00+0200",
+  "developers": [
+    "Square Enix",
+    "ACQUIRE Corp."
+  ],
+  "publishers": [
+    "Square Enix"
+  ],
+  "descriptionLead": "The award-winning RPG comes to PC! \n\nEight travelers. Eight adventures. Eight roles to play. Embark on an epic journey across the vast and wondrous world of Orsterra and discover the captivating stories of each of the eight travelers. \n\n- Play as eight different characters, each with their own stories to uncover and side quests to complete \n\n- Explore the enchanting yet perilous world of Orsterra, spanning 8 vast regions and discover each character’s full story as their journey unfolds \n\n- Use each character's distinctive abilities (Path Actions), skills and talents in frenetic battles \n\n- Enjoy the accessible yet deep turn-based combat battle system and break through enemy lines by identifying and targeting their weaknesses \n\n- Solve side quests and story scenarios in a few different ways and take decisions that shape your path. \n\n- Experience visuals inspired by retro 2D RPGs with beautiful realistic elements set in a 3D world",
+  "descriptionFull": "The award-winning RPG comes to PC! \n\nEight travelers. Eight adventures. Eight roles to play. Embark on an epic journey across the vast and wondrous world of Orsterra and discover the captivating stories of each of the eight travelers. \n\n- Play as eight different characters, each with their own stories to uncover and side quests to complete \n\n- Explore the enchanting yet perilous world of Orsterra, spanning 8 vast regions and discover each character’s full story as their journey unfolds \n\n- Use each character's distinctive abilities (Path Actions), skills and talents in frenetic battles \n\n- Enjoy the accessible yet deep turn-based combat battle system and break through enemy lines by identifying and targeting their weaknesses \n\n- Solve side quests and story scenarios in a few different ways and take decisions that shape your path. \n\n- Experience visuals inspired by retro 2D RPGs with beautiful realistic elements set in a 3D world",
+  "whatsCool": "",
+  "copyrights": "© SQUARE ENIX",
+  "sizeMb": 3024,
+  "tags": [
+    "Role-playing",
+    "Adventure",
+    "JRPG"
+  ],
+  "features": [
+    "Achievements",
+    "Cloud saves",
+    "Controller support",
+    "Overlay",
+    "Single-player"
+  ],
+  "properties": [
+    "Adventure",
+    "Fantasy",
+    "Story Rich",
+    "Atmospheric",
+    "Strategy",
+    "Role-playing",
+    "Turn-Based",
+    "Casual",
+    "Pixel Graphics",
+    "Choices Matter",
+    "Great Soundtrack",
+    "Open World",
+    "Management",
+    "Sandbox",
+    "Multiple Endings",
+    "JRPG",
+    "Magic",
+    "Good Old Game"
+  ],
+  "supportedOs": [
+    "windows"
+  ],
+  "localizations": [
+    {
+      "code": "cn",
+      "name": "Chinese Simplified",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "zh",
+      "name": "Chinese Traditional",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "jp",
+      "name": "Japanese",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "ko",
+      "name": "Korean",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "audio": false,
+      "text": true
+    }
+  ],
+  "ageRatings": [
+    {
+      "system": "PEGI",
+      "rating": "PEGI 12",
+      "age": 12,
+      "descriptors": [
+        "Bad Language",
+        "Sex"
+      ]
+    },
+    {
+      "system": "ESRB",
+      "rating": "Teen",
+      "age": 13,
+      "descriptors": [
+        "Fantasy Violence",
+        "Blood",
+        "Suggestive Themes",
+        "Mild Language",
+        "Use of Alcohol"
+      ]
+    },
+    {
+      "system": "USK",
+      "rating": "Approved for children aged 12 and above",
+      "age": 12,
+      "descriptors": []
+    },
+    {
+      "system": "BR",
+      "rating": "BR 10",
+      "age": 10,
+      "descriptors": [
+        "Conteúdo Sexual\r",
+        "Linguagem Imprópria\r"
+      ]
+    }
+  ],
+  "dlcs": [],
+  "bonuses": [],
+  "installers": [
+    {
+      "id": "installer_windows_en",
+      "name": "OCTOPATH TRAVELER™",
+      "os": "windows",
+      "language": "en",
+      "version": "1.0 GOG v1",
+      "totalSizeBytes": 3170893824,
+      "files": [
+        {
+          "id": "en1installer0",
+          "sizeBytes": 1048576
+        },
+        {
+          "id": "en1installer1",
+          "sizeBytes": 3169845248
+        }
+      ]
+    }
+  ],
+  "changelog": "1.0 GOG v1 changelog (8 October 2026):• Full compatibility with Windows 10 and 11.\n• Added support for modern controllers (including Sony DualSense / DualShock 4, Microsoft Xbox Series / Xbox One / Xbox 360, Nintendo Switch 2 Pro / Switch Pro, Logitech F, Amazon Luna) with optimal button binding, hotplugging and wireless mode.\n• Validated stability.",
+  "storeUrl": "https://www.gog.com/en/game/octopath_traveler",
+  "assets": {
+    "icon": {
+      "localPath": "mock-media/gog/1323465345/images/icon.png",
+      "remoteUrl": "https://images.gog-statics.com/9988b915783a0b4ccd7ca0e1df431a1a4ebfa8bb42738f00c739444c430dd2a3.png"
+    },
+    "icon_square": {
+      "localPath": "mock-media/gog/1323465345/images/icon_square.png",
+      "remoteUrl": "https://images.gog-statics.com/6b5527daed80434a2d7b3dd2dc0b12c0e4b4d8906d681d95ba2b84353986758e.png"
+    },
+    "sidebar_icon": {
+      "localPath": "mock-media/gog/1323465345/images/sidebar_icon.png",
+      "remoteUrl": "https://images-1.gog-statics.com/9988b915783a0b4ccd7ca0e1df431a1a4ebfa8bb42738f00c739444c430dd2a3_sbicon.png"
+    },
+    "sidebar_icon_2x": {
+      "localPath": "mock-media/gog/1323465345/images/sidebar_icon_2x.png",
+      "remoteUrl": "https://images-3.gog-statics.com/9988b915783a0b4ccd7ca0e1df431a1a4ebfa8bb42738f00c739444c430dd2a3_sbicon_2x.png"
+    },
+    "notification_av": {
+      "localPath": "mock-media/gog/1323465345/images/notification_av.png",
+      "remoteUrl": "https://images-1.gog-statics.com/9988b915783a0b4ccd7ca0e1df431a1a4ebfa8bb42738f00c739444c430dd2a3_menu_notification_av.png"
+    },
+    "notification_av_2x": {
+      "localPath": "mock-media/gog/1323465345/images/notification_av_2x.png",
+      "remoteUrl": "https://images-4.gog-statics.com/9988b915783a0b4ccd7ca0e1df431a1a4ebfa8bb42738f00c739444c430dd2a3_menu_notification_av2.png"
+    },
+    "logo": {
+      "localPath": "mock-media/gog/1323465345/images/logo.png",
+      "remoteUrl": "https://images.gog-statics.com/2ed1fc8a5e43e9007b69371b0ce6b436c7621dae9b639b26e55e62723b7113ee.png"
+    },
+    "glx_logo": {
+      "localPath": "mock-media/gog/1323465345/images/glx_logo.jpg",
+      "remoteUrl": "https://images-4.gog-statics.com/18a1b2f8a2a641631320c21bb5f710712c6258a3ad16f4e753e71a7f57afb2bf_glx_logo.jpg"
+    },
+    "glx_logo_2x": {
+      "localPath": "mock-media/gog/1323465345/images/glx_logo_2x.jpg",
+      "remoteUrl": "https://images-4.gog-statics.com/18a1b2f8a2a641631320c21bb5f710712c6258a3ad16f4e753e71a7f57afb2bf_glx_logo_2x.jpg"
+    },
+    "box_art": {
+      "localPath": "mock-media/gog/1323465345/images/box_art.jpg",
+      "remoteUrl": "https://images.gog-statics.com/f1db325fee1baf0f82422ce4d7c5486f6903c2545afbf08af5e37d8336c94c0b.jpg"
+    },
+    "product_card": {
+      "localPath": "mock-media/gog/1323465345/images/product_card.png",
+      "remoteUrl": "https://images.gog-statics.com/18a1b2f8a2a641631320c21bb5f710712c6258a3ad16f4e753e71a7f57afb2bf_product_630_2x.png"
+    },
+    "background": {
+      "localPath": "mock-media/gog/1323465345/images/background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/21de77e4e957d49f7736a7008f85553a8f079ce7662a14a5231501eb847a22e7.jpg"
+    },
+    "galaxy_background": {
+      "localPath": "mock-media/gog/1323465345/images/galaxy_background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/105e0c6371e2abb2d5ababa9ab4115e962dedb61090b0b9c7b8f18b84b5601cf.jpg"
+    }
+  },
+  "screenshots": [
+    {
+      "index": 1,
+      "localPath": "mock-media/gog/1323465345/screenshots/01.jpg",
+      "remoteUrl": "https://images.gog-statics.com/80f7aa6c3a0cbe79a32e1711c500b93d2679569ff16d70040ac166a371925313_1600.jpg"
+    },
+    {
+      "index": 2,
+      "localPath": "mock-media/gog/1323465345/screenshots/02.jpg",
+      "remoteUrl": "https://images.gog-statics.com/305dbeb5fe5126b4cc51f84cf06e625c4cf37f2bc7af3da13d2ea8e95a12e873_1600.jpg"
+    },
+    {
+      "index": 3,
+      "localPath": "mock-media/gog/1323465345/screenshots/03.jpg",
+      "remoteUrl": "https://images.gog-statics.com/d4d6079fa2c4a3b1065875615d867467381f0114806006c3f4cfa8bf758d3da6_1600.jpg"
+    },
+    {
+      "index": 4,
+      "localPath": "mock-media/gog/1323465345/screenshots/04.jpg",
+      "remoteUrl": "https://images.gog-statics.com/5837ae592f8bc1232a2e11be06b67bcae5b9bc7b004ddbcb830f3e46aa9a4dd8_1600.jpg"
+    },
+    {
+      "index": 5,
+      "localPath": "mock-media/gog/1323465345/screenshots/05.jpg",
+      "remoteUrl": "https://images.gog-statics.com/31d8dc8f2ffafdc01acf538cff0c42e5d0aea9af346869f28a99eff32d97265d_1600.jpg"
+    },
+    {
+      "index": 6,
+      "localPath": "mock-media/gog/1323465345/screenshots/06.jpg",
+      "remoteUrl": "https://images.gog-statics.com/a210a69374bd4377e6b0e9199376c78fdbf81181e9a3a0106d445646b5992229_1600.jpg"
+    },
+    {
+      "index": 7,
+      "localPath": "mock-media/gog/1323465345/screenshots/07.jpg",
+      "remoteUrl": "https://images.gog-statics.com/172d01c55ec95d6626f0a41c7ca588bac831d5d3ba4844dddb49e2ff92d58a26_1600.jpg"
+    },
+    {
+      "index": 8,
+      "localPath": "mock-media/gog/1323465345/screenshots/08.jpg",
+      "remoteUrl": "https://images.gog-statics.com/33600e2e9f10cccbf392d340bfe42b2adc113db24a9fa05052716a6793c43c92_1600.jpg"
+    },
+    {
+      "index": 9,
+      "localPath": "mock-media/gog/1323465345/screenshots/09.jpg",
+      "remoteUrl": "https://images.gog-statics.com/f9191b7f172dc09483e122d94c6371cf35be8393415bab5965fe4459f67f9a36_1600.jpg"
+    },
+    {
+      "index": 10,
+      "localPath": "mock-media/gog/1323465345/screenshots/10.jpg",
+      "remoteUrl": "https://images.gog-statics.com/088837fafbd43062a92407fcdbdf79af7ed96c139208fc505353028887c83ff2_1600.jpg"
+    },
+    {
+      "index": 11,
+      "localPath": "mock-media/gog/1323465345/screenshots/11.jpg",
+      "remoteUrl": "https://images.gog-statics.com/17b668948baedf2ca41d0124cd2b11f4fcd73551abc7c0e0ef6245407bb88499_1600.jpg"
+    },
+    {
+      "index": 12,
+      "localPath": "mock-media/gog/1323465345/screenshots/12.jpg",
+      "remoteUrl": "https://images.gog-statics.com/a29d3f64136918be9163b3671373baf65adc53a9b0c44258af4a27c3b0c8e344_1600.jpg"
+    },
+    {
+      "index": 13,
+      "localPath": "mock-media/gog/1323465345/screenshots/13.jpg",
+      "remoteUrl": "https://images.gog-statics.com/e991be75c4de86a8c96f8d1a14928a5b39f54ee821fa8d973298975e8a26d0cd_1600.jpg"
+    },
+    {
+      "index": 14,
+      "localPath": "mock-media/gog/1323465345/screenshots/14.jpg",
+      "remoteUrl": "https://images.gog-statics.com/1791a9777a79cdde6db8945c41d94b640f8d3ffc6c7726e731af721cd0544cd7_1600.jpg"
+    },
+    {
+      "index": 15,
+      "localPath": "mock-media/gog/1323465345/screenshots/15.jpg",
+      "remoteUrl": "https://images.gog-statics.com/d92d9ce4ce1930acf79f6c06735d0298c627562dec8c2b00eb1ff3238214e684_1600.jpg"
+    },
+    {
+      "index": 16,
+      "localPath": "mock-media/gog/1323465345/screenshots/16.jpg",
+      "remoteUrl": "https://images.gog-statics.com/3a4ab83f55d95a82fd50ec708d1c5fe81fb9361002f3434d8c6d541a76b8f3cf_1600.jpg"
+    },
+    {
+      "index": 17,
+      "localPath": "mock-media/gog/1323465345/screenshots/17.jpg",
+      "remoteUrl": "https://images.gog-statics.com/de1bf07eb363412c91f82350bab809922757eae8413ef75513d0ca3fb8e513e8_1600.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "index": 1,
+      "provider": "youtube",
+      "videoId": "CmzAjHjWOAk",
+      "watchUrl": "https://www.youtube.com/watch?v=CmzAjHjWOAk",
+      "embedUrl": "https://www.youtube.com/embed/CmzAjHjWOAk?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1323465345/videos/thumb_01.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/CmzAjHjWOAk/hqdefault.jpg"
+    }
+  ],
+  "ambientVideo": {
+    "localPath": "mock-media/gog/1323465345/videos/ambient_30s.mp4",
+    "youtubeId": "CmzAjHjWOAk",
+    "embedUrl": "https://www.youtube.com/embed/CmzAjHjWOAk?rel=0&modestbranding=1",
+    "hasLocalFile": false,
+    "clipSeconds": 30
+  }
+}

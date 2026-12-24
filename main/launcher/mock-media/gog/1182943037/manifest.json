@@ -1,0 +1,329 @@
+{
+  "id": "gog-1182943037",
+  "gogId": "1182943037",
+  "slug": "kingdom_come_deliverance_royal_edition",
+  "title": "Kingdom Come: Deliverance Royal Edition",
+  "releaseDate": "2019-05-28T18:45:00+0200",
+  "developers": [
+    "Warhorse Studios"
+  ],
+  "publishers": [
+    "Deep Silver"
+  ],
+  "descriptionLead": "The Kingdom Come: Deliverance Royal Edition contains award-winning Kingdom Come: Deliverance and all released DLCs.\n\n• Kingdom Come: Deliverance\n You're Henry, the son of a blacksmith. Thrust into a raging civil war, you watch helplessly as invaders storm your village and slaughter your friends and family.  Narrowly escaping the brutal attack, you grab your sword to fight back. Avenge the death of your parents and help repel the invading forces!\n\n• Treasures of the Past\n Treasure maps of the lords banished by King Sigismund of Hungary, leading to the hidden treasures of those patriots, bandits and schemers.\n\n• From the Ashes\n As a newly appointed bailiff, you must decide what buildings to erect and what people to bring in, and you must also settle disputes between the villagers. Each building is unique and comes with its own upgrades, material and labour requirements, so you will face some difficult decisions. \n\n• The Amorous Adventures of Bold Sir Hans Capon\n The quest DLC revolves around his attempts to woo the fairest maid he has ever set eyes upon, and his success will not depend only on his own mastery of the art of love – it’s also up to his trusty wingman, you - Henry, to ensure that The Amorous Adventures of Bold Sir Hans Capon come to a happy end!\n\n• Band of Bastards\n Kingdom Come: Deliverance's third DLC focuses on combat and minor skirmishes. Sir Radzig's old enemies are pillaging his estates, so he enlists the help of an old acquaintance, Kuno of Rychwald, the leader of an infamous mercenary band. Naturally, they need a guide, and who better for the job than Henry?\n\n• A Woman's Lot\n Armed with fortitude and dignity, she faces the coming days with a smile on her lips. And since God moves in mysterious ways, none of us can know the lot we shall have to bear. But it is often those of whom we least expect it who encounter an extraordinary destiny...",
+  "descriptionFull": "The Kingdom Come: Deliverance Royal Edition contains award-winning Kingdom Come: Deliverance and all released DLCs.\n\n• Kingdom Come: Deliverance\n You're Henry, the son of a blacksmith. Thrust into a raging civil war, you watch helplessly as invaders storm your village and slaughter your friends and family.  Narrowly escaping the brutal attack, you grab your sword to fight back. Avenge the death of your parents and help repel the invading forces!\n\n• Treasures of the Past\n Treasure maps of the lords banished by King Sigismund of Hungary, leading to the hidden treasures of those patriots, bandits and schemers.\n\n• From the Ashes\n As a newly appointed bailiff, you must decide what buildings to erect and what people to bring in, and you must also settle disputes between the villagers. Each building is unique and comes with its own upgrades, material and labour requirements, so you will face some difficult decisions. \n\n• The Amorous Adventures of Bold Sir Hans Capon\n The quest DLC revolves around his attempts to woo the fairest maid he has ever set eyes upon, and his success will not depend only on his own mastery of the art of love – it’s also up to his trusty wingman, you - Henry, to ensure that The Amorous Adventures of Bold Sir Hans Capon come to a happy end!\n\n• Band of Bastards\n Kingdom Come: Deliverance's third DLC focuses on combat and minor skirmishes. Sir Radzig's old enemies are pillaging his estates, so he enlists the help of an old acquaintance, Kuno of Rychwald, the leader of an infamous mercenary band. Naturally, they need a guide, and who better for the job than Henry?\n\n• A Woman's Lot\n Armed with fortitude and dignity, she faces the coming days with a smile on her lips. And since God moves in mysterious ways, none of us can know the lot we shall have to bear. But it is often those of whom we least expect it who encounter an extraordinary destiny...\n\n• product_feature_1182943037",
+  "whatsCool": "product_feature_1182943037",
+  "copyrights": "© 2019 Warhorse Studios s.r.o., Kingdom Come: Deliverance® is trademark of Warhorse Studios s.r.o. All rights reserved.\n<br>\nPrime Matter is a division of Koch Media GmbH, Austria. Prime Matter and its respective logos are trademarks of Koch Media GmbH",
+  "sizeMb": 0,
+  "tags": [
+    "Role-playing",
+    "Adventure",
+    "Historical"
+  ],
+  "features": [
+    "Achievements",
+    "Cloud saves",
+    "Controller support",
+    "Overlay",
+    "Single-player"
+  ],
+  "properties": [
+    "Adventure",
+    "Story Rich",
+    "Atmospheric",
+    "Role-playing",
+    "First-Person",
+    "Choices Matter",
+    "Great Soundtrack",
+    "Open World",
+    "Nudity",
+    "Historical",
+    "Medieval",
+    "Realistic",
+    "Choose Your Own Adventure"
+  ],
+  "supportedOs": [
+    "windows"
+  ],
+  "localizations": [
+    {
+      "code": "cn",
+      "name": "Chinese Simplified",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "cz",
+      "name": "Czech",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "jp",
+      "name": "Japanese",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "ko",
+      "name": "Korean",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "pl",
+      "name": "Polish",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "br",
+      "name": "Portuguese (Brazilian)",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "ru",
+      "name": "Russian",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "tr",
+      "name": "Turkish",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "uk",
+      "name": "Ukrainian",
+      "audio": false,
+      "text": true
+    }
+  ],
+  "ageRatings": [],
+  "dlcs": [
+    {
+      "id": "1201995925",
+      "title": "Kingdom Come: Deliverance – From the Ashes",
+      "slug": "kingdom_come_deliverance_from_the_ashes"
+    },
+    {
+      "id": "1300320746",
+      "title": "Kingdom Come: Deliverance - Treasures of the Past",
+      "slug": "kingdom_come_deliverance_treasures_of_the_past"
+    },
+    {
+      "id": "1336069439",
+      "title": "Kingdom Come: Deliverance – The Amorous Adventures of Bold Sir Hans Capon",
+      "slug": "kingdom_come_deliverance_the_amorous_adventures_of_bold_sir_hans_capon"
+    },
+    {
+      "id": "1460218995",
+      "title": "Kingdom Come: Deliverance – A Woman's Lot",
+      "slug": "kingdom_come_deliverance_a_womans_lot"
+    },
+    {
+      "id": "1957357825",
+      "title": "Kingdom Come: Deliverance – Band of Bastards",
+      "slug": "kingdom_come_deliverance_band_of_bastards"
+    }
+  ],
+  "bonuses": [],
+  "installers": [],
+  "changelog": "",
+  "storeUrl": "https://www.gog.com/en/game/kingdom_come_deliverance_royal_edition",
+  "assets": {
+    "icon": {
+      "localPath": "mock-media/gog/1182943037/images/icon.png",
+      "remoteUrl": "https://images.gog-statics.com/52632ebdaf2202f105e9de264baba28f91be9f4509f5038ee170c10707c9fd3e.png"
+    },
+    "sidebar_icon": {
+      "localPath": "mock-media/gog/1182943037/images/sidebar_icon.png",
+      "remoteUrl": "https://images-3.gog-statics.com/52632ebdaf2202f105e9de264baba28f91be9f4509f5038ee170c10707c9fd3e_sbicon.png"
+    },
+    "sidebar_icon_2x": {
+      "localPath": "mock-media/gog/1182943037/images/sidebar_icon_2x.png",
+      "remoteUrl": "https://images-4.gog-statics.com/52632ebdaf2202f105e9de264baba28f91be9f4509f5038ee170c10707c9fd3e_sbicon_2x.png"
+    },
+    "notification_av": {
+      "localPath": "mock-media/gog/1182943037/images/notification_av.png",
+      "remoteUrl": "https://images-1.gog-statics.com/52632ebdaf2202f105e9de264baba28f91be9f4509f5038ee170c10707c9fd3e_menu_notification_av.png"
+    },
+    "notification_av_2x": {
+      "localPath": "mock-media/gog/1182943037/images/notification_av_2x.png",
+      "remoteUrl": "https://images-1.gog-statics.com/52632ebdaf2202f105e9de264baba28f91be9f4509f5038ee170c10707c9fd3e_menu_notification_av2.png"
+    },
+    "logo": {
+      "localPath": "mock-media/gog/1182943037/images/logo.png",
+      "remoteUrl": "https://images.gog-statics.com/37a38f1b8c5effc5d407eb88670138453ce8fb52ff68511a1dd151c2a31adff4.png"
+    },
+    "glx_logo": {
+      "localPath": "mock-media/gog/1182943037/images/glx_logo.jpg",
+      "remoteUrl": "https://images-3.gog-statics.com/5e94ea37d9b60f625402695a729688e8c408de76ce4d856d842c50684491eab4_glx_logo.jpg"
+    },
+    "glx_logo_2x": {
+      "localPath": "mock-media/gog/1182943037/images/glx_logo_2x.jpg",
+      "remoteUrl": "https://images-2.gog-statics.com/5e94ea37d9b60f625402695a729688e8c408de76ce4d856d842c50684491eab4_glx_logo_2x.jpg"
+    },
+    "box_art": {
+      "localPath": "mock-media/gog/1182943037/images/box_art.jpg",
+      "remoteUrl": "https://images.gog-statics.com/99fd5e3bb1e97f7ae810177ab3260f3c65023ae473339a499b0fdbc354f64f57.jpg"
+    },
+    "product_card": {
+      "localPath": "mock-media/gog/1182943037/images/product_card.png",
+      "remoteUrl": "https://images.gog-statics.com/5e94ea37d9b60f625402695a729688e8c408de76ce4d856d842c50684491eab4_product_630_2x.png"
+    },
+    "background": {
+      "localPath": "mock-media/gog/1182943037/images/background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/3c33f6fddc7d9c43fdb06870172bbebc4e429c13532f001bfec9917c35cc637d.jpg"
+    },
+    "galaxy_background": {
+      "localPath": "mock-media/gog/1182943037/images/galaxy_background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/cfb9dd971bc5041c24d893ea7f255112e7fdb909d35c60c8d302a3c923a83629.jpg"
+    }
+  },
+  "screenshots": [
+    {
+      "index": 1,
+      "localPath": "mock-media/gog/1182943037/screenshots/01.jpg",
+      "remoteUrl": "https://images.gog-statics.com/0208b773b2c703c5ebe54f715b6a35200dc33c4b205787963316928647220758_1600.jpg"
+    },
+    {
+      "index": 2,
+      "localPath": "mock-media/gog/1182943037/screenshots/02.jpg",
+      "remoteUrl": "https://images.gog-statics.com/5187c11e155cb40e221a0891d9bd010d6a32dbe556143408cebb599b8779c935_1600.jpg"
+    },
+    {
+      "index": 3,
+      "localPath": "mock-media/gog/1182943037/screenshots/03.jpg",
+      "remoteUrl": "https://images.gog-statics.com/8bbefd25b00b48857c43bbfbf66bc080ca75ff67406275f44a3827a0a79ebf9a_1600.jpg"
+    },
+    {
+      "index": 4,
+      "localPath": "mock-media/gog/1182943037/screenshots/04.jpg",
+      "remoteUrl": "https://images.gog-statics.com/d1fbc8d6d7e1f019e0555d374d27f51442b1c120d9c3f06ae04664c5e14483d0_1600.jpg"
+    },
+    {
+      "index": 5,
+      "localPath": "mock-media/gog/1182943037/screenshots/05.jpg",
+      "remoteUrl": "https://images.gog-statics.com/44d45ee2362ecfb265239ab7315f284809bee550ce155a6f7993ee3c2925eb6e_1600.jpg"
+    },
+    {
+      "index": 6,
+      "localPath": "mock-media/gog/1182943037/screenshots/06.jpg",
+      "remoteUrl": "https://images.gog-statics.com/206b81b29784ae4a856f226b31ba859d452745ec3d15e5a653e1cceeb15e8d52_1600.jpg"
+    },
+    {
+      "index": 7,
+      "localPath": "mock-media/gog/1182943037/screenshots/07.jpg",
+      "remoteUrl": "https://images.gog-statics.com/3421dae0bf774f151e20dc0b80f096c314fda9a5b88b16fdcb6b954848516d70_1600.jpg"
+    },
+    {
+      "index": 8,
+      "localPath": "mock-media/gog/1182943037/screenshots/08.jpg",
+      "remoteUrl": "https://images.gog-statics.com/1b7c9d331770e38310e7131439e75b90968247429e52f9f7b4612ec948a5f63c_1600.jpg"
+    },
+    {
+      "index": 9,
+      "localPath": "mock-media/gog/1182943037/screenshots/09.jpg",
+      "remoteUrl": "https://images.gog-statics.com/2c334c0fa3630ebb1a7585d221516c975107f047528e973ce999456d70180dc9_1600.jpg"
+    },
+    {
+      "index": 10,
+      "localPath": "mock-media/gog/1182943037/screenshots/10.jpg",
+      "remoteUrl": "https://images.gog-statics.com/87f609692801b58dae182e85e5ee271244f9f74fb460caa3921aec1f4c029223_1600.jpg"
+    },
+    {
+      "index": 11,
+      "localPath": "mock-media/gog/1182943037/screenshots/11.jpg",
+      "remoteUrl": "https://images.gog-statics.com/63249bf05e219016e38840c182387c68c3514b5eb32dff30517b755332c0cf8d_1600.jpg"
+    },
+    {
+      "index": 12,
+      "localPath": "mock-media/gog/1182943037/screenshots/12.jpg",
+      "remoteUrl": "https://images.gog-statics.com/8576e3a90e71acba8bccb8ca28b61e0c35816c09dde8c1eafc484c4bcf5b58e5_1600.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "index": 1,
+      "provider": "youtube",
+      "videoId": "Iw48zbwdDB4",
+      "watchUrl": "https://www.youtube.com/watch?v=Iw48zbwdDB4",
+      "embedUrl": "https://www.youtube.com/embed/Iw48zbwdDB4?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1182943037/videos/thumb_01.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/Iw48zbwdDB4/hqdefault.jpg"
+    },
+    {
+      "index": 2,
+      "provider": "youtube",
+      "videoId": "bROR2qInJrQ",
+      "watchUrl": "https://www.youtube.com/watch?v=bROR2qInJrQ",
+      "embedUrl": "https://www.youtube.com/embed/bROR2qInJrQ?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1182943037/videos/thumb_02.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/bROR2qInJrQ/hqdefault.jpg"
+    },
+    {
+      "index": 3,
+      "provider": "youtube",
+      "videoId": "PXG27A74TBQ",
+      "watchUrl": "https://www.youtube.com/watch?v=PXG27A74TBQ",
+      "embedUrl": "https://www.youtube.com/embed/PXG27A74TBQ?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1182943037/videos/thumb_03.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/PXG27A74TBQ/hqdefault.jpg"
+    },
+    {
+      "index": 4,
+      "provider": "youtube",
+      "videoId": "svCP6vRaPmg",
+      "watchUrl": "https://www.youtube.com/watch?v=svCP6vRaPmg",
+      "embedUrl": "https://www.youtube.com/embed/svCP6vRaPmg?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1182943037/videos/thumb_04.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/svCP6vRaPmg/hqdefault.jpg"
+    }
+  ],
+  "ambientVideo": {
+    "localPath": "mock-media/gog/1182943037/videos/ambient_30s.mp4",
+    "youtubeId": "Iw48zbwdDB4",
+    "embedUrl": "https://www.youtube.com/embed/Iw48zbwdDB4?rel=0&modestbranding=1",
+    "hasLocalFile": false,
+    "clipSeconds": 30
+  }
+}

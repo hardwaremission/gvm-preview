@@ -1,0 +1,444 @@
+{
+  "id": "gog-1207658959",
+  "gogId": "1207658959",
+  "slug": "dungeon_keeper_2",
+  "title": "Dungeon Keeper™ 2",
+  "releaseDate": "2011-08-25T06:00:00+0200",
+  "developers": [
+    "Bullfrog Productions"
+  ],
+  "publishers": [
+    "Electronic Arts"
+  ],
+  "descriptionLead": "It feels good to be bad, but it feels even better to be the embodiment of evil! Discover your evil side as you build your own underground kingdom. Carve out a living, breathing world and attract a host of devilish creatures to swell the ranks of your dark hoards. Form an alliance with the Horned Reaper and expand your empire in your quest to reach the daylight and invade the realms above.\n\nDungeon Keeper 2 is everything its predecessor was, only better and badder! It is probably one of the most addictive and fun games ever created; with tons of dark humor, smooth gameplay, and high replayability value. In addition to that there is a well designed multiplayer mode and a pet-dungeon module that tests your ability to build the ultimate underground labyrinth filled with traps, monsters, and other hellish devices. If you liked Dungeon Keeper you will love this ultimate installment of the Bullfrog series.",
+  "descriptionFull": "It feels good to be bad, but it feels even better to be the embodiment of evil! Discover your evil side as you build your own underground kingdom. Carve out a living, breathing world and attract a host of devilish creatures to swell the ranks of your dark hoards. Form an alliance with the Horned Reaper and expand your empire in your quest to reach the daylight and invade the realms above.\n\nDungeon Keeper 2 is everything its predecessor was, only better and badder! It is probably one of the most addictive and fun games ever created; with tons of dark humor, smooth gameplay, and high replayability value. In addition to that there is a well designed multiplayer mode and a pet-dungeon module that tests your ability to build the ultimate underground labyrinth filled with traps, monsters, and other hellish devices. If you liked Dungeon Keeper you will love this ultimate installment of the Bullfrog series.",
+  "whatsCool": "",
+  "copyrights": "© 1999 Electronic Arts Inc.",
+  "sizeMb": 451,
+  "tags": [
+    "Strategy",
+    "Action",
+    "Fantasy"
+  ],
+  "features": [
+    "Cloud saves",
+    "Multi-player",
+    "Single-player"
+  ],
+  "properties": [
+    "Action",
+    "Fantasy",
+    "Strategy",
+    "Classic",
+    "Dark",
+    "Management",
+    "Resource Management",
+    "Isometric",
+    "City builder",
+    "Good Old Game",
+    "Underground"
+  ],
+  "supportedOs": [
+    "windows"
+  ],
+  "localizations": [
+    {
+      "code": "da",
+      "name": "Danish",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "nl",
+      "name": "Dutch",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "pl",
+      "name": "Polish",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "sv",
+      "name": "Swedish",
+      "audio": true,
+      "text": true
+    }
+  ],
+  "ageRatings": [
+    {
+      "system": "PEGI",
+      "rating": "PEGI 12",
+      "age": 12,
+      "descriptors": [
+        "Violence"
+      ]
+    },
+    {
+      "system": "ESRB",
+      "rating": "Mature 17+",
+      "age": 17,
+      "descriptors": [
+        "Violence",
+        "Animated Blood and Gore",
+        "Animated Violence"
+      ]
+    },
+    {
+      "system": "USK",
+      "rating": "Approved for children aged 12 and above",
+      "age": 12,
+      "descriptors": []
+    }
+  ],
+  "dlcs": [],
+  "bonuses": [
+    {
+      "id": 11963,
+      "name": "manual",
+      "type": "manuals"
+    },
+    {
+      "id": 11973,
+      "name": "reference card",
+      "type": "guides & reference"
+    },
+    {
+      "id": 11983,
+      "name": "Dungeon Keeper 2 level editor",
+      "type": "game add-ons"
+    }
+  ],
+  "installers": [
+    {
+      "id": "installer_windows_da",
+      "name": "Dungeon Keeper™ 2",
+      "os": "windows",
+      "language": "da",
+      "version": "1.7_alttab_hotfix",
+      "totalSizeBytes": 477102080,
+      "files": [
+        {
+          "id": "da1installer0",
+          "sizeBytes": 1048576
+        },
+        {
+          "id": "da1installer1",
+          "sizeBytes": 476053504
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_de",
+      "name": "Dungeon Keeper™ 2",
+      "os": "windows",
+      "language": "de",
+      "version": "1.7_alttab_hotfix",
+      "totalSizeBytes": 476053504,
+      "files": [
+        {
+          "id": "de1installer0",
+          "sizeBytes": 1048576
+        },
+        {
+          "id": "de1installer1",
+          "sizeBytes": 475004928
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_en",
+      "name": "Dungeon Keeper™ 2",
+      "os": "windows",
+      "language": "en",
+      "version": "1.7_alttab_hotfix",
+      "totalSizeBytes": 472907776,
+      "files": [
+        {
+          "id": "en1installer0",
+          "sizeBytes": 1048576
+        },
+        {
+          "id": "en1installer1",
+          "sizeBytes": 471859200
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_es",
+      "name": "Dungeon Keeper™ 2",
+      "os": "windows",
+      "language": "es",
+      "version": "1.7_alttab_hotfix",
+      "totalSizeBytes": 477102080,
+      "files": [
+        {
+          "id": "es1installer0",
+          "sizeBytes": 1048576
+        },
+        {
+          "id": "es1installer1",
+          "sizeBytes": 476053504
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_fr",
+      "name": "Dungeon Keeper™ 2",
+      "os": "windows",
+      "language": "fr",
+      "version": "1.7_alttab_hotfix",
+      "totalSizeBytes": 471859200,
+      "files": [
+        {
+          "id": "fr1installer0",
+          "sizeBytes": 1048576
+        },
+        {
+          "id": "fr1installer1",
+          "sizeBytes": 470810624
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_it",
+      "name": "Dungeon Keeper™ 2",
+      "os": "windows",
+      "language": "it",
+      "version": "1.7_alttab_hotfix",
+      "totalSizeBytes": 473956352,
+      "files": [
+        {
+          "id": "it1installer0",
+          "sizeBytes": 1048576
+        },
+        {
+          "id": "it1installer1",
+          "sizeBytes": 472907776
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_nl",
+      "name": "Dungeon Keeper™ 2",
+      "os": "windows",
+      "language": "nl",
+      "version": "1.7_alttab_hotfix",
+      "totalSizeBytes": 478150656,
+      "files": [
+        {
+          "id": "nl1installer0",
+          "sizeBytes": 1048576
+        },
+        {
+          "id": "nl1installer1",
+          "sizeBytes": 477102080
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_pl",
+      "name": "Dungeon Keeper™ 2",
+      "os": "windows",
+      "language": "pl",
+      "version": "1.7_alttab_hotfix",
+      "totalSizeBytes": 481296384,
+      "files": [
+        {
+          "id": "pl1installer0",
+          "sizeBytes": 1048576
+        },
+        {
+          "id": "pl1installer1",
+          "sizeBytes": 480247808
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_sv",
+      "name": "Dungeon Keeper™ 2",
+      "os": "windows",
+      "language": "sv",
+      "version": "1.7_alttab_hotfix",
+      "totalSizeBytes": 480247808,
+      "files": [
+        {
+          "id": "sv1installer0",
+          "sizeBytes": 1048576
+        },
+        {
+          "id": "sv1installer1",
+          "sizeBytes": 479199232
+        }
+      ]
+    }
+  ],
+  "changelog": "Update 1.7_alttab_hotfix (18th November 2024)\n• Added AltTabFix flag to DDrawCompat to mitigate game freezes when minimalized for too long\n\nUpdate (13 November 2024)\n• Added missing localizations (DE, DA, NL, FR, IT, PL, SV) for a more inclusive experience\n\n• Resolved registry issues for smoother functionality\n\n• Fixed broken maps where creatures were not recruitable\n\n• Optimized configuration settings for better performance\n\n• Validated stability\n\n• Verified compatibility with Windows 10 and 11\n\n• Added Cloud Saves support\n\nInternal Update (23 July 2018)\n• [WIN] Updated internal installer structure, no changes to game files",
+  "storeUrl": "https://www.gog.com/en/game/dungeon_keeper_2",
+  "assets": {
+    "icon": {
+      "localPath": "mock-media/gog/1207658959/images/icon.png",
+      "remoteUrl": "https://images.gog-statics.com/37d17039017a53f8c2b4023cc81bd17eef7a597c7ce4f60e33e58a82441de132.png"
+    },
+    "icon_square": {
+      "localPath": "mock-media/gog/1207658959/images/icon_square.png",
+      "remoteUrl": "https://images.gog-statics.com/762c14da50225d5686d45ba221b5db523721e9cf1a7cac45c6396c44325909ed.png"
+    },
+    "sidebar_icon": {
+      "localPath": "mock-media/gog/1207658959/images/sidebar_icon.png",
+      "remoteUrl": "https://images-3.gog-statics.com/37d17039017a53f8c2b4023cc81bd17eef7a597c7ce4f60e33e58a82441de132_sbicon.png"
+    },
+    "sidebar_icon_2x": {
+      "localPath": "mock-media/gog/1207658959/images/sidebar_icon_2x.png",
+      "remoteUrl": "https://images-1.gog-statics.com/37d17039017a53f8c2b4023cc81bd17eef7a597c7ce4f60e33e58a82441de132_sbicon_2x.png"
+    },
+    "notification_av": {
+      "localPath": "mock-media/gog/1207658959/images/notification_av.png",
+      "remoteUrl": "https://images-2.gog-statics.com/37d17039017a53f8c2b4023cc81bd17eef7a597c7ce4f60e33e58a82441de132_menu_notification_av.png"
+    },
+    "notification_av_2x": {
+      "localPath": "mock-media/gog/1207658959/images/notification_av_2x.png",
+      "remoteUrl": "https://images-2.gog-statics.com/37d17039017a53f8c2b4023cc81bd17eef7a597c7ce4f60e33e58a82441de132_menu_notification_av2.png"
+    },
+    "logo": {
+      "localPath": "mock-media/gog/1207658959/images/logo.png",
+      "remoteUrl": "https://images.gog-statics.com/43b96bfa17e1095fc50338e815cfc3fa1c53463ae83ff543ebf72bfc2f9f5dfa.png"
+    },
+    "glx_logo": {
+      "localPath": "mock-media/gog/1207658959/images/glx_logo.jpg",
+      "remoteUrl": "https://images-4.gog-statics.com/3f85f1590f99c8d3ff5c70321fd15e7f7b9e3db71d409bcf7549ae53934374d1_glx_logo.jpg"
+    },
+    "glx_logo_2x": {
+      "localPath": "mock-media/gog/1207658959/images/glx_logo_2x.jpg",
+      "remoteUrl": "https://images-2.gog-statics.com/3f85f1590f99c8d3ff5c70321fd15e7f7b9e3db71d409bcf7549ae53934374d1_glx_logo_2x.jpg"
+    },
+    "box_art": {
+      "localPath": "mock-media/gog/1207658959/images/box_art.jpg",
+      "remoteUrl": "https://images.gog-statics.com/30b33b50ee729e6c2a5b12e56a8df5ab79b0188c359a44f6e563be219c264f60.jpg"
+    },
+    "product_card": {
+      "localPath": "mock-media/gog/1207658959/images/product_card.png",
+      "remoteUrl": "https://images.gog-statics.com/3f85f1590f99c8d3ff5c70321fd15e7f7b9e3db71d409bcf7549ae53934374d1_product_630_2x.png"
+    },
+    "background": {
+      "localPath": "mock-media/gog/1207658959/images/background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/6c719ff56ec41beca0f32306fa7a1ef5bfcd075ca8628c268152b144b0ff20f4.jpg"
+    },
+    "galaxy_background": {
+      "localPath": "mock-media/gog/1207658959/images/galaxy_background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/a0f926bc5fd4b667b3c39dbdbfbe72d7d98bc637e2cf2b0ad9d8b855b0ea2aa2.jpg"
+    }
+  },
+  "screenshots": [
+    {
+      "index": 1,
+      "localPath": "mock-media/gog/1207658959/screenshots/01.jpg",
+      "remoteUrl": "https://images.gog-statics.com/e8a9331397e102f10dcdbfcfac73d0680989e17a13ae72c71fe0eff35a4f1370_1600.jpg"
+    },
+    {
+      "index": 2,
+      "localPath": "mock-media/gog/1207658959/screenshots/02.jpg",
+      "remoteUrl": "https://images.gog-statics.com/9a505893ab7e0f45ce6aa65d8a1207c1b3f4c704b2b07430e3a265c4ed055631_1600.jpg"
+    },
+    {
+      "index": 3,
+      "localPath": "mock-media/gog/1207658959/screenshots/03.jpg",
+      "remoteUrl": "https://images.gog-statics.com/4243475afce22e2a86a2d896db2fa3f93a7c7a7723db42125ff85e207ed57f0d_1600.jpg"
+    },
+    {
+      "index": 4,
+      "localPath": "mock-media/gog/1207658959/screenshots/04.jpg",
+      "remoteUrl": "https://images.gog-statics.com/cbaa43c525f90f26ea91e19ad7b12f3f419891cadd9b963911915f24b3549c24_1600.jpg"
+    },
+    {
+      "index": 5,
+      "localPath": "mock-media/gog/1207658959/screenshots/05.jpg",
+      "remoteUrl": "https://images.gog-statics.com/97946776695cdcedd031c3f852abcb3faf8021afa38f413e0ffa95cd14e722be_1600.jpg"
+    },
+    {
+      "index": 6,
+      "localPath": "mock-media/gog/1207658959/screenshots/06.jpg",
+      "remoteUrl": "https://images.gog-statics.com/c2543fb66e9746a6879a08dff7663a22779a51062dbdaf15575a6732480998af_1600.jpg"
+    },
+    {
+      "index": 7,
+      "localPath": "mock-media/gog/1207658959/screenshots/07.jpg",
+      "remoteUrl": "https://images.gog-statics.com/5065768374a322ca1bec58452b6f8ea2359107d8deccde8e1748080ed2eaa1fb_1600.jpg"
+    },
+    {
+      "index": 8,
+      "localPath": "mock-media/gog/1207658959/screenshots/08.jpg",
+      "remoteUrl": "https://images.gog-statics.com/001531a4d97a0257786453b27ff2efa8a634f3e0e4334d10c22550b3651dd49f_1600.jpg"
+    },
+    {
+      "index": 9,
+      "localPath": "mock-media/gog/1207658959/screenshots/09.jpg",
+      "remoteUrl": "https://images.gog-statics.com/10d8d85ae8eab62a59f1f3ca669a6ce015e3974afa9c324bb1d16852c08fd946_1600.jpg"
+    },
+    {
+      "index": 10,
+      "localPath": "mock-media/gog/1207658959/screenshots/10.jpg",
+      "remoteUrl": "https://images.gog-statics.com/39bb0c093fbfd106bfbf52d8de01a81be1482a397d9831bc368d1a5650d89b2b_1600.jpg"
+    },
+    {
+      "index": 11,
+      "localPath": "mock-media/gog/1207658959/screenshots/11.jpg",
+      "remoteUrl": "https://images.gog-statics.com/4b48b3b64ecd530da9066ac6da630b3e7b2835adb3e539f1d272d96084639ada_1600.jpg"
+    },
+    {
+      "index": 12,
+      "localPath": "mock-media/gog/1207658959/screenshots/12.jpg",
+      "remoteUrl": "https://images.gog-statics.com/7689017635b86f0d538befb64ae36c328c61785439d99f60d844cc8bf66f531b_1600.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "index": 1,
+      "provider": "youtube",
+      "videoId": "CXRVmtkX7Pc",
+      "watchUrl": "https://www.youtube.com/watch?v=CXRVmtkX7Pc",
+      "embedUrl": "https://www.youtube.com/embed/CXRVmtkX7Pc?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1207658959/videos/thumb_01.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/CXRVmtkX7Pc/hqdefault.jpg"
+    }
+  ],
+  "ambientVideo": {
+    "localPath": "mock-media/gog/1207658959/videos/ambient_30s.mp4",
+    "youtubeId": "CXRVmtkX7Pc",
+    "embedUrl": "https://www.youtube.com/embed/CXRVmtkX7Pc?rel=0&modestbranding=1",
+    "hasLocalFile": false,
+    "clipSeconds": 30
+  }
+}

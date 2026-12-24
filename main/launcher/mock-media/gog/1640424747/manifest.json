@@ -1,0 +1,526 @@
+{
+  "id": "gog-1640424747",
+  "gogId": "1640424747",
+  "slug": "the_witcher_3_wild_hunt_game_of_the_year_edition",
+  "title": "The Witcher 3: Wild Hunt — Remastered",
+  "releaseDate": "2016-08-29T23:00:00+0200",
+  "developers": [
+    "CD PROJEKT RED"
+  ],
+  "publishers": [
+    "CD PROJEKT RED"
+  ],
+  "descriptionLead": "Next-gen version of The Witcher 3: Wild Hunt is available on public \"Next-gen\" branch in GOG Galaxy or as offline installers in Extras section.",
+  "descriptionFull": "Next-gen version of The Witcher 3: Wild Hunt is available on public \"Next-gen\" branch in GOG Galaxy or as offline installers in Extras section.\r\n\n\r\n\r\n\r\n\r\n\n\r\n\r\n\r\n\r\n\n\r\n\r\n\r\n     \r\n\n\r\n\r\n\r\n  \r\n\n• product_feature_1640424747",
+  "whatsCool": "product_feature_1640424747",
+  "copyrights": "The Witcher 3: Wild Hunt – Remastered © 2015–2026 CD PROJEKT RED S.A. All rights reserved. Developed and published by CD PROJEKT RED. CD PROJEKT, the CD PROJEKT logo, CD PROJEKT RED, the CD PROJEKT RED logo, REDengine, The Witcher, and The Witcher logo are trademarks and/or registered trademarks of CD PROJEKT RED S.A. in the US and/or other countries. The Witcher game is set in the universe created by Andrzej Sapkowski in his series of books. All other copyrights and trademarks are the property of their respective owners.",
+  "sizeMb": 0,
+  "tags": [
+    "Role-playing",
+    "Adventure",
+    "Fantasy"
+  ],
+  "features": [
+    "Achievements",
+    "Cloud saves",
+    "Controller support",
+    "Overlay",
+    "Single-player"
+  ],
+  "properties": [
+    "Adventure",
+    "Fantasy",
+    "Story Rich",
+    "Atmospheric",
+    "Role-playing",
+    "Exploration",
+    "Classic",
+    "Choices Matter",
+    "Great Soundtrack",
+    "Third Person",
+    "Open World",
+    "Sexual Content",
+    "Mature",
+    "Nudity",
+    "Violent",
+    "Multiple Endings",
+    "Gore",
+    "Magic",
+    "Medieval",
+    "Vampire",
+    "Werewolves",
+    "GeForce NOW"
+  ],
+  "supportedOs": [
+    "windows"
+  ],
+  "localizations": [
+    {
+      "code": "ar",
+      "name": "Arabic",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "cn",
+      "name": "Chinese Simplified",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "zh",
+      "name": "Chinese Traditional",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "cz",
+      "name": "Czech",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "hu",
+      "name": "Hungarian",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "jp",
+      "name": "Japanese",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "ko",
+      "name": "Korean",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "es_mx",
+      "name": "Latin American Spanish",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "pl",
+      "name": "Polish",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "br",
+      "name": "Portuguese (Brazilian)",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "ru",
+      "name": "Russian",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "tr",
+      "name": "Turkish",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "uk",
+      "name": "Ukrainian",
+      "audio": false,
+      "text": true
+    }
+  ],
+  "ageRatings": [
+    {
+      "system": "PEGI",
+      "rating": "PEGI 18",
+      "age": 18,
+      "descriptors": [
+        "Bad Language",
+        "Violence",
+        "In-Game Purchases"
+      ]
+    },
+    {
+      "system": "ESRB",
+      "rating": "Mature 17+",
+      "age": 17,
+      "descriptors": [
+        "Intense Violence",
+        "Blood and Gore",
+        "Strong Sexual Content",
+        "Nudity",
+        "Strong Language",
+        "Use of Alcohol",
+        "Interactive Elements: In-Game Purchases"
+      ]
+    },
+    {
+      "system": "USK",
+      "rating": "Not approved for young persons aged under 18",
+      "age": 18,
+      "descriptors": []
+    },
+    {
+      "system": "BR",
+      "rating": "BR 16",
+      "age": 16,
+      "descriptors": [
+        "Conteúdo Sexual\r",
+        "Drogas Ilícitas\r",
+        "Violência\r"
+      ]
+    }
+  ],
+  "dlcs": [],
+  "bonuses": [
+    {
+      "id": 70273,
+      "name": "artworks",
+      "type": "artworks"
+    },
+    {
+      "id": 70283,
+      "name": "avatars",
+      "type": "avatars"
+    },
+    {
+      "id": 70293,
+      "name": "soundtrack (MP3)",
+      "type": "audio"
+    },
+    {
+      "id": 70303,
+      "name": "wallpapers",
+      "type": "wallpapers"
+    },
+    {
+      "id": 70313,
+      "name": "HD videos",
+      "type": "video"
+    },
+    {
+      "id": 70323,
+      "name": "soundtrack (FLAC)",
+      "type": "audio"
+    },
+    {
+      "id": 70333,
+      "name": "paper toys",
+      "type": "game add-ons"
+    },
+    {
+      "id": 70343,
+      "name": "paper toy catalog",
+      "type": "game add-ons"
+    },
+    {
+      "id": 70353,
+      "name": "comics (Reason of State - Part 1)",
+      "type": "artworks"
+    },
+    {
+      "id": 70363,
+      "name": "artbook",
+      "type": "guides & reference"
+    },
+    {
+      "id": 70373,
+      "name": "The Witcher Universe Compendium",
+      "type": "guides & reference"
+    },
+    {
+      "id": 70383,
+      "name": "manual",
+      "type": "manuals"
+    },
+    {
+      "id": 70393,
+      "name": "map",
+      "type": "guides & reference"
+    },
+    {
+      "id": 70403,
+      "name": "comics (Matters of Conscience)",
+      "type": "guides & reference"
+    },
+    {
+      "id": 70413,
+      "name": "Hearts of Stone renders",
+      "type": "artworks"
+    },
+    {
+      "id": 70433,
+      "name": "Hearts of Stone soundtrack (FLAC and MP3)",
+      "type": "audio"
+    },
+    {
+      "id": 70443,
+      "name": "Blood and Wine wallpaper",
+      "type": "wallpapers"
+    },
+    {
+      "id": 70453,
+      "name": "comics (Killing Monsters)",
+      "type": "guides & reference"
+    },
+    {
+      "id": 70463,
+      "name": "Blood and Wine concept arts",
+      "type": "artworks"
+    },
+    {
+      "id": 70473,
+      "name": "Blood and Wine renders",
+      "type": "audio"
+    },
+    {
+      "id": 70483,
+      "name": "Blood and Wine soundtrack (FLAC and MP3)",
+      "type": "audio"
+    },
+    {
+      "id": 91349,
+      "name": "comics (Killing Monsters)",
+      "type": "guides & reference"
+    }
+  ],
+  "installers": [],
+  "changelog": "",
+  "storeUrl": "https://www.gog.com/en/game/the_witcher_3_wild_hunt_game_of_the_year_edition",
+  "assets": {
+    "icon": {
+      "localPath": "mock-media/gog/1640424747/images/icon.png",
+      "remoteUrl": "https://images.gog-statics.com/cda6373769244f5251c1b72dcaf61093044269d9e3df78f70d7a22ac04eb66bf.png"
+    },
+    "icon_square": {
+      "localPath": "mock-media/gog/1640424747/images/icon_square.png",
+      "remoteUrl": "https://images.gog-statics.com/f9ce1b96fdd1c0f207aba1541593781419e260c2dc72885bccfb7612660f4b80.png"
+    },
+    "sidebar_icon": {
+      "localPath": "mock-media/gog/1640424747/images/sidebar_icon.png",
+      "remoteUrl": "https://images-4.gog-statics.com/cda6373769244f5251c1b72dcaf61093044269d9e3df78f70d7a22ac04eb66bf_sbicon.png"
+    },
+    "sidebar_icon_2x": {
+      "localPath": "mock-media/gog/1640424747/images/sidebar_icon_2x.png",
+      "remoteUrl": "https://images-2.gog-statics.com/cda6373769244f5251c1b72dcaf61093044269d9e3df78f70d7a22ac04eb66bf_sbicon_2x.png"
+    },
+    "notification_av": {
+      "localPath": "mock-media/gog/1640424747/images/notification_av.png",
+      "remoteUrl": "https://images-3.gog-statics.com/cda6373769244f5251c1b72dcaf61093044269d9e3df78f70d7a22ac04eb66bf_menu_notification_av.png"
+    },
+    "notification_av_2x": {
+      "localPath": "mock-media/gog/1640424747/images/notification_av_2x.png",
+      "remoteUrl": "https://images-3.gog-statics.com/cda6373769244f5251c1b72dcaf61093044269d9e3df78f70d7a22ac04eb66bf_menu_notification_av2.png"
+    },
+    "logo": {
+      "localPath": "mock-media/gog/1640424747/images/logo.png",
+      "remoteUrl": "https://images.gog-statics.com/b9be38f099a07136a703675087d153e358a3c17e3b90824c2608b3fb999fa18b.png"
+    },
+    "glx_logo": {
+      "localPath": "mock-media/gog/1640424747/images/glx_logo.jpg",
+      "remoteUrl": "https://images-4.gog-statics.com/536b00d90b91d9248d08aff37920d9706995337cb708cb69fa45e7900edf80b7_glx_logo.jpg"
+    },
+    "glx_logo_2x": {
+      "localPath": "mock-media/gog/1640424747/images/glx_logo_2x.jpg",
+      "remoteUrl": "https://images-3.gog-statics.com/536b00d90b91d9248d08aff37920d9706995337cb708cb69fa45e7900edf80b7_glx_logo_2x.jpg"
+    },
+    "box_art": {
+      "localPath": "mock-media/gog/1640424747/images/box_art.jpg",
+      "remoteUrl": "https://images.gog-statics.com/79ac87014addb87a16fb636a404ff8b667865f7059b9bc0a8438b69d17ddd88b.jpg"
+    },
+    "product_card": {
+      "localPath": "mock-media/gog/1640424747/images/product_card.png",
+      "remoteUrl": "https://images.gog-statics.com/536b00d90b91d9248d08aff37920d9706995337cb708cb69fa45e7900edf80b7_product_630_2x.png"
+    },
+    "background": {
+      "localPath": "mock-media/gog/1640424747/images/background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/caad29bfa6f8a2b7a42da9ee9ff6d159982b76eb5deb35de53186fef82dfc970.jpg"
+    },
+    "galaxy_background": {
+      "localPath": "mock-media/gog/1640424747/images/galaxy_background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/445643f95f77b7c7e65bcede9be2330080a58bf25bfd7870a026bd8524b0b6a4.jpg"
+    }
+  },
+  "screenshots": [
+    {
+      "index": 1,
+      "localPath": "mock-media/gog/1640424747/screenshots/01.jpg",
+      "remoteUrl": "https://images.gog-statics.com/7f90d3ceac2d240ff069544bd11ea2f5c3bab17c39a812dc2d37479e8958e243_1600.jpg"
+    },
+    {
+      "index": 2,
+      "localPath": "mock-media/gog/1640424747/screenshots/02.jpg",
+      "remoteUrl": "https://images.gog-statics.com/cace52b541391f95311bb24c2cb029f540fde9bef5172424ca67c28dcc7da9ce_1600.jpg"
+    },
+    {
+      "index": 3,
+      "localPath": "mock-media/gog/1640424747/screenshots/03.jpg",
+      "remoteUrl": "https://images.gog-statics.com/9e038ca42618d8bc704fbf4cf411f9bef666c0a8445063f0f70c86b304b6dd48_1600.jpg"
+    },
+    {
+      "index": 4,
+      "localPath": "mock-media/gog/1640424747/screenshots/04.jpg",
+      "remoteUrl": "https://images.gog-statics.com/7df8da7b7a05c8acdb9c1fd5d2cf86a7ab18c9bbd4928cdd094b3b14790ed825_1600.jpg"
+    },
+    {
+      "index": 5,
+      "localPath": "mock-media/gog/1640424747/screenshots/05.jpg",
+      "remoteUrl": "https://images.gog-statics.com/578107838b123ff542615fe9200813db1f5d48eeb3402ee3dbec8c27f0aa04d0_1600.jpg"
+    },
+    {
+      "index": 6,
+      "localPath": "mock-media/gog/1640424747/screenshots/06.jpg",
+      "remoteUrl": "https://images.gog-statics.com/52fc3811335a16ffd5dabaa1c39d7551180cc10d23ed2a43a288c24811dcb477_1600.jpg"
+    },
+    {
+      "index": 7,
+      "localPath": "mock-media/gog/1640424747/screenshots/07.jpg",
+      "remoteUrl": "https://images.gog-statics.com/f5acd81ed1d83a7b1cdfead98473b03a13500b49aac6d5a88f9f4148c9f3e2fa_1600.jpg"
+    },
+    {
+      "index": 8,
+      "localPath": "mock-media/gog/1640424747/screenshots/08.jpg",
+      "remoteUrl": "https://images.gog-statics.com/528df4db27939c81722ff3f6d5b864a7a920f9d886c8f027114ecb170211e3db_1600.jpg"
+    },
+    {
+      "index": 9,
+      "localPath": "mock-media/gog/1640424747/screenshots/09.jpg",
+      "remoteUrl": "https://images.gog-statics.com/eefe9ba349455fe54dd5ef36b39071fcd48401a9b6e2ec95d33cf81b2aad6789_1600.jpg"
+    },
+    {
+      "index": 10,
+      "localPath": "mock-media/gog/1640424747/screenshots/10.jpg",
+      "remoteUrl": "https://images.gog-statics.com/e444f780afb4d8eaac816274dd478d2a888b2c7d642d323535e8352106fd3799_1600.jpg"
+    },
+    {
+      "index": 11,
+      "localPath": "mock-media/gog/1640424747/screenshots/11.jpg",
+      "remoteUrl": "https://images.gog-statics.com/7a2485556af636df295d257f9b1db7b9c8010f3cea256c0a23efc940e7f41a2e_1600.jpg"
+    },
+    {
+      "index": 12,
+      "localPath": "mock-media/gog/1640424747/screenshots/12.jpg",
+      "remoteUrl": "https://images.gog-statics.com/7b2d1026bc763858a687a12c0854a8bdecbcac66bdf563f35cf05ec19c60924e_1600.jpg"
+    },
+    {
+      "index": 13,
+      "localPath": "mock-media/gog/1640424747/screenshots/13.jpg",
+      "remoteUrl": "https://images.gog-statics.com/c5f22316d2c08a1fc08c87efb8e14ff894c927a66a025c2cf7feb2f190e06f98_1600.jpg"
+    },
+    {
+      "index": 14,
+      "localPath": "mock-media/gog/1640424747/screenshots/14.jpg",
+      "remoteUrl": "https://images.gog-statics.com/2cd3acb203a37148e45a38918f6aaf466bc36cf8cad34f04f766a2698d2601e4_1600.jpg"
+    },
+    {
+      "index": 15,
+      "localPath": "mock-media/gog/1640424747/screenshots/15.jpg",
+      "remoteUrl": "https://images.gog-statics.com/de3486cbba0ed383664c25c7bf57a559a10941380719c2fd65b8be23e14cc9e4_1600.jpg"
+    },
+    {
+      "index": 16,
+      "localPath": "mock-media/gog/1640424747/screenshots/16.jpg",
+      "remoteUrl": "https://images.gog-statics.com/9bcb6a6cd658ea21c6923594b2c7747f84eefa713e10cc7d29ded422a233b86e_1600.jpg"
+    },
+    {
+      "index": 17,
+      "localPath": "mock-media/gog/1640424747/screenshots/17.jpg",
+      "remoteUrl": "https://images.gog-statics.com/f35d58de31a866ebf513509df0054ac59ef62fe65c482bd05936e66e814b6d73_1600.jpg"
+    },
+    {
+      "index": 18,
+      "localPath": "mock-media/gog/1640424747/screenshots/18.jpg",
+      "remoteUrl": "https://images.gog-statics.com/7b5769e6788f85474d4368b62679568b3c2ae9f1ff85e01de8241cf15c4fa558_1600.jpg"
+    },
+    {
+      "index": 19,
+      "localPath": "mock-media/gog/1640424747/screenshots/19.jpg",
+      "remoteUrl": "https://images.gog-statics.com/74087cdff405d25e5b114466fcad2bbe307e4a8446734bd916bee6856aa64ffd_1600.jpg"
+    },
+    {
+      "index": 20,
+      "localPath": "mock-media/gog/1640424747/screenshots/20.jpg",
+      "remoteUrl": "https://images.gog-statics.com/b4ead25540a0a827af241c98d2197465e21f1a8c28cd0b9846bede9162bc58d0_1600.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "index": 1,
+      "provider": "youtube",
+      "videoId": "xisSY6YhvXQ",
+      "watchUrl": "https://www.youtube.com/watch?v=xisSY6YhvXQ",
+      "embedUrl": "https://www.youtube.com/embed/xisSY6YhvXQ?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1640424747/videos/thumb_01.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/xisSY6YhvXQ/hqdefault.jpg"
+    },
+    {
+      "index": 2,
+      "provider": "youtube",
+      "videoId": "_Drp8UOsIas",
+      "watchUrl": "https://www.youtube.com/watch?v=_Drp8UOsIas",
+      "embedUrl": "https://www.youtube.com/embed/_Drp8UOsIas?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1640424747/videos/thumb_02.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/_Drp8UOsIas/hqdefault.jpg"
+    },
+    {
+      "index": 3,
+      "provider": "youtube",
+      "videoId": "1-l29HlKkXU",
+      "watchUrl": "https://www.youtube.com/watch?v=1-l29HlKkXU",
+      "embedUrl": "https://www.youtube.com/embed/1-l29HlKkXU?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1640424747/videos/thumb_03.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/1-l29HlKkXU/hqdefault.jpg"
+    },
+    {
+      "index": 4,
+      "provider": "youtube",
+      "videoId": "c0i88t0Kacs",
+      "watchUrl": "https://www.youtube.com/watch?v=c0i88t0Kacs",
+      "embedUrl": "https://www.youtube.com/embed/c0i88t0Kacs?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1640424747/videos/thumb_04.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/c0i88t0Kacs/hqdefault.jpg"
+    }
+  ],
+  "ambientVideo": {
+    "localPath": "mock-media/gog/1640424747/videos/ambient_30s.mp4",
+    "youtubeId": "xisSY6YhvXQ",
+    "embedUrl": "https://www.youtube.com/embed/xisSY6YhvXQ?rel=0&modestbranding=1",
+    "hasLocalFile": false,
+    "clipSeconds": 30
+  }
+}

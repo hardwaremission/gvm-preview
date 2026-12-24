@@ -1,0 +1,416 @@
+{
+  "id": "gog-1274966284",
+  "gogId": "1274966284",
+  "slug": "cyberpunk_2077_ultimate_edition",
+  "title": "Cyberpunk 2077: Ultimate Edition",
+  "releaseDate": "2023-09-26T00:50:00+0200",
+  "developers": [
+    "CD PROJEKT RED"
+  ],
+  "publishers": [
+    "CD PROJEKT RED"
+  ],
+  "descriptionLead": "Cyberpunk 2077 is an open-world, action-adventure RPG set in Night City, a megalopolis obsessed with power, glamour, and body modification. Play as V, a cyberpunk mercenary, and take on the most powerful forces of the city in a fight for glory and survival. Legends will be made here. What will yours be?",
+  "descriptionFull": "Cyberpunk 2077 is an open-world, action-adventure RPG set in Night City, a megalopolis obsessed with power, glamour, and body modification. Play as V, a cyberpunk mercenary, and take on the most powerful forces of the city in a fight for glory and survival. Legends will be made here. What will yours be? \n\r\n\n\r\n     \r\n\n• product_feature_1274966284",
+  "whatsCool": "product_feature_1274966284",
+  "copyrights": "© 2023 CD PROJEKT S.A. All rights reserved. CD PROJEKT, the CD PROJEKT logo, Cyberpunk, Cyberpunk 2077, the Cyberpunk 2077 logo, Johnny Silverhand, Phantom Liberty and the SAMURAI logo are trademarks and/or registered trademarks of CD PROJEKT S.A. in the US and/or other countries.",
+  "sizeMb": 0,
+  "tags": [
+    "Role-playing",
+    "Action",
+    "Sci-fi"
+  ],
+  "features": [
+    "Achievements",
+    "Cloud saves",
+    "Controller support",
+    "Overlay",
+    "Single-player"
+  ],
+  "properties": [
+    "Action",
+    "Story Rich",
+    "Atmospheric",
+    "Role-playing",
+    "Sci-fi",
+    "First-Person",
+    "Science",
+    "Choices Matter",
+    "Great Soundtrack",
+    "Open World",
+    "Mature",
+    "Nudity",
+    "Violent",
+    "Multiple Endings",
+    "FPS",
+    "Cyberpunk"
+  ],
+  "supportedOs": [
+    "windows",
+    "osx"
+  ],
+  "localizations": [
+    {
+      "code": "ar",
+      "name": "Arabic",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "cn",
+      "name": "Chinese Simplified",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "zh",
+      "name": "Chinese Traditional",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "cz",
+      "name": "Czech",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "hu",
+      "name": "Hungarian",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "jp",
+      "name": "Japanese",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "ko",
+      "name": "Korean",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "es_mx",
+      "name": "Latin American Spanish",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "pl",
+      "name": "Polish",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "br",
+      "name": "Portuguese (Brazilian)",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "ru",
+      "name": "Russian",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "th",
+      "name": "Thai",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "tr",
+      "name": "Turkish",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "uk",
+      "name": "Ukrainian",
+      "audio": false,
+      "text": true
+    }
+  ],
+  "ageRatings": [
+    {
+      "system": "PEGI",
+      "rating": "PEGI 18",
+      "age": 18,
+      "descriptors": [
+        "Bad Language",
+        "Sex",
+        "Violence"
+      ]
+    },
+    {
+      "system": "ESRB",
+      "rating": "Mature 17+",
+      "age": 17,
+      "descriptors": [
+        "Intense Violence",
+        "Blood and Gore",
+        "Strong Sexual Content",
+        "Nudity",
+        "Strong Language",
+        "Use of Drugs and Alcohol"
+      ]
+    },
+    {
+      "system": "USK",
+      "rating": "Not approved for young persons aged under 18",
+      "age": 18,
+      "descriptors": []
+    },
+    {
+      "system": "BR",
+      "rating": "BR 18",
+      "age": 18,
+      "descriptors": [
+        "Conteúdo Sexual\r",
+        "Drogas\r",
+        "Violência Extrema\r"
+      ]
+    },
+    {
+      "system": "GOG",
+      "rating": "GOG 18",
+      "age": 18,
+      "descriptors": []
+    }
+  ],
+  "dlcs": [
+    {
+      "id": "1256837418",
+      "title": "Cyberpunk 2077: Phantom Liberty",
+      "slug": "cyberpunk_2077_phantom_liberty"
+    }
+  ],
+  "bonuses": [
+    {
+      "id": 99772,
+      "name": "Cyberpunk 2077: Phantom Liberty",
+      "type": "game add-ons"
+    }
+  ],
+  "installers": [],
+  "changelog": "",
+  "storeUrl": "https://www.gog.com/en/game/cyberpunk_2077_ultimate_edition",
+  "assets": {
+    "icon": {
+      "localPath": "mock-media/gog/1274966284/images/icon.png",
+      "remoteUrl": "https://images.gog-statics.com/9eaa509e5197ccaea584448964880640dc52a5a46a867507de2cd5e9b4997250.png"
+    },
+    "icon_square": {
+      "localPath": "mock-media/gog/1274966284/images/icon_square.png",
+      "remoteUrl": "https://images.gog-statics.com/7b62bd1cf14963aa68f05683b434168ebec7fcbbb6f52cfb90ffe4edc6bc954e.png"
+    },
+    "sidebar_icon": {
+      "localPath": "mock-media/gog/1274966284/images/sidebar_icon.png",
+      "remoteUrl": "https://images-1.gog-statics.com/9eaa509e5197ccaea584448964880640dc52a5a46a867507de2cd5e9b4997250_sbicon.png"
+    },
+    "sidebar_icon_2x": {
+      "localPath": "mock-media/gog/1274966284/images/sidebar_icon_2x.png",
+      "remoteUrl": "https://images-2.gog-statics.com/9eaa509e5197ccaea584448964880640dc52a5a46a867507de2cd5e9b4997250_sbicon_2x.png"
+    },
+    "notification_av": {
+      "localPath": "mock-media/gog/1274966284/images/notification_av.png",
+      "remoteUrl": "https://images-3.gog-statics.com/9eaa509e5197ccaea584448964880640dc52a5a46a867507de2cd5e9b4997250_menu_notification_av.png"
+    },
+    "notification_av_2x": {
+      "localPath": "mock-media/gog/1274966284/images/notification_av_2x.png",
+      "remoteUrl": "https://images-4.gog-statics.com/9eaa509e5197ccaea584448964880640dc52a5a46a867507de2cd5e9b4997250_menu_notification_av2.png"
+    },
+    "logo": {
+      "localPath": "mock-media/gog/1274966284/images/logo.png",
+      "remoteUrl": "https://images.gog-statics.com/3e9fd0728cf8903162b52842f55f9ed01aef9ea0de6f7dadf48d92e61bd5d67a.png"
+    },
+    "glx_logo": {
+      "localPath": "mock-media/gog/1274966284/images/glx_logo.jpg",
+      "remoteUrl": "https://images-3.gog-statics.com/257b1513b1de9146a3e003b3766f14b0073f0152c4eddc01223dc3585ba50320_glx_logo.jpg"
+    },
+    "glx_logo_2x": {
+      "localPath": "mock-media/gog/1274966284/images/glx_logo_2x.jpg",
+      "remoteUrl": "https://images-1.gog-statics.com/257b1513b1de9146a3e003b3766f14b0073f0152c4eddc01223dc3585ba50320_glx_logo_2x.jpg"
+    },
+    "box_art": {
+      "localPath": "mock-media/gog/1274966284/images/box_art.jpg",
+      "remoteUrl": "https://images.gog-statics.com/499f5ff7f05b67c5d0cdcf94ac60915b4ac7c4bd8b5ad3b94585c5f4945cbf38.jpg"
+    },
+    "product_card": {
+      "localPath": "mock-media/gog/1274966284/images/product_card.png",
+      "remoteUrl": "https://images.gog-statics.com/257b1513b1de9146a3e003b3766f14b0073f0152c4eddc01223dc3585ba50320_product_630_2x.png"
+    },
+    "background": {
+      "localPath": "mock-media/gog/1274966284/images/background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/3cda9e3401ceee851d044f8816efeb070419bd2ca426060baf640f96507cce5c.jpg"
+    },
+    "galaxy_background": {
+      "localPath": "mock-media/gog/1274966284/images/galaxy_background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/262d408c0d0a5edc2bf69ca026e00261c574ac250d5c3cb19d4c21beee420e54.jpg"
+    }
+  },
+  "screenshots": [
+    {
+      "index": 1,
+      "localPath": "mock-media/gog/1274966284/screenshots/01.jpg",
+      "remoteUrl": "https://images.gog-statics.com/459b8cac440be3b3f8cb5a19af7f11d03cca6de40cc2cafb017e9d186f85ca6c_1600.jpg"
+    },
+    {
+      "index": 2,
+      "localPath": "mock-media/gog/1274966284/screenshots/02.jpg",
+      "remoteUrl": "https://images.gog-statics.com/5dbab7de0eedc99eb56bf6b8955d1210e02f9cb8185536ca8c4c89027ed89a1c_1600.jpg"
+    },
+    {
+      "index": 3,
+      "localPath": "mock-media/gog/1274966284/screenshots/03.jpg",
+      "remoteUrl": "https://images.gog-statics.com/b96734393278bf263dfd147b9e50e1754625a215148f124cecc2c590d2733063_1600.jpg"
+    },
+    {
+      "index": 4,
+      "localPath": "mock-media/gog/1274966284/screenshots/04.jpg",
+      "remoteUrl": "https://images.gog-statics.com/77b31924112af1ede0e5190309b2175111f66131a3007b1b72fb72d19178c428_1600.jpg"
+    },
+    {
+      "index": 5,
+      "localPath": "mock-media/gog/1274966284/screenshots/05.jpg",
+      "remoteUrl": "https://images.gog-statics.com/8d6f8992f5edab39ca561d64383fd58e8d90e73f14620ef6fae4f3715d332893_1600.jpg"
+    },
+    {
+      "index": 6,
+      "localPath": "mock-media/gog/1274966284/screenshots/06.jpg",
+      "remoteUrl": "https://images.gog-statics.com/fd4e6a6b719325815041aeb5c42e6221a8e27d44a257648afbdf23883ee0f13d_1600.jpg"
+    },
+    {
+      "index": 7,
+      "localPath": "mock-media/gog/1274966284/screenshots/07.jpg",
+      "remoteUrl": "https://images.gog-statics.com/7150e272aa0bd44df91e4650114943b59f815bbbc2db307b5816d7d2910faaf4_1600.jpg"
+    },
+    {
+      "index": 8,
+      "localPath": "mock-media/gog/1274966284/screenshots/08.jpg",
+      "remoteUrl": "https://images.gog-statics.com/7a9f1285ce5046b9c9d2894b743539b78c727761ed043b1387b1e8bcdfcc40cd_1600.jpg"
+    },
+    {
+      "index": 9,
+      "localPath": "mock-media/gog/1274966284/screenshots/09.jpg",
+      "remoteUrl": "https://images.gog-statics.com/a2a74855404675ac3dde643e9bbaa1b6f8575f2c4962524d76ad7d9012ee3b70_1600.jpg"
+    },
+    {
+      "index": 10,
+      "localPath": "mock-media/gog/1274966284/screenshots/10.jpg",
+      "remoteUrl": "https://images.gog-statics.com/a6291d4afa1d02dc2cb71316715aa1d80a83135764246192173bbcd302640a32_1600.jpg"
+    },
+    {
+      "index": 11,
+      "localPath": "mock-media/gog/1274966284/screenshots/11.jpg",
+      "remoteUrl": "https://images.gog-statics.com/b7a5e64bfdfc4b416db833ce1d2ab020aded2a258a4482bd3b87703366b9ae3c_1600.jpg"
+    },
+    {
+      "index": 12,
+      "localPath": "mock-media/gog/1274966284/screenshots/12.jpg",
+      "remoteUrl": "https://images.gog-statics.com/47273062ebf3ec500d319ccb988125ac5ee546126a93ae97e7c9dca4ef575df7_1600.jpg"
+    },
+    {
+      "index": 13,
+      "localPath": "mock-media/gog/1274966284/screenshots/13.jpg",
+      "remoteUrl": "https://images.gog-statics.com/9e0b6f7504fdc66deecaa96855181c6e662c5520e02df49656fd95b6c035e659_1600.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "index": 1,
+      "provider": "youtube",
+      "videoId": "X7OHx3MfJUQ",
+      "watchUrl": "https://www.youtube.com/watch?v=X7OHx3MfJUQ",
+      "embedUrl": "https://www.youtube.com/embed/X7OHx3MfJUQ?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1274966284/videos/thumb_01.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/X7OHx3MfJUQ/hqdefault.jpg"
+    },
+    {
+      "index": 2,
+      "provider": "youtube",
+      "videoId": "Gl7DW-GFKks",
+      "watchUrl": "https://www.youtube.com/watch?v=Gl7DW-GFKks",
+      "embedUrl": "https://www.youtube.com/embed/Gl7DW-GFKks?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1274966284/videos/thumb_02.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/Gl7DW-GFKks/hqdefault.jpg"
+    },
+    {
+      "index": 3,
+      "provider": "youtube",
+      "videoId": "tId4cs3ml-E",
+      "watchUrl": "https://www.youtube.com/watch?v=tId4cs3ml-E",
+      "embedUrl": "https://www.youtube.com/embed/tId4cs3ml-E?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1274966284/videos/thumb_03.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/tId4cs3ml-E/hqdefault.jpg"
+    },
+    {
+      "index": 4,
+      "provider": "youtube",
+      "videoId": "zBrkG3aeWCc",
+      "watchUrl": "https://www.youtube.com/watch?v=zBrkG3aeWCc",
+      "embedUrl": "https://www.youtube.com/embed/zBrkG3aeWCc?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1274966284/videos/thumb_04.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/zBrkG3aeWCc/hqdefault.jpg"
+    },
+    {
+      "index": 5,
+      "provider": "youtube",
+      "videoId": "oA-MJpUXZFM",
+      "watchUrl": "https://www.youtube.com/watch?v=oA-MJpUXZFM",
+      "embedUrl": "https://www.youtube.com/embed/oA-MJpUXZFM?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1274966284/videos/thumb_05.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/oA-MJpUXZFM/hqdefault.jpg"
+    },
+    {
+      "index": 6,
+      "provider": "youtube",
+      "videoId": "OW6KJ0vjPz8",
+      "watchUrl": "https://www.youtube.com/watch?v=OW6KJ0vjPz8",
+      "embedUrl": "https://www.youtube.com/embed/OW6KJ0vjPz8?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1274966284/videos/thumb_06.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/OW6KJ0vjPz8/hqdefault.jpg"
+    }
+  ],
+  "ambientVideo": {
+    "localPath": "mock-media/gog/1274966284/videos/ambient_30s.mp4",
+    "youtubeId": "X7OHx3MfJUQ",
+    "embedUrl": "https://www.youtube.com/embed/X7OHx3MfJUQ?rel=0&modestbranding=1",
+    "hasLocalFile": false,
+    "clipSeconds": 30
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "index": 1,
+    "provider": "youtube",
+    "videoId": "X7OHx3MfJUQ",
+    "watchUrl": "https://www.youtube.com/watch?v=X7OHx3MfJUQ",
+    "embedUrl": "https://www.youtube.com/embed/X7OHx3MfJUQ?rel=0&modestbranding=1",
+    "thumbnailLocalPath": "mock-media/gog/1274966284/videos/thumb_01.jpg",
+    "thumbnailRemoteUrl": "https://img.youtube.com/vi/X7OHx3MfJUQ/hqdefault.jpg"
+  },
+  {
+    "index": 2,
+    "provider": "youtube",
+    "videoId": "Gl7DW-GFKks",
+    "watchUrl": "https://www.youtube.com/watch?v=Gl7DW-GFKks",
+    "embedUrl": "https://www.youtube.com/embed/Gl7DW-GFKks?rel=0&modestbranding=1",
+    "thumbnailLocalPath": "mock-media/gog/1274966284/videos/thumb_02.jpg",
+    "thumbnailRemoteUrl": "https://img.youtube.com/vi/Gl7DW-GFKks/hqdefault.jpg"
+  },
+  {
+    "index": 3,
+    "provider": "youtube",
+    "videoId": "tId4cs3ml-E",
+    "watchUrl": "https://www.youtube.com/watch?v=tId4cs3ml-E",
+    "embedUrl": "https://www.youtube.com/embed/tId4cs3ml-E?rel=0&modestbranding=1",
+    "thumbnailLocalPath": "mock-media/gog/1274966284/videos/thumb_03.jpg",
+    "thumbnailRemoteUrl": "https://img.youtube.com/vi/tId4cs3ml-E/hqdefault.jpg"
+  },
+  {
+    "index": 4,
+    "provider": "youtube",
+    "videoId": "zBrkG3aeWCc",
+    "watchUrl": "https://www.youtube.com/watch?v=zBrkG3aeWCc",
+    "embedUrl": "https://www.youtube.com/embed/zBrkG3aeWCc?rel=0&modestbranding=1",
+    "thumbnailLocalPath": "mock-media/gog/1274966284/videos/thumb_04.jpg",
+    "thumbnailRemoteUrl": "https://img.youtube.com/vi/zBrkG3aeWCc/hqdefault.jpg"
+  },
+  {
+    "index": 5,
+    "provider": "youtube",
+    "videoId": "oA-MJpUXZFM",
+    "watchUrl": "https://www.youtube.com/watch?v=oA-MJpUXZFM",
+    "embedUrl": "https://www.youtube.com/embed/oA-MJpUXZFM?rel=0&modestbranding=1",
+    "thumbnailLocalPath": "mock-media/gog/1274966284/videos/thumb_05.jpg",
+    "thumbnailRemoteUrl": "https://img.youtube.com/vi/oA-MJpUXZFM/hqdefault.jpg"
+  },
+  {
+    "index": 6,
+    "provider": "youtube",
+    "videoId": "OW6KJ0vjPz8",
+    "watchUrl": "https://www.youtube.com/watch?v=OW6KJ0vjPz8",
+    "embedUrl": "https://www.youtube.com/embed/OW6KJ0vjPz8?rel=0&modestbranding=1",
+    "thumbnailLocalPath": "mock-media/gog/1274966284/videos/thumb_06.jpg",
+    "thumbnailRemoteUrl": "https://img.youtube.com/vi/OW6KJ0vjPz8/hqdefault.jpg"
+  }
+]
