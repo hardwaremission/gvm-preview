@@ -1,0 +1,1396 @@
+{
+  "id": 1998527297,
+  "title": "Fallout 4: Game of the Year Edition",
+  "purchase_link": "https://www.gog.com/en/checkout/manual/fallout_4_game_of_the_year_edition",
+  "slug": "fallout_4_game_of_the_year_edition",
+  "content_system_compatibility": {
+    "windows": true,
+    "osx": false,
+    "linux": false
+  },
+  "languages": {
+    "br": "Português do Brasil",
+    "de": "Deutsch",
+    "en": "English",
+    "es": "español",
+    "fr": "français",
+    "it": "italiano",
+    "pl": "polski",
+    "ru": "русский"
+  },
+  "links": {
+    "purchase_link": "https://www.gog.com/en/checkout/manual/fallout_4_game_of_the_year_edition",
+    "product_card": "https://www.gog.com/game/fallout_4_game_of_the_year_edition",
+    "support": "https://www.gog.com/support/fallout_4_game_of_the_year_edition",
+    "forum": "https://www.gog.com/forum/fallout_series"
+  },
+  "in_development": {
+    "active": false,
+    "until": null
+  },
+  "is_secret": false,
+  "is_installable": true,
+  "game_type": "game",
+  "is_pre_order": false,
+  "release_date": "2023-08-17T15:50:00+0200",
+  "images": {
+    "background": "//images-2.gog-statics.com/def5acd30727d40c48673d991fc828abf75a8d6400a790c51fe19f0f1b94ee2e.jpg",
+    "logo": "//images-4.gog-statics.com/8b074a51347f0377d0a60ac241e8c5535d829540fe9c2e7ddf9277e4cc6d53d1_glx_logo.jpg",
+    "logo2x": "//images-4.gog-statics.com/8b074a51347f0377d0a60ac241e8c5535d829540fe9c2e7ddf9277e4cc6d53d1_glx_logo_2x.jpg",
+    "sidebarIcon": "//images-3.gog-statics.com/4f164c1659b7f85790abe8484cd4de6068778c2dc0d62a34b301b4185c0e89bf_sbicon.png",
+    "sidebarIcon2x": "//images-3.gog-statics.com/4f164c1659b7f85790abe8484cd4de6068778c2dc0d62a34b301b4185c0e89bf_sbicon_2x.png",
+    "menuNotificationAv": "//images-1.gog-statics.com/4f164c1659b7f85790abe8484cd4de6068778c2dc0d62a34b301b4185c0e89bf_menu_notification_av.png",
+    "menuNotificationAv2": "//images-4.gog-statics.com/4f164c1659b7f85790abe8484cd4de6068778c2dc0d62a34b301b4185c0e89bf_menu_notification_av2.png",
+    "icon": "//images-1.gog-statics.com/4f164c1659b7f85790abe8484cd4de6068778c2dc0d62a34b301b4185c0e89bf.png"
+  },
+  "dlcs": {
+    "products": [
+      {
+        "id": 1408237434,
+        "link": "https://api.gog.com/products/1408237434",
+        "expanded_link": "https://api.gog.com/products/1408237434?expand=downloads,expanded_dlcs,description,screenshots,videos,related_products,changelog"
+      },
+      {
+        "id": 1497692223,
+        "link": "https://api.gog.com/products/1497692223",
+        "expanded_link": "https://api.gog.com/products/1497692223?expand=downloads,expanded_dlcs,description,screenshots,videos,related_products,changelog"
+      }
+    ],
+    "all_products_url": "https://api.gog.com/products?ids=1408237434,1497692223",
+    "expanded_all_products_url": "https://api.gog.com/products?ids=1408237434,1497692223&expand=downloads,expanded_dlcs,description,screenshots,videos,related_products,changelog"
+  },
+  "downloads": {
+    "installers": [
+      {
+        "id": "installer_windows_br",
+        "name": "Fallout 4: Game of the Year Edition",
+        "os": "windows",
+        "language": "br",
+        "language_full": "Português do Brasil",
+        "version": "1.10.163.0",
+        "total_size": 34566307840,
+        "files": [
+          {
+            "id": "br1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/br1installer0"
+          },
+          {
+            "id": "br1installer1",
+            "size": 4292870144,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/br1installer1"
+          },
+          {
+            "id": "br1installer2",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/br1installer2"
+          },
+          {
+            "id": "br1installer3",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/br1installer3"
+          },
+          {
+            "id": "br1installer4",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/br1installer4"
+          },
+          {
+            "id": "br1installer5",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/br1installer5"
+          },
+          {
+            "id": "br1installer6",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/br1installer6"
+          },
+          {
+            "id": "br1installer7",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/br1installer7"
+          },
+          {
+            "id": "br1installer8",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/br1installer8"
+          },
+          {
+            "id": "br1installer9",
+            "size": 214958080,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/br1installer9"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_de",
+        "name": "Fallout 4: Game of the Year Edition",
+        "os": "windows",
+        "language": "de",
+        "language_full": "Deutsch",
+        "version": "1.10.163.0",
+        "total_size": 34654388224,
+        "files": [
+          {
+            "id": "de1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/de1installer0"
+          },
+          {
+            "id": "de1installer1",
+            "size": 4292870144,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/de1installer1"
+          },
+          {
+            "id": "de1installer2",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/de1installer2"
+          },
+          {
+            "id": "de1installer3",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/de1installer3"
+          },
+          {
+            "id": "de1installer4",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/de1installer4"
+          },
+          {
+            "id": "de1installer5",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/de1installer5"
+          },
+          {
+            "id": "de1installer6",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/de1installer6"
+          },
+          {
+            "id": "de1installer7",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/de1installer7"
+          },
+          {
+            "id": "de1installer8",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/de1installer8"
+          },
+          {
+            "id": "de1installer9",
+            "size": 303038464,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/de1installer9"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_en",
+        "name": "Fallout 4: Game of the Year Edition",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "1.10.163.0",
+        "total_size": 34575745024,
+        "files": [
+          {
+            "id": "en1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/en1installer0"
+          },
+          {
+            "id": "en1installer1",
+            "size": 4292870144,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/en1installer1"
+          },
+          {
+            "id": "en1installer2",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/en1installer2"
+          },
+          {
+            "id": "en1installer3",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/en1installer3"
+          },
+          {
+            "id": "en1installer4",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/en1installer4"
+          },
+          {
+            "id": "en1installer5",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/en1installer5"
+          },
+          {
+            "id": "en1installer6",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/en1installer6"
+          },
+          {
+            "id": "en1installer7",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/en1installer7"
+          },
+          {
+            "id": "en1installer8",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/en1installer8"
+          },
+          {
+            "id": "en1installer9",
+            "size": 224395264,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/en1installer9"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_es",
+        "name": "Fallout 4: Game of the Year Edition",
+        "os": "windows",
+        "language": "es",
+        "language_full": "español",
+        "version": "1.10.163.0",
+        "total_size": 34654388224,
+        "files": [
+          {
+            "id": "es1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/es1installer0"
+          },
+          {
+            "id": "es1installer1",
+            "size": 4292870144,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/es1installer1"
+          },
+          {
+            "id": "es1installer2",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/es1installer2"
+          },
+          {
+            "id": "es1installer3",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/es1installer3"
+          },
+          {
+            "id": "es1installer4",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/es1installer4"
+          },
+          {
+            "id": "es1installer5",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/es1installer5"
+          },
+          {
+            "id": "es1installer6",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/es1installer6"
+          },
+          {
+            "id": "es1installer7",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/es1installer7"
+          },
+          {
+            "id": "es1installer8",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/es1installer8"
+          },
+          {
+            "id": "es1installer9",
+            "size": 303038464,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/es1installer9"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_fr",
+        "name": "Fallout 4: Game of the Year Edition",
+        "os": "windows",
+        "language": "fr",
+        "language_full": "français",
+        "version": "1.10.163.0",
+        "total_size": 34459353088,
+        "files": [
+          {
+            "id": "fr1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/fr1installer0"
+          },
+          {
+            "id": "fr1installer1",
+            "size": 4292870144,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/fr1installer1"
+          },
+          {
+            "id": "fr1installer2",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/fr1installer2"
+          },
+          {
+            "id": "fr1installer3",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/fr1installer3"
+          },
+          {
+            "id": "fr1installer4",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/fr1installer4"
+          },
+          {
+            "id": "fr1installer5",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/fr1installer5"
+          },
+          {
+            "id": "fr1installer6",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/fr1installer6"
+          },
+          {
+            "id": "fr1installer7",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/fr1installer7"
+          },
+          {
+            "id": "fr1installer8",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/fr1installer8"
+          },
+          {
+            "id": "fr1installer9",
+            "size": 108003328,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/fr1installer9"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_it",
+        "name": "Fallout 4: Game of the Year Edition",
+        "os": "windows",
+        "language": "it",
+        "language_full": "italiano",
+        "version": "1.10.163.0",
+        "total_size": 34626076672,
+        "files": [
+          {
+            "id": "it1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/it1installer0"
+          },
+          {
+            "id": "it1installer1",
+            "size": 4292870144,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/it1installer1"
+          },
+          {
+            "id": "it1installer2",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/it1installer2"
+          },
+          {
+            "id": "it1installer3",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/it1installer3"
+          },
+          {
+            "id": "it1installer4",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/it1installer4"
+          },
+          {
+            "id": "it1installer5",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/it1installer5"
+          },
+          {
+            "id": "it1installer6",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/it1installer6"
+          },
+          {
+            "id": "it1installer7",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/it1installer7"
+          },
+          {
+            "id": "it1installer8",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/it1installer8"
+          },
+          {
+            "id": "it1installer9",
+            "size": 274726912,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/it1installer9"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_pl",
+        "name": "Fallout 4: Game of the Year Edition",
+        "os": "windows",
+        "language": "pl",
+        "language_full": "polski",
+        "version": "1.10.163.0",
+        "total_size": 34566307840,
+        "files": [
+          {
+            "id": "pl1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/pl1installer0"
+          },
+          {
+            "id": "pl1installer1",
+            "size": 4292870144,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/pl1installer1"
+          },
+          {
+            "id": "pl1installer2",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/pl1installer2"
+          },
+          {
+            "id": "pl1installer3",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/pl1installer3"
+          },
+          {
+            "id": "pl1installer4",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/pl1installer4"
+          },
+          {
+            "id": "pl1installer5",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/pl1installer5"
+          },
+          {
+            "id": "pl1installer6",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/pl1installer6"
+          },
+          {
+            "id": "pl1installer7",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/pl1installer7"
+          },
+          {
+            "id": "pl1installer8",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/pl1installer8"
+          },
+          {
+            "id": "pl1installer9",
+            "size": 214958080,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/pl1installer9"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_ru",
+        "name": "Fallout 4: Game of the Year Edition",
+        "os": "windows",
+        "language": "ru",
+        "language_full": "русский",
+        "version": "1.10.163.0",
+        "total_size": 34566307840,
+        "files": [
+          {
+            "id": "ru1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/ru1installer0"
+          },
+          {
+            "id": "ru1installer1",
+            "size": 4292870144,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/ru1installer1"
+          },
+          {
+            "id": "ru1installer2",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/ru1installer2"
+          },
+          {
+            "id": "ru1installer3",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/ru1installer3"
+          },
+          {
+            "id": "ru1installer4",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/ru1installer4"
+          },
+          {
+            "id": "ru1installer5",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/ru1installer5"
+          },
+          {
+            "id": "ru1installer6",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/ru1installer6"
+          },
+          {
+            "id": "ru1installer7",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/ru1installer7"
+          },
+          {
+            "id": "ru1installer8",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/ru1installer8"
+          },
+          {
+            "id": "ru1installer9",
+            "size": 214958080,
+            "downlink": "https://api.gog.com/products/1998527297/downlink/installer/ru1installer9"
+          }
+        ]
+      }
+    ],
+    "patches": [],
+    "language_packs": [],
+    "bonus_content": []
+  },
+  "expanded_dlcs": [
+    {
+      "id": 1408237434,
+      "title": "Fallout 4 - High Resolution Texture Pack",
+      "purchase_link": "https://www.gog.com/en/checkout/manual/fallout_4_high_resolution_texture_pack",
+      "slug": "fallout_4_high_resolution_texture_pack",
+      "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+      },
+      "languages": {
+        "br": "Português do Brasil",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "pl": "polski",
+        "ru": "русский"
+      },
+      "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/fallout_4_high_resolution_texture_pack",
+        "product_card": "https://www.gog.com/game/fallout_4_high_resolution_texture_pack",
+        "support": "https://www.gog.com/support/fallout_4_high_resolution_texture_pack",
+        "forum": "https://www.gog.com/forum/fallout_series"
+      },
+      "in_development": {
+        "active": false,
+        "until": null
+      },
+      "is_secret": false,
+      "is_installable": true,
+      "game_type": "dlc",
+      "is_pre_order": false,
+      "release_date": "2023-08-17T15:50:00+0200",
+      "images": {
+        "background": "//images-4.gog-statics.com/125a63c56a2729494c86adf9f1dd5a00b10b4a42a56921a7f4127009c50fd204.jpg",
+        "logo": "//images-2.gog-statics.com/3343928253a6e1ecc5e1d3b0ab0d173959600644e313dcd8269351460f403c90_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/3343928253a6e1ecc5e1d3b0ab0d173959600644e313dcd8269351460f403c90_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/6bbaa280956bf7657e7a3d201243a91f6f2f6281d8ba9a2bc74456eac1d60f16_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/6bbaa280956bf7657e7a3d201243a91f6f2f6281d8ba9a2bc74456eac1d60f16_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/6bbaa280956bf7657e7a3d201243a91f6f2f6281d8ba9a2bc74456eac1d60f16_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/6bbaa280956bf7657e7a3d201243a91f6f2f6281d8ba9a2bc74456eac1d60f16_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/6bbaa280956bf7657e7a3d201243a91f6f2f6281d8ba9a2bc74456eac1d60f16.png"
+      },
+      "downloads": {
+        "installers": [
+          {
+            "id": "installer_windows_en",
+            "name": "Fallout 4 - High Resolution Texture Pack",
+            "os": "windows",
+            "language": "en",
+            "language_full": "English",
+            "version": "1.10.163.0",
+            "total_size": 62522392576,
+            "files": [
+              {
+                "id": "en1installer0",
+                "size": 1048576,
+                "downlink": "https://api.gog.com/products/1408237434/downlink/installer/en1installer0"
+              },
+              {
+                "id": "en1installer1",
+                "size": 4292870144,
+                "downlink": "https://api.gog.com/products/1408237434/downlink/installer/en1installer1"
+              },
+              {
+                "id": "en1installer10",
+                "size": 4293918720,
+                "downlink": "https://api.gog.com/products/1408237434/downlink/installer/en1installer10"
+              },
+              {
+                "id": "en1installer11",
+                "size": 4293918720,
+                "downlink": "https://api.gog.com/products/1408237434/downlink/installer/en1installer11"
+              },
+              {
+                "id": "en1installer12",
+                "size": 4293918720,
+                "downlink": "https://api.gog.com/products/1408237434/downlink/installer/en1installer12"
+              },
+              {
+                "id": "en1installer13",
+                "size": 4293918720,
+                "downlink": "https://api.gog.com/products/1408237434/downlink/installer/en1installer13"
+              },
+              {
+                "id": "en1installer14",
+                "size": 4293918720,
+                "downlink": "https://api.gog.com/products/1408237434/downlink/installer/en1installer14"
+              },
+              {
+                "id": "en1installer15",
+                "size": 2407530496,
+                "downlink": "https://api.gog.com/products/1408237434/downlink/installer/en1installer15"
+              },
+              {
+                "id": "en1installer2",
+                "size": 4293918720,
+                "downlink": "https://api.gog.com/products/1408237434/downlink/installer/en1installer2"
+              },
+              {
+                "id": "en1installer3",
+                "size": 4293918720,
+                "downlink": "https://api.gog.com/products/1408237434/downlink/installer/en1installer3"
+              },
+              {
+                "id": "en1installer4",
+                "size": 4293918720,
+                "downlink": "https://api.gog.com/products/1408237434/downlink/installer/en1installer4"
+              },
+              {
+                "id": "en1installer5",
+                "size": 4293918720,
+                "downlink": "https://api.gog.com/products/1408237434/downlink/installer/en1installer5"
+              },
+              {
+                "id": "en1installer6",
+                "size": 4293918720,
+                "downlink": "https://api.gog.com/products/1408237434/downlink/installer/en1installer6"
+              },
+              {
+                "id": "en1installer7",
+                "size": 4293918720,
+                "downlink": "https://api.gog.com/products/1408237434/downlink/installer/en1installer7"
+              },
+              {
+                "id": "en1installer8",
+                "size": 4293918720,
+                "downlink": "https://api.gog.com/products/1408237434/downlink/installer/en1installer8"
+              },
+              {
+                "id": "en1installer9",
+                "size": 4293918720,
+                "downlink": "https://api.gog.com/products/1408237434/downlink/installer/en1installer9"
+              }
+            ]
+          }
+        ],
+        "patches": [],
+        "language_packs": [],
+        "bonus_content": []
+      }
+    }
+  ],
+  "description": {
+    "lead": "<p class=\"module\">Fallout 4: Game of the Year Edition currently doesn't include the Next Gen update.</p>\n<br>\n<p class=\"module\">Please note: With GOG GALAXY you can skip updates you dislike by either disabling the auto-update option (for your whole library or per game) or by using the <a href=\"https://support.gog.com/hc/articles/4419630535057-The-rollback-feature-reverting-to-a-previous-version-of-the-game\">Rollback Feature</a> and choosing the game version that you want to have. If you're using Offline Installers, game updates are done manually and always up to you.</p>\n\n<br>\n\n<p><img src=\"https://items.gog.com/fallout_4/fallout4_reviewscore_graphic-09.jpg\" /></p>\n<br>\n<hr>\n<b>Fallout 4: Game of the Year Edition</b> includes the base game and all the following add-ons:\n<br>\n<br>\n<ul class=\"bb_ul\">\n<li><b>Far Harbor</b> - A new case from Valentine’s Detective Agency leads you on a search for a young woman and a secret colony of synths. Travel off the coast of Maine to the mysterious island of Far Harbor, where higher levels of radiation have created a more feral world.</li>\n<li><b>Automatron</b> - The mysterious Mechanist has unleashed a horde of evil robots into the Commonwealth, including the devious Robobrain. Hunt them down and harvest their parts to build and mod your own custom robot companions.</li>\n<li><b>Nuka-World</b> - Take a trip to Nuka-World, a vast amusement park now a lawless city of Raiders. Explore an all-new region with an open wasteland and park zones like Safari Adventure, Dry Rock Gulch, Kiddie Kingdom, and the Galactic Zone.</li>\n<li><b>Wasteland Workshop</b> - With the Wasteland Workshop, design and set cages to capture live creatures – from raiders to Deathclaws! Tame them or have them face off in battle, even against your fellow settlers.</li>\n<li><b>Contraptions Workshop</b> - Machines that sort! Machines that build! Machines that combine! With Fallout 4 Contraptions, use conveyer belts, scaffolding kits, track kits, even logic gates to construct crazy and complex gadgets to improve your Wasteland settlements.</li>\n<li><b>Vault-Tec Workshop</b> - Build a brighter future underground with the all-new Vault-Tec Workshop. Create a massive Vault and attract new Dwellers using pre-war industrial kits complete with retro-nostalgic furniture, lighting, and art.</li>\n</ul>\n<br>\n<hr>\nBethesda Game Studios, the award-winning creators of Fallout 3 and The Elder Scrolls V: Skyrim, welcome you to the world of Fallout 4 – their most ambitious game ever, and the next generation of open-world gaming.\n<br>\n\n<br>\nAs the sole survivor of Vault 111, you enter a world destroyed by nuclear war. Every second is a fight for survival, and every choice is yours. Only you can rebuild and determine the fate of the Wasteland. Welcome home.<h4>Key Features:</h4><ul class=\"bb_ul\"><li><b>Freedom and Liberty!</b>\n<br>\nDo whatever you want in a massive open world with hundreds of locations, characters, and quests. Join multiple factions vying for power or go it alone, the choices are all yours.\n<br>\n\n<br>\n</li><li><b>You’re S.P.E.C.I.A.L!</b>\n<br>\nBe whoever you want with the S.P.E.C.I.A.L. character system. From a Power Armored soldier to the charismatic smooth talker, you can choose from hundreds of Perks and develop your own playstyle.\n<br>\n \n<br>\n</li><li><b>Super Deluxe Pixels!</b>\n<br>\nAn all-new next generation graphics and lighting engine brings to life the world of Fallout like never before. From the blasted forests of the Commonwealth to the ruins of Boston, every location is packed with dynamic detail. \n<br>\n\n<br>\n</li><li><b>Violence and V.A.T.S.!</b>\n<br>\nIntense first or third person combat can also be slowed down with the new dynamic Vault-Tec Assisted Targeting System (V.A.T.S) that lets you choose your attacks and enjoy cinematic carnage.\n<br>\n\n<br>\n</li><li><b>Collect and Build!</b>\n<br>\nCollect, upgrade, and build thousands of items in the most advanced crafting system ever. Weapons, armor, chemicals, and food are just the beginning - you can even build and manage entire settlements.</li></ul>\n<br>\n<p class=\"module\">Please note that the DRM-Free version of Fallout 4 GOTY does not include the Creation Club feature. For a premium modding experience, we recommend  <a href=\"https://www.nexusmods.com/fallout4\">Nexus Mods</a>, which provides free access to tens of thousands of amazing modifications, and hundreds of curated <a href=\"https://next.nexusmods.com/fallout4/collections\">collections</a>.</p>",
+    "full": "<p class=\"module\">Fallout 4: Game of the Year Edition currently doesn't include the Next Gen update.</p>\n<br>\n<p class=\"module\">Please note: With GOG GALAXY you can skip updates you dislike by either disabling the auto-update option (for your whole library or per game) or by using the <a href=\"https://support.gog.com/hc/articles/4419630535057-The-rollback-feature-reverting-to-a-previous-version-of-the-game\">Rollback Feature</a> and choosing the game version that you want to have. If you're using Offline Installers, game updates are done manually and always up to you.</p>\n\n<br>\n\n<p><img src=\"https://items.gog.com/fallout_4/fallout4_reviewscore_graphic-09.jpg\" /></p>\n<br>\n<hr>\n<b>Fallout 4: Game of the Year Edition</b> includes the base game and all the following add-ons:\n<br>\n<br>\n<ul class=\"bb_ul\">\n<li><b>Far Harbor</b> - A new case from Valentine’s Detective Agency leads you on a search for a young woman and a secret colony of synths. Travel off the coast of Maine to the mysterious island of Far Harbor, where higher levels of radiation have created a more feral world.</li>\n<li><b>Automatron</b> - The mysterious Mechanist has unleashed a horde of evil robots into the Commonwealth, including the devious Robobrain. Hunt them down and harvest their parts to build and mod your own custom robot companions.</li>\n<li><b>Nuka-World</b> - Take a trip to Nuka-World, a vast amusement park now a lawless city of Raiders. Explore an all-new region with an open wasteland and park zones like Safari Adventure, Dry Rock Gulch, Kiddie Kingdom, and the Galactic Zone.</li>\n<li><b>Wasteland Workshop</b> - With the Wasteland Workshop, design and set cages to capture live creatures – from raiders to Deathclaws! Tame them or have them face off in battle, even against your fellow settlers.</li>\n<li><b>Contraptions Workshop</b> - Machines that sort! Machines that build! Machines that combine! With Fallout 4 Contraptions, use conveyer belts, scaffolding kits, track kits, even logic gates to construct crazy and complex gadgets to improve your Wasteland settlements.</li>\n<li><b>Vault-Tec Workshop</b> - Build a brighter future underground with the all-new Vault-Tec Workshop. Create a massive Vault and attract new Dwellers using pre-war industrial kits complete with retro-nostalgic furniture, lighting, and art.</li>\n</ul>\n<br>\n<hr>\nBethesda Game Studios, the award-winning creators of Fallout 3 and The Elder Scrolls V: Skyrim, welcome you to the world of Fallout 4 – their most ambitious game ever, and the next generation of open-world gaming.\n<br>\n\n<br>\nAs the sole survivor of Vault 111, you enter a world destroyed by nuclear war. Every second is a fight for survival, and every choice is yours. Only you can rebuild and determine the fate of the Wasteland. Welcome home.<h4>Key Features:</h4><ul class=\"bb_ul\"><li><b>Freedom and Liberty!</b>\n<br>\nDo whatever you want in a massive open world with hundreds of locations, characters, and quests. Join multiple factions vying for power or go it alone, the choices are all yours.\n<br>\n\n<br>\n</li><li><b>You’re S.P.E.C.I.A.L!</b>\n<br>\nBe whoever you want with the S.P.E.C.I.A.L. character system. From a Power Armored soldier to the charismatic smooth talker, you can choose from hundreds of Perks and develop your own playstyle.\n<br>\n \n<br>\n</li><li><b>Super Deluxe Pixels!</b>\n<br>\nAn all-new next generation graphics and lighting engine brings to life the world of Fallout like never before. From the blasted forests of the Commonwealth to the ruins of Boston, every location is packed with dynamic detail. \n<br>\n\n<br>\n</li><li><b>Violence and V.A.T.S.!</b>\n<br>\nIntense first or third person combat can also be slowed down with the new dynamic Vault-Tec Assisted Targeting System (V.A.T.S) that lets you choose your attacks and enjoy cinematic carnage.\n<br>\n\n<br>\n</li><li><b>Collect and Build!</b>\n<br>\nCollect, upgrade, and build thousands of items in the most advanced crafting system ever. Weapons, armor, chemicals, and food are just the beginning - you can even build and manage entire settlements.</li></ul>\n<br>\n<p class=\"module\">Please note that the DRM-Free version of Fallout 4 GOTY does not include the Creation Club feature. For a premium modding experience, we recommend  <a href=\"https://www.nexusmods.com/fallout4\">Nexus Mods</a>, which provides free access to tens of thousands of amazing modifications, and hundreds of curated <a href=\"https://next.nexusmods.com/fallout4/collections\">collections</a>.</p>\n<br>\n<ul><li>product_feature_1998527297</li></ul>",
+    "whats_cool_about_it": "product_feature_1998527297"
+  },
+  "screenshots": [
+    {
+      "image_id": "7d890f4fd6cae24928c39263d6cc1be1d98f033d97a2bcbbabd8a27257a1a1cc",
+      "formatter_template_url": "https://images-1.gog-statics.com/7d890f4fd6cae24928c39263d6cc1be1d98f033d97a2bcbbabd8a27257a1a1cc_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/7d890f4fd6cae24928c39263d6cc1be1d98f033d97a2bcbbabd8a27257a1a1cc_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/7d890f4fd6cae24928c39263d6cc1be1d98f033d97a2bcbbabd8a27257a1a1cc_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/7d890f4fd6cae24928c39263d6cc1be1d98f033d97a2bcbbabd8a27257a1a1cc_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/7d890f4fd6cae24928c39263d6cc1be1d98f033d97a2bcbbabd8a27257a1a1cc_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/7d890f4fd6cae24928c39263d6cc1be1d98f033d97a2bcbbabd8a27257a1a1cc_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/7d890f4fd6cae24928c39263d6cc1be1d98f033d97a2bcbbabd8a27257a1a1cc_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "fb681f9ec219169674a65f1d59e2e95323840dec14bafb791b1802565b21ce2e",
+      "formatter_template_url": "https://images-2.gog-statics.com/fb681f9ec219169674a65f1d59e2e95323840dec14bafb791b1802565b21ce2e_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/fb681f9ec219169674a65f1d59e2e95323840dec14bafb791b1802565b21ce2e_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/fb681f9ec219169674a65f1d59e2e95323840dec14bafb791b1802565b21ce2e_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/fb681f9ec219169674a65f1d59e2e95323840dec14bafb791b1802565b21ce2e_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/fb681f9ec219169674a65f1d59e2e95323840dec14bafb791b1802565b21ce2e_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/fb681f9ec219169674a65f1d59e2e95323840dec14bafb791b1802565b21ce2e_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/fb681f9ec219169674a65f1d59e2e95323840dec14bafb791b1802565b21ce2e_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "13e6b550e16944ad923c38f78afdac27371f5ead8c74960da8ca8ecc0013ecc2",
+      "formatter_template_url": "https://images-4.gog-statics.com/13e6b550e16944ad923c38f78afdac27371f5ead8c74960da8ca8ecc0013ecc2_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/13e6b550e16944ad923c38f78afdac27371f5ead8c74960da8ca8ecc0013ecc2_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/13e6b550e16944ad923c38f78afdac27371f5ead8c74960da8ca8ecc0013ecc2_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/13e6b550e16944ad923c38f78afdac27371f5ead8c74960da8ca8ecc0013ecc2_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/13e6b550e16944ad923c38f78afdac27371f5ead8c74960da8ca8ecc0013ecc2_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/13e6b550e16944ad923c38f78afdac27371f5ead8c74960da8ca8ecc0013ecc2_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/13e6b550e16944ad923c38f78afdac27371f5ead8c74960da8ca8ecc0013ecc2_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "74a643bd9078760178b5abd58764d74875165d18a3dbf43d1cc01d81a8c38c9a",
+      "formatter_template_url": "https://images-3.gog-statics.com/74a643bd9078760178b5abd58764d74875165d18a3dbf43d1cc01d81a8c38c9a_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/74a643bd9078760178b5abd58764d74875165d18a3dbf43d1cc01d81a8c38c9a_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/74a643bd9078760178b5abd58764d74875165d18a3dbf43d1cc01d81a8c38c9a_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/74a643bd9078760178b5abd58764d74875165d18a3dbf43d1cc01d81a8c38c9a_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/74a643bd9078760178b5abd58764d74875165d18a3dbf43d1cc01d81a8c38c9a_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/74a643bd9078760178b5abd58764d74875165d18a3dbf43d1cc01d81a8c38c9a_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/74a643bd9078760178b5abd58764d74875165d18a3dbf43d1cc01d81a8c38c9a_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "fa3f573db170679b3f572135afa15d204bd454d7cc4e19db12fcc7a199cd7107",
+      "formatter_template_url": "https://images-4.gog-statics.com/fa3f573db170679b3f572135afa15d204bd454d7cc4e19db12fcc7a199cd7107_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/fa3f573db170679b3f572135afa15d204bd454d7cc4e19db12fcc7a199cd7107_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/fa3f573db170679b3f572135afa15d204bd454d7cc4e19db12fcc7a199cd7107_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/fa3f573db170679b3f572135afa15d204bd454d7cc4e19db12fcc7a199cd7107_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/fa3f573db170679b3f572135afa15d204bd454d7cc4e19db12fcc7a199cd7107_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/fa3f573db170679b3f572135afa15d204bd454d7cc4e19db12fcc7a199cd7107_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/fa3f573db170679b3f572135afa15d204bd454d7cc4e19db12fcc7a199cd7107_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "9f9b21e69addf88b99bd9dd8ac6c1546cf0b1f4c42094145b1fb364248d2029a",
+      "formatter_template_url": "https://images-2.gog-statics.com/9f9b21e69addf88b99bd9dd8ac6c1546cf0b1f4c42094145b1fb364248d2029a_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/9f9b21e69addf88b99bd9dd8ac6c1546cf0b1f4c42094145b1fb364248d2029a_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/9f9b21e69addf88b99bd9dd8ac6c1546cf0b1f4c42094145b1fb364248d2029a_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/9f9b21e69addf88b99bd9dd8ac6c1546cf0b1f4c42094145b1fb364248d2029a_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/9f9b21e69addf88b99bd9dd8ac6c1546cf0b1f4c42094145b1fb364248d2029a_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/9f9b21e69addf88b99bd9dd8ac6c1546cf0b1f4c42094145b1fb364248d2029a_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/9f9b21e69addf88b99bd9dd8ac6c1546cf0b1f4c42094145b1fb364248d2029a_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "cc63089464cd54b9cbf883cca5f2554cba178a588037f5d1e41a08c3e6c9cde5",
+      "formatter_template_url": "https://images-3.gog-statics.com/cc63089464cd54b9cbf883cca5f2554cba178a588037f5d1e41a08c3e6c9cde5_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/cc63089464cd54b9cbf883cca5f2554cba178a588037f5d1e41a08c3e6c9cde5_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/cc63089464cd54b9cbf883cca5f2554cba178a588037f5d1e41a08c3e6c9cde5_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/cc63089464cd54b9cbf883cca5f2554cba178a588037f5d1e41a08c3e6c9cde5_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/cc63089464cd54b9cbf883cca5f2554cba178a588037f5d1e41a08c3e6c9cde5_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/cc63089464cd54b9cbf883cca5f2554cba178a588037f5d1e41a08c3e6c9cde5_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/cc63089464cd54b9cbf883cca5f2554cba178a588037f5d1e41a08c3e6c9cde5_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "df0286f619b32b743d866613082d699a5f8156676deb5d4b168a3370b5b2e534",
+      "formatter_template_url": "https://images-1.gog-statics.com/df0286f619b32b743d866613082d699a5f8156676deb5d4b168a3370b5b2e534_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/df0286f619b32b743d866613082d699a5f8156676deb5d4b168a3370b5b2e534_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/df0286f619b32b743d866613082d699a5f8156676deb5d4b168a3370b5b2e534_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/df0286f619b32b743d866613082d699a5f8156676deb5d4b168a3370b5b2e534_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/df0286f619b32b743d866613082d699a5f8156676deb5d4b168a3370b5b2e534_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/df0286f619b32b743d866613082d699a5f8156676deb5d4b168a3370b5b2e534_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/df0286f619b32b743d866613082d699a5f8156676deb5d4b168a3370b5b2e534_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "f11b2773c16dcf16eb5db4c6fc152a02fe6e4e4a2726c7eeeadd54191f1fbd04",
+      "formatter_template_url": "https://images-1.gog-statics.com/f11b2773c16dcf16eb5db4c6fc152a02fe6e4e4a2726c7eeeadd54191f1fbd04_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/f11b2773c16dcf16eb5db4c6fc152a02fe6e4e4a2726c7eeeadd54191f1fbd04_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/f11b2773c16dcf16eb5db4c6fc152a02fe6e4e4a2726c7eeeadd54191f1fbd04_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/f11b2773c16dcf16eb5db4c6fc152a02fe6e4e4a2726c7eeeadd54191f1fbd04_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/f11b2773c16dcf16eb5db4c6fc152a02fe6e4e4a2726c7eeeadd54191f1fbd04_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/f11b2773c16dcf16eb5db4c6fc152a02fe6e4e4a2726c7eeeadd54191f1fbd04_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/f11b2773c16dcf16eb5db4c6fc152a02fe6e4e4a2726c7eeeadd54191f1fbd04_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "de5b92e045f86bb3f5f9a2c5cb24e9c58ebe63bcbae4bfac46353431b87c0b8d",
+      "formatter_template_url": "https://images-4.gog-statics.com/de5b92e045f86bb3f5f9a2c5cb24e9c58ebe63bcbae4bfac46353431b87c0b8d_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/de5b92e045f86bb3f5f9a2c5cb24e9c58ebe63bcbae4bfac46353431b87c0b8d_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/de5b92e045f86bb3f5f9a2c5cb24e9c58ebe63bcbae4bfac46353431b87c0b8d_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/de5b92e045f86bb3f5f9a2c5cb24e9c58ebe63bcbae4bfac46353431b87c0b8d_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/de5b92e045f86bb3f5f9a2c5cb24e9c58ebe63bcbae4bfac46353431b87c0b8d_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/de5b92e045f86bb3f5f9a2c5cb24e9c58ebe63bcbae4bfac46353431b87c0b8d_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/de5b92e045f86bb3f5f9a2c5cb24e9c58ebe63bcbae4bfac46353431b87c0b8d_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "09e8e59ff909c5436a64f2609f0b7b9385449dac762ae3aa0fb56c9df56923a3",
+      "formatter_template_url": "https://images-3.gog-statics.com/09e8e59ff909c5436a64f2609f0b7b9385449dac762ae3aa0fb56c9df56923a3_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/09e8e59ff909c5436a64f2609f0b7b9385449dac762ae3aa0fb56c9df56923a3_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/09e8e59ff909c5436a64f2609f0b7b9385449dac762ae3aa0fb56c9df56923a3_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/09e8e59ff909c5436a64f2609f0b7b9385449dac762ae3aa0fb56c9df56923a3_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/09e8e59ff909c5436a64f2609f0b7b9385449dac762ae3aa0fb56c9df56923a3_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/09e8e59ff909c5436a64f2609f0b7b9385449dac762ae3aa0fb56c9df56923a3_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/09e8e59ff909c5436a64f2609f0b7b9385449dac762ae3aa0fb56c9df56923a3_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "1b9d718890120f3493dcd8f3569312b1475e6001e609aec582357377315665c2",
+      "formatter_template_url": "https://images-4.gog-statics.com/1b9d718890120f3493dcd8f3569312b1475e6001e609aec582357377315665c2_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/1b9d718890120f3493dcd8f3569312b1475e6001e609aec582357377315665c2_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/1b9d718890120f3493dcd8f3569312b1475e6001e609aec582357377315665c2_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/1b9d718890120f3493dcd8f3569312b1475e6001e609aec582357377315665c2_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/1b9d718890120f3493dcd8f3569312b1475e6001e609aec582357377315665c2_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/1b9d718890120f3493dcd8f3569312b1475e6001e609aec582357377315665c2_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/1b9d718890120f3493dcd8f3569312b1475e6001e609aec582357377315665c2_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "5157f66091a9a910bdf8b9ad7b94084236d04d560c7077fb1a8e07c347eddc4d",
+      "formatter_template_url": "https://images-1.gog-statics.com/5157f66091a9a910bdf8b9ad7b94084236d04d560c7077fb1a8e07c347eddc4d_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/5157f66091a9a910bdf8b9ad7b94084236d04d560c7077fb1a8e07c347eddc4d_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/5157f66091a9a910bdf8b9ad7b94084236d04d560c7077fb1a8e07c347eddc4d_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/5157f66091a9a910bdf8b9ad7b94084236d04d560c7077fb1a8e07c347eddc4d_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/5157f66091a9a910bdf8b9ad7b94084236d04d560c7077fb1a8e07c347eddc4d_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/5157f66091a9a910bdf8b9ad7b94084236d04d560c7077fb1a8e07c347eddc4d_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/5157f66091a9a910bdf8b9ad7b94084236d04d560c7077fb1a8e07c347eddc4d_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "2a14826678b5466ac7ccf57756c22d3b0847fbc77e1a0282a4aec13f3c3c3fda",
+      "formatter_template_url": "https://images-3.gog-statics.com/2a14826678b5466ac7ccf57756c22d3b0847fbc77e1a0282a4aec13f3c3c3fda_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/2a14826678b5466ac7ccf57756c22d3b0847fbc77e1a0282a4aec13f3c3c3fda_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/2a14826678b5466ac7ccf57756c22d3b0847fbc77e1a0282a4aec13f3c3c3fda_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/2a14826678b5466ac7ccf57756c22d3b0847fbc77e1a0282a4aec13f3c3c3fda_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/2a14826678b5466ac7ccf57756c22d3b0847fbc77e1a0282a4aec13f3c3c3fda_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/2a14826678b5466ac7ccf57756c22d3b0847fbc77e1a0282a4aec13f3c3c3fda_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/2a14826678b5466ac7ccf57756c22d3b0847fbc77e1a0282a4aec13f3c3c3fda_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "076cd11e6858e18e0059ff608fa179e76fe8144a2d731784db2e315585fec7ec",
+      "formatter_template_url": "https://images-4.gog-statics.com/076cd11e6858e18e0059ff608fa179e76fe8144a2d731784db2e315585fec7ec_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/076cd11e6858e18e0059ff608fa179e76fe8144a2d731784db2e315585fec7ec_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/076cd11e6858e18e0059ff608fa179e76fe8144a2d731784db2e315585fec7ec_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/076cd11e6858e18e0059ff608fa179e76fe8144a2d731784db2e315585fec7ec_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/076cd11e6858e18e0059ff608fa179e76fe8144a2d731784db2e315585fec7ec_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/076cd11e6858e18e0059ff608fa179e76fe8144a2d731784db2e315585fec7ec_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/076cd11e6858e18e0059ff608fa179e76fe8144a2d731784db2e315585fec7ec_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "3cd6b6e4b0c1425c325adc4fc715694cd169a986fc5bebaf6033210b18718e87",
+      "formatter_template_url": "https://images-4.gog-statics.com/3cd6b6e4b0c1425c325adc4fc715694cd169a986fc5bebaf6033210b18718e87_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/3cd6b6e4b0c1425c325adc4fc715694cd169a986fc5bebaf6033210b18718e87_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/3cd6b6e4b0c1425c325adc4fc715694cd169a986fc5bebaf6033210b18718e87_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/3cd6b6e4b0c1425c325adc4fc715694cd169a986fc5bebaf6033210b18718e87_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/3cd6b6e4b0c1425c325adc4fc715694cd169a986fc5bebaf6033210b18718e87_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/3cd6b6e4b0c1425c325adc4fc715694cd169a986fc5bebaf6033210b18718e87_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/3cd6b6e4b0c1425c325adc4fc715694cd169a986fc5bebaf6033210b18718e87_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "b55f08f10bc05172b1051dd49038e2947a946cb1de129fe1c6d248af3092c1dd",
+      "formatter_template_url": "https://images-3.gog-statics.com/b55f08f10bc05172b1051dd49038e2947a946cb1de129fe1c6d248af3092c1dd_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/b55f08f10bc05172b1051dd49038e2947a946cb1de129fe1c6d248af3092c1dd_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/b55f08f10bc05172b1051dd49038e2947a946cb1de129fe1c6d248af3092c1dd_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/b55f08f10bc05172b1051dd49038e2947a946cb1de129fe1c6d248af3092c1dd_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/b55f08f10bc05172b1051dd49038e2947a946cb1de129fe1c6d248af3092c1dd_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/b55f08f10bc05172b1051dd49038e2947a946cb1de129fe1c6d248af3092c1dd_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/b55f08f10bc05172b1051dd49038e2947a946cb1de129fe1c6d248af3092c1dd_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "e9d9242779d0c5f86fdb3c29ab626860bafdd510a74be1c23c9af7ac74f0e139",
+      "formatter_template_url": "https://images-3.gog-statics.com/e9d9242779d0c5f86fdb3c29ab626860bafdd510a74be1c23c9af7ac74f0e139_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/e9d9242779d0c5f86fdb3c29ab626860bafdd510a74be1c23c9af7ac74f0e139_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/e9d9242779d0c5f86fdb3c29ab626860bafdd510a74be1c23c9af7ac74f0e139_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/e9d9242779d0c5f86fdb3c29ab626860bafdd510a74be1c23c9af7ac74f0e139_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/e9d9242779d0c5f86fdb3c29ab626860bafdd510a74be1c23c9af7ac74f0e139_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/e9d9242779d0c5f86fdb3c29ab626860bafdd510a74be1c23c9af7ac74f0e139_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/e9d9242779d0c5f86fdb3c29ab626860bafdd510a74be1c23c9af7ac74f0e139_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "7ef103025cdd6bf795db2082bffe105d4b84b2032976db4357ae4a05da0222b2",
+      "formatter_template_url": "https://images-4.gog-statics.com/7ef103025cdd6bf795db2082bffe105d4b84b2032976db4357ae4a05da0222b2_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/7ef103025cdd6bf795db2082bffe105d4b84b2032976db4357ae4a05da0222b2_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/7ef103025cdd6bf795db2082bffe105d4b84b2032976db4357ae4a05da0222b2_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/7ef103025cdd6bf795db2082bffe105d4b84b2032976db4357ae4a05da0222b2_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/7ef103025cdd6bf795db2082bffe105d4b84b2032976db4357ae4a05da0222b2_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/7ef103025cdd6bf795db2082bffe105d4b84b2032976db4357ae4a05da0222b2_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/7ef103025cdd6bf795db2082bffe105d4b84b2032976db4357ae4a05da0222b2_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "04b82cd3826fa573c5deef88db29172985dfbccd606a0f2f977de4222d278ff1",
+      "formatter_template_url": "https://images-2.gog-statics.com/04b82cd3826fa573c5deef88db29172985dfbccd606a0f2f977de4222d278ff1_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/04b82cd3826fa573c5deef88db29172985dfbccd606a0f2f977de4222d278ff1_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/04b82cd3826fa573c5deef88db29172985dfbccd606a0f2f977de4222d278ff1_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/04b82cd3826fa573c5deef88db29172985dfbccd606a0f2f977de4222d278ff1_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/04b82cd3826fa573c5deef88db29172985dfbccd606a0f2f977de4222d278ff1_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/04b82cd3826fa573c5deef88db29172985dfbccd606a0f2f977de4222d278ff1_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/04b82cd3826fa573c5deef88db29172985dfbccd606a0f2f977de4222d278ff1_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "68764afe439913c9e241ae400ab194f34a5048579c33b63551f5e1fc2097c802",
+      "formatter_template_url": "https://images-1.gog-statics.com/68764afe439913c9e241ae400ab194f34a5048579c33b63551f5e1fc2097c802_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/68764afe439913c9e241ae400ab194f34a5048579c33b63551f5e1fc2097c802_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/68764afe439913c9e241ae400ab194f34a5048579c33b63551f5e1fc2097c802_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/68764afe439913c9e241ae400ab194f34a5048579c33b63551f5e1fc2097c802_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/68764afe439913c9e241ae400ab194f34a5048579c33b63551f5e1fc2097c802_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/68764afe439913c9e241ae400ab194f34a5048579c33b63551f5e1fc2097c802_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/68764afe439913c9e241ae400ab194f34a5048579c33b63551f5e1fc2097c802_ggvgl_2x.jpg"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "video_url": "https://www.youtube.com/embed/EgimUJoz2Zk?wmode=opaque&rel=0",
+      "thumbnail_url": "https://img.youtube.com/vi/EgimUJoz2Zk/hqdefault.jpg",
+      "provider": "youtube"
+    }
+  ],
+  "related_products": [
+    {
+      "id": 1408237434,
+      "title": "Fallout 4 - High Resolution Texture Pack",
+      "purchase_link": "https://www.gog.com/en/checkout/manual/fallout_4_high_resolution_texture_pack",
+      "slug": "fallout_4_high_resolution_texture_pack",
+      "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+      },
+      "languages": {
+        "br": "Português do Brasil",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "pl": "polski",
+        "ru": "русский"
+      },
+      "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/fallout_4_high_resolution_texture_pack",
+        "product_card": "https://www.gog.com/game/fallout_4_high_resolution_texture_pack",
+        "support": "https://www.gog.com/support/fallout_4_high_resolution_texture_pack",
+        "forum": "https://www.gog.com/forum/fallout_series"
+      },
+      "in_development": {
+        "active": false,
+        "until": null
+      },
+      "is_secret": false,
+      "is_installable": true,
+      "game_type": "dlc",
+      "is_pre_order": false,
+      "release_date": "2023-08-17T15:50:00+0200",
+      "images": {
+        "background": "//images-4.gog-statics.com/125a63c56a2729494c86adf9f1dd5a00b10b4a42a56921a7f4127009c50fd204.jpg",
+        "logo": "//images-2.gog-statics.com/3343928253a6e1ecc5e1d3b0ab0d173959600644e313dcd8269351460f403c90_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/3343928253a6e1ecc5e1d3b0ab0d173959600644e313dcd8269351460f403c90_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/6bbaa280956bf7657e7a3d201243a91f6f2f6281d8ba9a2bc74456eac1d60f16_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/6bbaa280956bf7657e7a3d201243a91f6f2f6281d8ba9a2bc74456eac1d60f16_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/6bbaa280956bf7657e7a3d201243a91f6f2f6281d8ba9a2bc74456eac1d60f16_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/6bbaa280956bf7657e7a3d201243a91f6f2f6281d8ba9a2bc74456eac1d60f16_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/6bbaa280956bf7657e7a3d201243a91f6f2f6281d8ba9a2bc74456eac1d60f16.png"
+      }
+    }
+  ],
+  "changelog": null
+}

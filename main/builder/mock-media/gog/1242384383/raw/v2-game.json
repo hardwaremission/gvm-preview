@@ -1,0 +1,711 @@
+{
+  "inDevelopment": {
+    "active": false
+  },
+  "copyrights": "©CAPCOM CO., LTD. 2012, 2017 ALL RIGHTS RESERVED.",
+  "isUsingDosBox": false,
+  "technologies": [],
+  "releaseStatus": "default",
+  "description": "Set in a huge open world, <strong>Dragon’s Dogma: Dark Arisen</strong> presents a rewarding action combat experience. Players embark on an epic adventure in a rich, living world with three AI companions, known as Pawns. These partners fight independently, demonstrating prowess and ability that they have developed based on traits learned from each player. Players can share these Pawns online and reap rewards of treasure, tips and strategy hints for taking down the terrifying enemies. Pawns can also be borrowed when specific skills are needed to complete various challenging quests.\n<br>\n<ul><li><b>Dynamic combat experience</b> – Cut off the four heads of a Hydra, climb atop griffins and fight airborne, or defeat dragons and other creatures by finding out their weaknesses.</li><li><b>Tons of content</b> – Includes all previously released DLCs, pre-order bonuses, retailer-exclusives, and the Dark Arisen expansion content. Features the highly praised combat experience and rich customization, plus a huge underground realm to explore with terrifying monsters.</li><li><b>Customization options galore</b> – Nine different vocations for players to choose from with a variety of skill options for each, armor that can be upgraded and enhanced, plus Pawn companions that can be trained to fit your desired combat style.</li><li><b>Stunning visuals</b> – Beautiful high res graphics with increased fidelity.</li><li><b>Full GOG GALAXY platform support</b> – Includes Achievements, Cloud Save, Pawn Hiring between players, Trading, and Leaderboards.</li><li><b>Expanded controller support</b> – In addition to supporting the traditional keyboard and mouse control scheme, the game natively supports Xbox 360, Xbox One, and other DirectInput-based game pads such as the DualShock controller.</li><li><b>New Achievements</b> - 9 brand new Achievements for both new and returning Dragon’s Dogma fans! Get ready to delve deep into Bitterblack Isle…</li></ul>",
+  "size": 19828,
+  "overview": "Set in a huge open world, <strong>Dragon’s Dogma: Dark Arisen</strong> presents a rewarding action combat experience. Players embark on an epic adventure in a rich, living world with three AI companions, known as Pawns. These partners fight independently, demonstrating prowess and ability that they have developed based on traits learned from each player. Players can share these Pawns online and reap rewards of treasure, tips and strategy hints for taking down the terrifying enemies. Pawns can also be borrowed when specific skills are needed to complete various challenging quests.\n<br>\n<ul><li><b>Dynamic combat experience</b> – Cut off the four heads of a Hydra, climb atop griffins and fight airborne, or defeat dragons and other creatures by finding out their weaknesses.</li><li><b>Tons of content</b> – Includes all previously released DLCs, pre-order bonuses, retailer-exclusives, and the Dark Arisen expansion content. Features the highly praised combat experience and rich customization, plus a huge underground realm to explore with terrifying monsters.</li><li><b>Customization options galore</b> – Nine different vocations for players to choose from with a variety of skill options for each, armor that can be upgraded and enhanced, plus Pawn companions that can be trained to fit your desired combat style.</li><li><b>Stunning visuals</b> – Beautiful high res graphics with increased fidelity.</li><li><b>Full GOG GALAXY platform support</b> – Includes Achievements, Cloud Save, Pawn Hiring between players, Trading, and Leaderboards.</li><li><b>Expanded controller support</b> – In addition to supporting the traditional keyboard and mouse control scheme, the game natively supports Xbox 360, Xbox One, and other DirectInput-based game pads such as the DualShock controller.</li><li><b>New Achievements</b> - 9 brand new Achievements for both new and returning Dragon’s Dogma fans! Get ready to delve deep into Bitterblack Isle…</li></ul>",
+  "featuresDescription": "",
+  "additionalRequirements": "Supports Keyboard+Mouse and XInput/DirectInput devices including Xbox 360, Xbox One, and DualShock4. <br>\nSome high end integrated graphics chips and modern gaming laptops with a discrete GPU may work but have not been tested, nor are they officially supported by Capcom.\n<br><br>\nMultiplayer Notice: Please note that GOG GALAXY is required to access Multiplayer\n<br><br>\nMultiplayer is available only between GOG users.",
+  "_links": {
+    "self": {
+      "href": "https://api.gog.com/v2/games/1242384383?locale=en-US"
+    },
+    "store": {
+      "href": "https://www.gog.com/en/game/dragons_dogma_dark_arisen"
+    },
+    "support": {
+      "href": "https://www.gog.com/support/dragons_dogma_dark_arisen"
+    },
+    "forum": {
+      "href": "https://www.gog.com/forum/dragons_dogma_dark_arisen"
+    },
+    "icon": {
+      "href": "https://images.gog-statics.com/bea15b1570dc93a99a6ed62c5c3db4537d2737cb6b6d4c2583bf6ce724187f59.png"
+    },
+    "logo": {
+      "href": "https://images.gog-statics.com/7e61ea9a466f67a792c2c905aaa1e4c4f2e5a68ed10a063dedd10be9ff20005b.png"
+    },
+    "boxArtImage": {
+      "href": "https://images.gog-statics.com/b172d5a7075eedcc35fd7d5b0b7c0b7a1935fa52792b68224f94a6edfb82e5ff.jpg"
+    },
+    "backgroundImage": {
+      "href": "https://images.gog-statics.com/c75d43d1ca6bbf8ee02addf8e4434c5622c64f0b28d75c2416413cf323055868.jpg"
+    },
+    "galaxyBackgroundImage": {
+      "href": "https://images.gog-statics.com/8f29043db21026bfa51ebc691badcaf755f76ccdd7e077a5262e412eba5b42a4.jpg"
+    },
+    "isIncludedInGames": [
+      {
+        "href": "https://api.gog.com/v2/games/1986250627?locale=en-US",
+        "id": 1986250627,
+        "releaseStatus": "unavailable",
+        "isSecret": false
+      }
+    ]
+  },
+  "_embedded": {
+    "product": {
+      "isAvailableForSale": true,
+      "isVisibleInCatalog": true,
+      "isPreorder": false,
+      "isVisibleInAccount": true,
+      "id": 1242384383,
+      "title": "Dragon's Dogma: Dark Arisen",
+      "isInstallable": true,
+      "globalReleaseDate": "2016-01-14T00:00:00+01:00",
+      "hasProductCard": true,
+      "gogReleaseDate": "2017-06-05T14:50:00+02:00",
+      "category": "GAME",
+      "hasPatrons": false,
+      "hasHowLongToBeatInformation": true,
+      "hasDreamlistStories": true,
+      "hasOpenCriticInformation": true,
+      "hasFaqInformation": true,
+      "isSecret": false,
+      "_links": {
+        "image": {
+          "href": "https://images.gog-statics.com/584f5d8883c707f2c1c8a0e47c91174b4269b1c2748e2241d3df42739339d5af_{formatter}.png",
+          "templated": true,
+          "formatters": [
+            "800",
+            "1600",
+            "glx_logo",
+            "glx_logo_2x",
+            "product_630",
+            "product_630_2x"
+          ]
+        },
+        "checkout": {
+          "href": "https://www.gog.com/en/checkout/manual/1242384383"
+        },
+        "prices": {
+          "href": "https://api.gog.com/products/1242384383/prices?countryCode={country}",
+          "templated": true
+        }
+      }
+    },
+    "productType": "GAME",
+    "localizations": [
+      {
+        "_embedded": {
+          "language": {
+            "code": "de",
+            "name": "German"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "es",
+            "name": "Spanish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "fr",
+            "name": "French"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "it",
+            "name": "Italian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "jp",
+            "name": "Japanese"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      }
+    ],
+    "videos": [
+      {
+        "provider": "youtube",
+        "videoId": "BLXBi_cnxec",
+        "thumbnailId": "BLXBi_cnxec",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/BLXBi_cnxec?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/BLXBi_cnxec/hqdefault.jpg"
+          }
+        }
+      }
+    ],
+    "bonuses": [],
+    "screenshots": [
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/45e7723f34f2252bca4c188b641fcf24503193aa9716e76a8b46a59d31230945_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/d20e95900beaa6fee70a431ecb3ce562aacbc1eefe8950579ceb66d84f90534c_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/040658a2143c3ad49ec24ceb37649005ac2865675c1ea4e7ed35a751de420746_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/672cec22c869b977e7842bb8556c8f098fa04bead3a62b463c3fd390952b7887_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/1e49b76ac80380109ba2b4f1bbc1a6d632e3530ab059fb27022cbff1918d05ee_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/f55de8fb0ce4b15d86851bf1eb9a9d1e352784812122b28691ddbc1127a70823_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/075c9b7321f6652d663ad73807edb5030ab43ce57d61c6c09e1c91e6146221d7_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/a930859a82ba6672acb30303d972efe030df0ce0669fc3ca99ce1dc56b044c0d_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/599827659ade67abaf4ae83b94b5f58f22241dfe0330a706bbf0082a6a057148_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/d5454e7ef5a2ad49de0a93640d646e7b9177d048a559c723132dd5836a38beda_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/c886bd844728ee420b49f97ced2a64ea9494811c8cdd46ebffc222e9bdd9ab71_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/8a419736463d92c8104cf1cad183e24be0327814bc4b767e0ee952616de0e8b5_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/1d07cc9a2088a501c81827aabf46dc370f378f32b5ea84e64a66a1a0e8a92100_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/58eee5399bb1f81faf275ef062ee6434be3af9940af0785dcd93da6e07808dd9_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/2baec193343e54dc8e6d2eccc30e6cd09be3b766f1e12962270b7c4de6add7f6_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/fe8de6c2bf5c323f5173bf063d5263484feeb556e1fd06fe5343f091297a4fd2_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/faf701925493eabe4213f024b8b5091cc215ef6d60cfaa11e60828a6f3ba3b17_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      }
+    ],
+    "publisher": {
+      "name": "Capcom",
+      "searchIndex": "capcom"
+    },
+    "publishers": [
+      {
+        "name": "Capcom",
+        "searchIndex": "capcom"
+      }
+    ],
+    "developers": [
+      {
+        "name": "Capcom",
+        "searchIndex": "capcom"
+      }
+    ],
+    "supportedOperatingSystems": [
+      {
+        "operatingSystem": {
+          "name": "windows",
+          "versions": "Windows"
+        },
+        "systemRequirements": [
+          {
+            "type": "minimum",
+            "description": "Vista / 7 / 8 / 10 <br>\nProcessor: Intel Core i5 660 CPU or equivalent<br>\nMemory: 4 GB RAM<br>\nGraphics: Radeon HD 5870 or equivalent<br>\nDirectX: Version 9.0c<br>\nNetwork: Broadband Internet connection (for online features only)<br>\nStorage: 20 GB available space<br>\nSound Card: DirectX-compatible sound card or onboard audio chip<br>\nMouse, Keyboard",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Windows 10"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Intel Core i5 660 CPU or equivalent"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "4 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "Radeon HD 5870 or equivalent"
+              },
+              {
+                "id": "network",
+                "name": "Network:",
+                "description": "Broadband Internet connection (for online features only)"
+              },
+              {
+                "id": "directx",
+                "name": "DirectX:",
+                "description": "Version 9.0c"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "20 GB available space"
+              },
+              {
+                "id": "sound",
+                "name": "Sound:",
+                "description": "DirectX-compatible sound card or onboard audio chip"
+              }
+            ]
+          },
+          {
+            "type": "recommended",
+            "description": "7 / 8 / 10 <br>\nProcessor:  i7-4770K CPU or equivalent<br>\nMemory: 8 GB RAM<br>\nGraphics: NVIDIA GeForce GTX 760 or equivalent<br>\nDirectX: Version 9.0c<br>\nNetwork: Broadband Internet connection (for online features only)<br>\nStorage: 20 GB available space<br>\nSound Card: DirectX-compatible sound card or onboard audio chip<br>\nMouse, Keyboard",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Windows 10"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Processor:  i7-4770K CPU or equivalent"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "8 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "NVIDIA GeForce GTX 760 or equivalent"
+              },
+              {
+                "id": "network",
+                "name": "Network:",
+                "description": "Broadband Internet connection (for online features only)"
+              },
+              {
+                "id": "directx",
+                "name": "DirectX:",
+                "description": "Version 9.0c"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "20 GB available space"
+              },
+              {
+                "id": "sound",
+                "name": "Sound:",
+                "description": "DirectX-compatible sound card or onboard audio chip"
+              },
+              {
+                "id": "other",
+                "name": "Other:",
+                "description": "Mouse, Keyboard"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": 57,
+        "name": "Role-playing",
+        "level": 1,
+        "slug": "rpg"
+      },
+      {
+        "id": 64,
+        "name": "Action",
+        "level": 2,
+        "slug": "action"
+      },
+      {
+        "id": 123,
+        "name": "Open World",
+        "level": 3,
+        "slug": "open-world"
+      }
+    ],
+    "properties": [
+      {
+        "name": "Action",
+        "slug": "action"
+      },
+      {
+        "name": "Fantasy",
+        "slug": "fantasy"
+      },
+      {
+        "name": "Story Rich",
+        "slug": "story-rich"
+      },
+      {
+        "name": "Atmospheric",
+        "slug": "atmospheric"
+      },
+      {
+        "name": "Role-playing",
+        "slug": "role-playing"
+      },
+      {
+        "name": "Exploration",
+        "slug": "exploration"
+      },
+      {
+        "name": "Great Soundtrack",
+        "slug": "great-soundtrack"
+      },
+      {
+        "name": "Third Person",
+        "slug": "third-person"
+      },
+      {
+        "name": "Open World",
+        "slug": "open-world"
+      },
+      {
+        "name": "Multiplayer",
+        "slug": "multiplayer"
+      },
+      {
+        "name": "Difficult",
+        "slug": "difficult"
+      },
+      {
+        "name": "JRPG",
+        "slug": "jrpg"
+      },
+      {
+        "name": "Magic",
+        "slug": "magic"
+      },
+      {
+        "name": "Hack and Slash",
+        "slug": "hack-and-slash"
+      }
+    ],
+    "esrbRating": {
+      "category": {
+        "name": "Mature 17+",
+        "id": 18
+      },
+      "contentDescriptors": [
+        {
+          "descriptor": "Violence",
+          "id": 25
+        },
+        {
+          "descriptor": "Blood and Gore",
+          "id": 31
+        },
+        {
+          "descriptor": "Suggestive Themes",
+          "id": 34
+        },
+        {
+          "descriptor": "Partial Nudity",
+          "id": 37
+        }
+      ],
+      "ageRating": 17
+    },
+    "pegiRating": {
+      "ageRating": 18,
+      "contentDescriptors": [
+        {
+          "descriptor": "Violence"
+        }
+      ]
+    },
+    "uskRating": {
+      "ageRating": 16,
+      "category": {
+        "name": "Approved for children aged 16 and above"
+      }
+    },
+    "brRating": {
+      "ageRating": 16,
+      "contentDescriptors": [
+        {
+          "descriptor": "Violência\r"
+        }
+      ]
+    },
+    "features": [
+      {
+        "name": "Achievements",
+        "id": "achievements"
+      },
+      {
+        "name": "Cloud saves",
+        "id": "cloud_saves"
+      },
+      {
+        "name": "Controller support",
+        "id": "controller_support"
+      },
+      {
+        "name": "Multi-player",
+        "id": "galaxy_multiplayer"
+      },
+      {
+        "name": "Leaderboards",
+        "id": "leaderboards"
+      },
+      {
+        "name": "Overlay",
+        "id": "overlay"
+      },
+      {
+        "name": "Single-player",
+        "id": "single"
+      }
+    ],
+    "editions": [],
+    "globalWishlist": {
+      "globalWishlistId": "51152793929620681"
+    }
+  }
+}

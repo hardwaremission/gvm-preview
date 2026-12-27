@@ -483,7 +483,7 @@
     "localPath": "mock-media/gog/1242384383/videos/ambient_30s.mp4",
     "youtubeId": "BLXBi_cnxec",
     "embedUrl": "https://www.youtube.com/embed/BLXBi_cnxec?rel=0&modestbranding=1",
-    "hasLocalFile": false,
+    "hasLocalFile": true,
     "clipSeconds": 30
   }
 }

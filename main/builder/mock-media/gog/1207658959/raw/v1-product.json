@@ -1,0 +1,681 @@
+{
+  "id": 1207658959,
+  "title": "Dungeon Keeper™ 2",
+  "purchase_link": "https://www.gog.com/en/checkout/manual/dungeon_keeper_2",
+  "slug": "dungeon_keeper_2",
+  "content_system_compatibility": {
+    "windows": true,
+    "osx": false,
+    "linux": false
+  },
+  "languages": {
+    "da": "Dansk",
+    "de": "Deutsch",
+    "en": "English",
+    "es": "español",
+    "fr": "français",
+    "it": "italiano",
+    "nl": "nederlands",
+    "pl": "polski",
+    "sv": "svenska"
+  },
+  "links": {
+    "purchase_link": "https://www.gog.com/en/checkout/manual/dungeon_keeper_2",
+    "product_card": "https://www.gog.com/game/dungeon_keeper_2",
+    "support": "https://www.gog.com/support/dungeon_keeper_2",
+    "forum": "https://www.gog.com/forum/dungeon_keeper_series"
+  },
+  "in_development": {
+    "active": false,
+    "until": null
+  },
+  "is_secret": false,
+  "is_installable": true,
+  "game_type": "game",
+  "is_pre_order": false,
+  "release_date": "2011-08-25T06:00:00+0200",
+  "images": {
+    "background": "//images-3.gog-statics.com/6c719ff56ec41beca0f32306fa7a1ef5bfcd075ca8628c268152b144b0ff20f4.jpg",
+    "logo": "//images-4.gog-statics.com/3f85f1590f99c8d3ff5c70321fd15e7f7b9e3db71d409bcf7549ae53934374d1_glx_logo.jpg",
+    "logo2x": "//images-2.gog-statics.com/3f85f1590f99c8d3ff5c70321fd15e7f7b9e3db71d409bcf7549ae53934374d1_glx_logo_2x.jpg",
+    "sidebarIcon": "//images-3.gog-statics.com/37d17039017a53f8c2b4023cc81bd17eef7a597c7ce4f60e33e58a82441de132_sbicon.png",
+    "sidebarIcon2x": "//images-1.gog-statics.com/37d17039017a53f8c2b4023cc81bd17eef7a597c7ce4f60e33e58a82441de132_sbicon_2x.png",
+    "menuNotificationAv": "//images-2.gog-statics.com/37d17039017a53f8c2b4023cc81bd17eef7a597c7ce4f60e33e58a82441de132_menu_notification_av.png",
+    "menuNotificationAv2": "//images-2.gog-statics.com/37d17039017a53f8c2b4023cc81bd17eef7a597c7ce4f60e33e58a82441de132_menu_notification_av2.png",
+    "icon": "//images-3.gog-statics.com/37d17039017a53f8c2b4023cc81bd17eef7a597c7ce4f60e33e58a82441de132.png"
+  },
+  "dlcs": [],
+  "downloads": {
+    "installers": [
+      {
+        "id": "installer_windows_da",
+        "name": "Dungeon Keeper™ 2",
+        "os": "windows",
+        "language": "da",
+        "language_full": "Dansk",
+        "version": "1.7_alttab_hotfix",
+        "total_size": 477102080,
+        "files": [
+          {
+            "id": "da1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/da1installer0"
+          },
+          {
+            "id": "da1installer1",
+            "size": 476053504,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/da1installer1"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_de",
+        "name": "Dungeon Keeper™ 2",
+        "os": "windows",
+        "language": "de",
+        "language_full": "Deutsch",
+        "version": "1.7_alttab_hotfix",
+        "total_size": 476053504,
+        "files": [
+          {
+            "id": "de1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/de1installer0"
+          },
+          {
+            "id": "de1installer1",
+            "size": 475004928,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/de1installer1"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_en",
+        "name": "Dungeon Keeper™ 2",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "1.7_alttab_hotfix",
+        "total_size": 472907776,
+        "files": [
+          {
+            "id": "en1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/en1installer0"
+          },
+          {
+            "id": "en1installer1",
+            "size": 471859200,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/en1installer1"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_es",
+        "name": "Dungeon Keeper™ 2",
+        "os": "windows",
+        "language": "es",
+        "language_full": "español",
+        "version": "1.7_alttab_hotfix",
+        "total_size": 477102080,
+        "files": [
+          {
+            "id": "es1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/es1installer0"
+          },
+          {
+            "id": "es1installer1",
+            "size": 476053504,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/es1installer1"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_fr",
+        "name": "Dungeon Keeper™ 2",
+        "os": "windows",
+        "language": "fr",
+        "language_full": "français",
+        "version": "1.7_alttab_hotfix",
+        "total_size": 471859200,
+        "files": [
+          {
+            "id": "fr1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/fr1installer0"
+          },
+          {
+            "id": "fr1installer1",
+            "size": 470810624,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/fr1installer1"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_it",
+        "name": "Dungeon Keeper™ 2",
+        "os": "windows",
+        "language": "it",
+        "language_full": "italiano",
+        "version": "1.7_alttab_hotfix",
+        "total_size": 473956352,
+        "files": [
+          {
+            "id": "it1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/it1installer0"
+          },
+          {
+            "id": "it1installer1",
+            "size": 472907776,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/it1installer1"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_nl",
+        "name": "Dungeon Keeper™ 2",
+        "os": "windows",
+        "language": "nl",
+        "language_full": "nederlands",
+        "version": "1.7_alttab_hotfix",
+        "total_size": 478150656,
+        "files": [
+          {
+            "id": "nl1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/nl1installer0"
+          },
+          {
+            "id": "nl1installer1",
+            "size": 477102080,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/nl1installer1"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_pl",
+        "name": "Dungeon Keeper™ 2",
+        "os": "windows",
+        "language": "pl",
+        "language_full": "polski",
+        "version": "1.7_alttab_hotfix",
+        "total_size": 481296384,
+        "files": [
+          {
+            "id": "pl1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/pl1installer0"
+          },
+          {
+            "id": "pl1installer1",
+            "size": 480247808,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/pl1installer1"
+          }
+        ]
+      },
+      {
+        "id": "installer_windows_sv",
+        "name": "Dungeon Keeper™ 2",
+        "os": "windows",
+        "language": "sv",
+        "language_full": "svenska",
+        "version": "1.7_alttab_hotfix",
+        "total_size": 480247808,
+        "files": [
+          {
+            "id": "sv1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/sv1installer0"
+          },
+          {
+            "id": "sv1installer1",
+            "size": 479199232,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/installer/sv1installer1"
+          }
+        ]
+      }
+    ],
+    "patches": [
+      {
+        "id": "en1patch0",
+        "name": "Patch (1.7 to 1.7_languages_fix)",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "1.7_languages_fix",
+        "total_size": 5242880,
+        "files": [
+          {
+            "id": "en1patch0",
+            "size": 5242880,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/patch/en1patch0"
+          }
+        ]
+      }
+    ],
+    "language_packs": [],
+    "bonus_content": [
+      {
+        "id": 11963,
+        "name": "manual",
+        "type": "manuals",
+        "count": 1,
+        "total_size": 1048576,
+        "files": [
+          {
+            "id": 11963,
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/product_bonus/11963"
+          }
+        ]
+      },
+      {
+        "id": 11973,
+        "name": "reference card",
+        "type": "guides & reference",
+        "count": 1,
+        "total_size": 1048576,
+        "files": [
+          {
+            "id": 11973,
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/product_bonus/11973"
+          }
+        ]
+      },
+      {
+        "id": 11983,
+        "name": "Dungeon Keeper 2 level editor",
+        "type": "game add-ons",
+        "count": 1,
+        "total_size": 1048576,
+        "files": [
+          {
+            "id": 11983,
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1207658959/downlink/product_bonus/11983"
+          }
+        ]
+      }
+    ]
+  },
+  "expanded_dlcs": [],
+  "description": {
+    "lead": " It feels good to be bad, but it feels even better to be the embodiment of evil! Discover your evil side as you build your own underground kingdom. Carve out a living, breathing world and attract a host of devilish creatures to swell the ranks of your dark hoards. Form an alliance with the Horned Reaper and expand your empire in your quest to reach the daylight and invade the realms above.\n<br>\n<br>\n\nDungeon Keeper 2 is everything its predecessor was, only better and badder! It is probably one of the most addictive and fun games ever created; with tons of dark humor, smooth gameplay, and high replayability value. In addition to that there is a well designed multiplayer mode and a pet-dungeon module that tests your ability to build the ultimate underground labyrinth filled with traps, monsters, and other hellish devices. If you liked Dungeon Keeper you will love this ultimate installment of the Bullfrog series. ",
+    "full": " It feels good to be bad, but it feels even better to be the embodiment of evil! Discover your evil side as you build your own underground kingdom. Carve out a living, breathing world and attract a host of devilish creatures to swell the ranks of your dark hoards. Form an alliance with the Horned Reaper and expand your empire in your quest to reach the daylight and invade the realms above.\n<br>\n<br>\n\nDungeon Keeper 2 is everything its predecessor was, only better and badder! It is probably one of the most addictive and fun games ever created; with tons of dark humor, smooth gameplay, and high replayability value. In addition to that there is a well designed multiplayer mode and a pet-dungeon module that tests your ability to build the ultimate underground labyrinth filled with traps, monsters, and other hellish devices. If you liked Dungeon Keeper you will love this ultimate installment of the Bullfrog series. ",
+    "whats_cool_about_it": ""
+  },
+  "screenshots": [
+    {
+      "image_id": "e8a9331397e102f10dcdbfcfac73d0680989e17a13ae72c71fe0eff35a4f1370",
+      "formatter_template_url": "https://images-1.gog-statics.com/e8a9331397e102f10dcdbfcfac73d0680989e17a13ae72c71fe0eff35a4f1370_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/e8a9331397e102f10dcdbfcfac73d0680989e17a13ae72c71fe0eff35a4f1370_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/e8a9331397e102f10dcdbfcfac73d0680989e17a13ae72c71fe0eff35a4f1370_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/e8a9331397e102f10dcdbfcfac73d0680989e17a13ae72c71fe0eff35a4f1370_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/e8a9331397e102f10dcdbfcfac73d0680989e17a13ae72c71fe0eff35a4f1370_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/e8a9331397e102f10dcdbfcfac73d0680989e17a13ae72c71fe0eff35a4f1370_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/e8a9331397e102f10dcdbfcfac73d0680989e17a13ae72c71fe0eff35a4f1370_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "9a505893ab7e0f45ce6aa65d8a1207c1b3f4c704b2b07430e3a265c4ed055631",
+      "formatter_template_url": "https://images-1.gog-statics.com/9a505893ab7e0f45ce6aa65d8a1207c1b3f4c704b2b07430e3a265c4ed055631_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/9a505893ab7e0f45ce6aa65d8a1207c1b3f4c704b2b07430e3a265c4ed055631_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/9a505893ab7e0f45ce6aa65d8a1207c1b3f4c704b2b07430e3a265c4ed055631_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/9a505893ab7e0f45ce6aa65d8a1207c1b3f4c704b2b07430e3a265c4ed055631_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/9a505893ab7e0f45ce6aa65d8a1207c1b3f4c704b2b07430e3a265c4ed055631_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/9a505893ab7e0f45ce6aa65d8a1207c1b3f4c704b2b07430e3a265c4ed055631_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/9a505893ab7e0f45ce6aa65d8a1207c1b3f4c704b2b07430e3a265c4ed055631_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "4243475afce22e2a86a2d896db2fa3f93a7c7a7723db42125ff85e207ed57f0d",
+      "formatter_template_url": "https://images-1.gog-statics.com/4243475afce22e2a86a2d896db2fa3f93a7c7a7723db42125ff85e207ed57f0d_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/4243475afce22e2a86a2d896db2fa3f93a7c7a7723db42125ff85e207ed57f0d_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/4243475afce22e2a86a2d896db2fa3f93a7c7a7723db42125ff85e207ed57f0d_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/4243475afce22e2a86a2d896db2fa3f93a7c7a7723db42125ff85e207ed57f0d_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/4243475afce22e2a86a2d896db2fa3f93a7c7a7723db42125ff85e207ed57f0d_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/4243475afce22e2a86a2d896db2fa3f93a7c7a7723db42125ff85e207ed57f0d_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/4243475afce22e2a86a2d896db2fa3f93a7c7a7723db42125ff85e207ed57f0d_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "cbaa43c525f90f26ea91e19ad7b12f3f419891cadd9b963911915f24b3549c24",
+      "formatter_template_url": "https://images-4.gog-statics.com/cbaa43c525f90f26ea91e19ad7b12f3f419891cadd9b963911915f24b3549c24_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/cbaa43c525f90f26ea91e19ad7b12f3f419891cadd9b963911915f24b3549c24_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/cbaa43c525f90f26ea91e19ad7b12f3f419891cadd9b963911915f24b3549c24_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/cbaa43c525f90f26ea91e19ad7b12f3f419891cadd9b963911915f24b3549c24_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/cbaa43c525f90f26ea91e19ad7b12f3f419891cadd9b963911915f24b3549c24_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/cbaa43c525f90f26ea91e19ad7b12f3f419891cadd9b963911915f24b3549c24_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/cbaa43c525f90f26ea91e19ad7b12f3f419891cadd9b963911915f24b3549c24_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "97946776695cdcedd031c3f852abcb3faf8021afa38f413e0ffa95cd14e722be",
+      "formatter_template_url": "https://images-2.gog-statics.com/97946776695cdcedd031c3f852abcb3faf8021afa38f413e0ffa95cd14e722be_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/97946776695cdcedd031c3f852abcb3faf8021afa38f413e0ffa95cd14e722be_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/97946776695cdcedd031c3f852abcb3faf8021afa38f413e0ffa95cd14e722be_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/97946776695cdcedd031c3f852abcb3faf8021afa38f413e0ffa95cd14e722be_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/97946776695cdcedd031c3f852abcb3faf8021afa38f413e0ffa95cd14e722be_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/97946776695cdcedd031c3f852abcb3faf8021afa38f413e0ffa95cd14e722be_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/97946776695cdcedd031c3f852abcb3faf8021afa38f413e0ffa95cd14e722be_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "c2543fb66e9746a6879a08dff7663a22779a51062dbdaf15575a6732480998af",
+      "formatter_template_url": "https://images-1.gog-statics.com/c2543fb66e9746a6879a08dff7663a22779a51062dbdaf15575a6732480998af_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/c2543fb66e9746a6879a08dff7663a22779a51062dbdaf15575a6732480998af_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/c2543fb66e9746a6879a08dff7663a22779a51062dbdaf15575a6732480998af_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/c2543fb66e9746a6879a08dff7663a22779a51062dbdaf15575a6732480998af_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/c2543fb66e9746a6879a08dff7663a22779a51062dbdaf15575a6732480998af_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/c2543fb66e9746a6879a08dff7663a22779a51062dbdaf15575a6732480998af_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/c2543fb66e9746a6879a08dff7663a22779a51062dbdaf15575a6732480998af_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "5065768374a322ca1bec58452b6f8ea2359107d8deccde8e1748080ed2eaa1fb",
+      "formatter_template_url": "https://images-3.gog-statics.com/5065768374a322ca1bec58452b6f8ea2359107d8deccde8e1748080ed2eaa1fb_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/5065768374a322ca1bec58452b6f8ea2359107d8deccde8e1748080ed2eaa1fb_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/5065768374a322ca1bec58452b6f8ea2359107d8deccde8e1748080ed2eaa1fb_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/5065768374a322ca1bec58452b6f8ea2359107d8deccde8e1748080ed2eaa1fb_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/5065768374a322ca1bec58452b6f8ea2359107d8deccde8e1748080ed2eaa1fb_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/5065768374a322ca1bec58452b6f8ea2359107d8deccde8e1748080ed2eaa1fb_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/5065768374a322ca1bec58452b6f8ea2359107d8deccde8e1748080ed2eaa1fb_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "001531a4d97a0257786453b27ff2efa8a634f3e0e4334d10c22550b3651dd49f",
+      "formatter_template_url": "https://images-1.gog-statics.com/001531a4d97a0257786453b27ff2efa8a634f3e0e4334d10c22550b3651dd49f_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/001531a4d97a0257786453b27ff2efa8a634f3e0e4334d10c22550b3651dd49f_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/001531a4d97a0257786453b27ff2efa8a634f3e0e4334d10c22550b3651dd49f_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/001531a4d97a0257786453b27ff2efa8a634f3e0e4334d10c22550b3651dd49f_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/001531a4d97a0257786453b27ff2efa8a634f3e0e4334d10c22550b3651dd49f_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/001531a4d97a0257786453b27ff2efa8a634f3e0e4334d10c22550b3651dd49f_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/001531a4d97a0257786453b27ff2efa8a634f3e0e4334d10c22550b3651dd49f_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "10d8d85ae8eab62a59f1f3ca669a6ce015e3974afa9c324bb1d16852c08fd946",
+      "formatter_template_url": "https://images-1.gog-statics.com/10d8d85ae8eab62a59f1f3ca669a6ce015e3974afa9c324bb1d16852c08fd946_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/10d8d85ae8eab62a59f1f3ca669a6ce015e3974afa9c324bb1d16852c08fd946_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/10d8d85ae8eab62a59f1f3ca669a6ce015e3974afa9c324bb1d16852c08fd946_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/10d8d85ae8eab62a59f1f3ca669a6ce015e3974afa9c324bb1d16852c08fd946_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/10d8d85ae8eab62a59f1f3ca669a6ce015e3974afa9c324bb1d16852c08fd946_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/10d8d85ae8eab62a59f1f3ca669a6ce015e3974afa9c324bb1d16852c08fd946_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/10d8d85ae8eab62a59f1f3ca669a6ce015e3974afa9c324bb1d16852c08fd946_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "39bb0c093fbfd106bfbf52d8de01a81be1482a397d9831bc368d1a5650d89b2b",
+      "formatter_template_url": "https://images-3.gog-statics.com/39bb0c093fbfd106bfbf52d8de01a81be1482a397d9831bc368d1a5650d89b2b_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/39bb0c093fbfd106bfbf52d8de01a81be1482a397d9831bc368d1a5650d89b2b_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/39bb0c093fbfd106bfbf52d8de01a81be1482a397d9831bc368d1a5650d89b2b_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/39bb0c093fbfd106bfbf52d8de01a81be1482a397d9831bc368d1a5650d89b2b_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/39bb0c093fbfd106bfbf52d8de01a81be1482a397d9831bc368d1a5650d89b2b_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/39bb0c093fbfd106bfbf52d8de01a81be1482a397d9831bc368d1a5650d89b2b_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/39bb0c093fbfd106bfbf52d8de01a81be1482a397d9831bc368d1a5650d89b2b_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "4b48b3b64ecd530da9066ac6da630b3e7b2835adb3e539f1d272d96084639ada",
+      "formatter_template_url": "https://images-4.gog-statics.com/4b48b3b64ecd530da9066ac6da630b3e7b2835adb3e539f1d272d96084639ada_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/4b48b3b64ecd530da9066ac6da630b3e7b2835adb3e539f1d272d96084639ada_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/4b48b3b64ecd530da9066ac6da630b3e7b2835adb3e539f1d272d96084639ada_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/4b48b3b64ecd530da9066ac6da630b3e7b2835adb3e539f1d272d96084639ada_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/4b48b3b64ecd530da9066ac6da630b3e7b2835adb3e539f1d272d96084639ada_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/4b48b3b64ecd530da9066ac6da630b3e7b2835adb3e539f1d272d96084639ada_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/4b48b3b64ecd530da9066ac6da630b3e7b2835adb3e539f1d272d96084639ada_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "7689017635b86f0d538befb64ae36c328c61785439d99f60d844cc8bf66f531b",
+      "formatter_template_url": "https://images-1.gog-statics.com/7689017635b86f0d538befb64ae36c328c61785439d99f60d844cc8bf66f531b_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/7689017635b86f0d538befb64ae36c328c61785439d99f60d844cc8bf66f531b_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/7689017635b86f0d538befb64ae36c328c61785439d99f60d844cc8bf66f531b_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/7689017635b86f0d538befb64ae36c328c61785439d99f60d844cc8bf66f531b_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/7689017635b86f0d538befb64ae36c328c61785439d99f60d844cc8bf66f531b_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/7689017635b86f0d538befb64ae36c328c61785439d99f60d844cc8bf66f531b_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/7689017635b86f0d538befb64ae36c328c61785439d99f60d844cc8bf66f531b_ggvgl_2x.jpg"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "video_url": "https://www.youtube.com/embed/CXRVmtkX7Pc?wmode=opaque&rel=0",
+      "thumbnail_url": "https://img.youtube.com/vi/CXRVmtkX7Pc/hqdefault.jpg",
+      "provider": "youtube"
+    }
+  ],
+  "related_products": [],
+  "changelog": "<h4>Update 1.7_alttab_hotfix (18th November 2024)</h4><ul>\n<li>Added AltTabFix flag to DDrawCompat to mitigate game freezes when minimalized for too long</li>\n</ul><hr><h4>Update (13 November 2024)</h4><ul>\n<li>Added missing localizations (DE, DA, NL, FR, IT, PL, SV) for a more inclusive experience</li>\n<li>Resolved registry issues for smoother functionality</li>\n<li>Fixed broken maps where creatures were not recruitable</li>\n<li>Optimized configuration settings for better performance</li>\n<li>Validated stability</li>\n<li>Verified compatibility with Windows 10 and 11</li>\n<li>Added Cloud Saves support</li>\n</ul><hr><h4>Internal Update (23 July 2018)</h4><ul>\n<li>[WIN] Updated internal installer structure, no changes to game files</li>\n</ul>"
+}

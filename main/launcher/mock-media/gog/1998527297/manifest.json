@@ -713,7 +713,7 @@
     "localPath": "mock-media/gog/1998527297/videos/ambient_30s.mp4",
     "youtubeId": "EgimUJoz2Zk",
     "embedUrl": "https://www.youtube.com/embed/EgimUJoz2Zk?rel=0&modestbranding=1",
-    "hasLocalFile": false,
+    "hasLocalFile": true,
     "clipSeconds": 30
   }
 }

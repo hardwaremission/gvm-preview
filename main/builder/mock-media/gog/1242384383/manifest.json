@@ -1,0 +1,489 @@
+{
+  "id": "gog-1242384383",
+  "gogId": "1242384383",
+  "slug": "dragons_dogma_dark_arisen",
+  "title": "Dragon's Dogma: Dark Arisen",
+  "releaseDate": "2017-06-05T14:50:00+0200",
+  "developers": [
+    "Capcom"
+  ],
+  "publishers": [
+    "Capcom"
+  ],
+  "descriptionLead": "Set in a huge open world, Dragon’s Dogma: Dark Arisen presents a rewarding action combat experience. Players embark on an epic adventure in a rich, living world with three AI companions, known as Pawns. These partners fight independently, demonstrating prowess and ability that they have developed based on traits learned from each player. Players can share these Pawns online and reap rewards of treasure, tips and strategy hints for taking down the terrifying enemies. Pawns can also be borrowed when specific skills are needed to complete various challenging quests.\n\n• Dynamic combat experience – Cut off the four heads of a Hydra, climb atop griffins and fight airborne, or defeat dragons and other creatures by finding out their weaknesses.\n• Tons of content – Includes all previously released DLCs, pre-order bonuses, retailer-exclusives, and the Dark Arisen expansion content. Features the highly praised combat experience and rich customization, plus a huge underground realm to explore with terrifying monsters.\n• Customization options galore – Nine different vocations for players to choose from with a variety of skill options for each, armor that can be upgraded and enhanced, plus Pawn companions that can be trained to fit your desired combat style.\n• Stunning visuals – Beautiful high res graphics with increased fidelity.\n• Full GOG GALAXY platform support – Includes Achievements, Cloud Save, Pawn Hiring between players, Trading, and Leaderboards.\n• Expanded controller support – In addition to supporting the traditional keyboard and mouse control scheme, the game natively supports Xbox 360, Xbox One, and other DirectInput-based game pads such as the DualShock controller.\n• New Achievements - 9 brand new Achievements for both new and returning Dragon’s Dogma fans! Get ready to delve deep into Bitterblack Isle…",
+  "descriptionFull": "Set in a huge open world, Dragon’s Dogma: Dark Arisen presents a rewarding action combat experience. Players embark on an epic adventure in a rich, living world with three AI companions, known as Pawns. These partners fight independently, demonstrating prowess and ability that they have developed based on traits learned from each player. Players can share these Pawns online and reap rewards of treasure, tips and strategy hints for taking down the terrifying enemies. Pawns can also be borrowed when specific skills are needed to complete various challenging quests.\n\n• Dynamic combat experience – Cut off the four heads of a Hydra, climb atop griffins and fight airborne, or defeat dragons and other creatures by finding out their weaknesses.\n• Tons of content – Includes all previously released DLCs, pre-order bonuses, retailer-exclusives, and the Dark Arisen expansion content. Features the highly praised combat experience and rich customization, plus a huge underground realm to explore with terrifying monsters.\n• Customization options galore – Nine different vocations for players to choose from with a variety of skill options for each, armor that can be upgraded and enhanced, plus Pawn companions that can be trained to fit your desired combat style.\n• Stunning visuals – Beautiful high res graphics with increased fidelity.\n• Full GOG GALAXY platform support – Includes Achievements, Cloud Save, Pawn Hiring between players, Trading, and Leaderboards.\n• Expanded controller support – In addition to supporting the traditional keyboard and mouse control scheme, the game natively supports Xbox 360, Xbox One, and other DirectInput-based game pads such as the DualShock controller.\n• New Achievements - 9 brand new Achievements for both new and returning Dragon’s Dogma fans! Get ready to delve deep into Bitterblack Isle…\n\n• Dynamic combat experience – Cut off the four heads of a Hydra, climb atop griffins and fight airborne, or defeat dragons and other creatures by finding out their weaknesses.\n• \nTons of content – Includes all previously released DLCs, pre-order bonuses, retailer-exclusives, and the Dark Arisen expansion content. Features the highly praised combat experience and rich customization, plus a huge underground realm to explore with terrifying monsters.\n• \nCustomization options galore – Nine different vocations for players to choose from with a variety of skill options for each, armor that can be upgraded and enhanced, plus Pawn companions that can be trained to fit your desired combat style.\n• \nStunning visuals – Beautiful high res graphics with increased fidelity.\n• \nFull GOG GALAXY platform support – Includes Achievements, Cloud Save, Pawn Hiring between players, Trading, and Leaderboards.\n• \nExpanded controller support – In addition to supporting the traditional keyboard and mouse control scheme, the game natively supports Xbox 360, Xbox One, and other DirectInput-based game pads such as the DualShock controller.\n• \nNew Achievements - 9 brand new Achievements for both new and returning Dragon’s Dogma fans! Get ready to delve deep into Bitterblack Isle…",
+  "whatsCool": "Dynamic combat experience – Cut off the four heads of a Hydra, climb atop griffins and fight airborne, or defeat dragons and other creatures by finding out their weaknesses.\n\nTons of content – Includes all previously released DLCs, pre-order bonuses, retailer-exclusives, and the Dark Arisen expansion content. Features the highly praised combat experience and rich customization, plus a huge underground realm to explore with terrifying monsters.\n\nCustomization options galore – Nine different vocations for players to choose from with a variety of skill options for each, armor that can be upgraded and enhanced, plus Pawn companions that can be trained to fit your desired combat style.\n\nStunning visuals – Beautiful high res graphics with increased fidelity.\n\nFull GOG GALAXY platform support – Includes Achievements, Cloud Save, Pawn Hiring between players, Trading, and Leaderboards.\n\nExpanded controller support – In addition to supporting the traditional keyboard and mouse control scheme, the game natively supports Xbox 360, Xbox One, and other DirectInput-based game pads such as the DualShock controller.\n\nNew Achievements - 9 brand new Achievements for both new and returning Dragon’s Dogma fans! Get ready to delve deep into Bitterblack Isle…",
+  "copyrights": "©CAPCOM CO., LTD. 2012, 2017 ALL RIGHTS RESERVED.",
+  "sizeMb": 19828,
+  "tags": [
+    "Role-playing",
+    "Action",
+    "Open World"
+  ],
+  "features": [
+    "Achievements",
+    "Cloud saves",
+    "Controller support",
+    "Multi-player",
+    "Leaderboards",
+    "Overlay",
+    "Single-player"
+  ],
+  "properties": [
+    "Action",
+    "Fantasy",
+    "Story Rich",
+    "Atmospheric",
+    "Role-playing",
+    "Exploration",
+    "Great Soundtrack",
+    "Third Person",
+    "Open World",
+    "Multiplayer",
+    "Difficult",
+    "JRPG",
+    "Magic",
+    "Hack and Slash"
+  ],
+  "supportedOs": [
+    "windows"
+  ],
+  "localizations": [
+    {
+      "code": "en",
+      "name": "English",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "jp",
+      "name": "Japanese",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "audio": false,
+      "text": true
+    }
+  ],
+  "ageRatings": [
+    {
+      "system": "PEGI",
+      "rating": "PEGI 18",
+      "age": 18,
+      "descriptors": [
+        "Violence"
+      ]
+    },
+    {
+      "system": "ESRB",
+      "rating": "Mature 17+",
+      "age": 17,
+      "descriptors": [
+        "Violence",
+        "Blood and Gore",
+        "Suggestive Themes",
+        "Partial Nudity"
+      ]
+    },
+    {
+      "system": "USK",
+      "rating": "Approved for children aged 16 and above",
+      "age": 16,
+      "descriptors": []
+    },
+    {
+      "system": "BR",
+      "rating": "BR 16",
+      "age": 16,
+      "descriptors": [
+        "Violência\r"
+      ]
+    }
+  ],
+  "dlcs": [],
+  "bonuses": [],
+  "installers": [
+    {
+      "id": "installer_windows_de",
+      "name": "Dragon's Dogma: Dark Arisen",
+      "os": "windows",
+      "language": "de",
+      "version": "1.0.0.18",
+      "totalSizeBytes": 20813185024,
+      "files": [
+        {
+          "id": "de1installer0",
+          "sizeBytes": 1048576
+        },
+        {
+          "id": "de1installer1",
+          "sizeBytes": 4292870144
+        },
+        {
+          "id": "de1installer2",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "de1installer3",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "de1installer4",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "de1installer5",
+          "sizeBytes": 3637510144
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_en",
+      "name": "Dragon's Dogma: Dark Arisen",
+      "os": "windows",
+      "language": "en",
+      "version": "1.0.0.18",
+      "totalSizeBytes": 20791164928,
+      "files": [
+        {
+          "id": "en1installer0",
+          "sizeBytes": 1048576
+        },
+        {
+          "id": "en1installer1",
+          "sizeBytes": 4292870144
+        },
+        {
+          "id": "en1installer2",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "en1installer3",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "en1installer4",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "en1installer5",
+          "sizeBytes": 3615490048
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_es",
+      "name": "Dragon's Dogma: Dark Arisen",
+      "os": "windows",
+      "language": "es",
+      "version": "1.0.0.18",
+      "totalSizeBytes": 20791164928,
+      "files": [
+        {
+          "id": "es1installer0",
+          "sizeBytes": 1048576
+        },
+        {
+          "id": "es1installer1",
+          "sizeBytes": 4292870144
+        },
+        {
+          "id": "es1installer2",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "es1installer3",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "es1installer4",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "es1installer5",
+          "sizeBytes": 3615490048
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_fr",
+      "name": "Dragon's Dogma: Dark Arisen",
+      "os": "windows",
+      "language": "fr",
+      "version": "1.0.0.18",
+      "totalSizeBytes": 20813185024,
+      "files": [
+        {
+          "id": "fr1installer0",
+          "sizeBytes": 1048576
+        },
+        {
+          "id": "fr1installer1",
+          "sizeBytes": 4292870144
+        },
+        {
+          "id": "fr1installer2",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "fr1installer3",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "fr1installer4",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "fr1installer5",
+          "sizeBytes": 3637510144
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_it",
+      "name": "Dragon's Dogma: Dark Arisen",
+      "os": "windows",
+      "language": "it",
+      "version": "1.0.0.18",
+      "totalSizeBytes": 20791164928,
+      "files": [
+        {
+          "id": "it1installer0",
+          "sizeBytes": 1048576
+        },
+        {
+          "id": "it1installer1",
+          "sizeBytes": 4292870144
+        },
+        {
+          "id": "it1installer2",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "it1installer3",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "it1installer4",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "it1installer5",
+          "sizeBytes": 3615490048
+        }
+      ]
+    },
+    {
+      "id": "installer_windows_jp",
+      "name": "Dragon's Dogma: Dark Arisen",
+      "os": "windows",
+      "language": "jp",
+      "version": "1.0.0.18",
+      "totalSizeBytes": 20791164928,
+      "files": [
+        {
+          "id": "jp1installer0",
+          "sizeBytes": 1048576
+        },
+        {
+          "id": "jp1installer1",
+          "sizeBytes": 4292870144
+        },
+        {
+          "id": "jp1installer2",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "jp1installer3",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "jp1installer4",
+          "sizeBytes": 4293918720
+        },
+        {
+          "id": "jp1installer5",
+          "sizeBytes": 3615490048
+        }
+      ]
+    }
+  ],
+  "changelog": "Update 1.0.18 (8th June 2017)\n• fixed an issue with saves sometimes becoming corrupted while switching between offline and online modes",
+  "storeUrl": "https://www.gog.com/en/game/dragons_dogma_dark_arisen",
+  "assets": {
+    "icon": {
+      "localPath": "mock-media/gog/1242384383/images/icon.png",
+      "remoteUrl": "https://images.gog-statics.com/bea15b1570dc93a99a6ed62c5c3db4537d2737cb6b6d4c2583bf6ce724187f59.png"
+    },
+    "sidebar_icon": {
+      "localPath": "mock-media/gog/1242384383/images/sidebar_icon.png",
+      "remoteUrl": "https://images-2.gog-statics.com/bea15b1570dc93a99a6ed62c5c3db4537d2737cb6b6d4c2583bf6ce724187f59_sbicon.png"
+    },
+    "sidebar_icon_2x": {
+      "localPath": "mock-media/gog/1242384383/images/sidebar_icon_2x.png",
+      "remoteUrl": "https://images-2.gog-statics.com/bea15b1570dc93a99a6ed62c5c3db4537d2737cb6b6d4c2583bf6ce724187f59_sbicon_2x.png"
+    },
+    "notification_av": {
+      "localPath": "mock-media/gog/1242384383/images/notification_av.png",
+      "remoteUrl": "https://images-2.gog-statics.com/bea15b1570dc93a99a6ed62c5c3db4537d2737cb6b6d4c2583bf6ce724187f59_menu_notification_av.png"
+    },
+    "notification_av_2x": {
+      "localPath": "mock-media/gog/1242384383/images/notification_av_2x.png",
+      "remoteUrl": "https://images-2.gog-statics.com/bea15b1570dc93a99a6ed62c5c3db4537d2737cb6b6d4c2583bf6ce724187f59_menu_notification_av2.png"
+    },
+    "logo": {
+      "localPath": "mock-media/gog/1242384383/images/logo.png",
+      "remoteUrl": "https://images.gog-statics.com/7e61ea9a466f67a792c2c905aaa1e4c4f2e5a68ed10a063dedd10be9ff20005b.png"
+    },
+    "glx_logo": {
+      "localPath": "mock-media/gog/1242384383/images/glx_logo.jpg",
+      "remoteUrl": "https://images-3.gog-statics.com/584f5d8883c707f2c1c8a0e47c91174b4269b1c2748e2241d3df42739339d5af_glx_logo.jpg"
+    },
+    "glx_logo_2x": {
+      "localPath": "mock-media/gog/1242384383/images/glx_logo_2x.jpg",
+      "remoteUrl": "https://images-1.gog-statics.com/584f5d8883c707f2c1c8a0e47c91174b4269b1c2748e2241d3df42739339d5af_glx_logo_2x.jpg"
+    },
+    "box_art": {
+      "localPath": "mock-media/gog/1242384383/images/box_art.jpg",
+      "remoteUrl": "https://images.gog-statics.com/b172d5a7075eedcc35fd7d5b0b7c0b7a1935fa52792b68224f94a6edfb82e5ff.jpg"
+    },
+    "product_card": {
+      "localPath": "mock-media/gog/1242384383/images/product_card.png",
+      "remoteUrl": "https://images.gog-statics.com/584f5d8883c707f2c1c8a0e47c91174b4269b1c2748e2241d3df42739339d5af_product_630_2x.png"
+    },
+    "background": {
+      "localPath": "mock-media/gog/1242384383/images/background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/c75d43d1ca6bbf8ee02addf8e4434c5622c64f0b28d75c2416413cf323055868.jpg"
+    },
+    "galaxy_background": {
+      "localPath": "mock-media/gog/1242384383/images/galaxy_background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/8f29043db21026bfa51ebc691badcaf755f76ccdd7e077a5262e412eba5b42a4.jpg"
+    }
+  },
+  "screenshots": [
+    {
+      "index": 1,
+      "localPath": "mock-media/gog/1242384383/screenshots/01.jpg",
+      "remoteUrl": "https://images.gog-statics.com/45e7723f34f2252bca4c188b641fcf24503193aa9716e76a8b46a59d31230945_1600.jpg"
+    },
+    {
+      "index": 2,
+      "localPath": "mock-media/gog/1242384383/screenshots/02.jpg",
+      "remoteUrl": "https://images.gog-statics.com/d20e95900beaa6fee70a431ecb3ce562aacbc1eefe8950579ceb66d84f90534c_1600.jpg"
+    },
+    {
+      "index": 3,
+      "localPath": "mock-media/gog/1242384383/screenshots/03.jpg",
+      "remoteUrl": "https://images.gog-statics.com/040658a2143c3ad49ec24ceb37649005ac2865675c1ea4e7ed35a751de420746_1600.jpg"
+    },
+    {
+      "index": 4,
+      "localPath": "mock-media/gog/1242384383/screenshots/04.jpg",
+      "remoteUrl": "https://images.gog-statics.com/672cec22c869b977e7842bb8556c8f098fa04bead3a62b463c3fd390952b7887_1600.jpg"
+    },
+    {
+      "index": 5,
+      "localPath": "mock-media/gog/1242384383/screenshots/05.jpg",
+      "remoteUrl": "https://images.gog-statics.com/1e49b76ac80380109ba2b4f1bbc1a6d632e3530ab059fb27022cbff1918d05ee_1600.jpg"
+    },
+    {
+      "index": 6,
+      "localPath": "mock-media/gog/1242384383/screenshots/06.jpg",
+      "remoteUrl": "https://images.gog-statics.com/f55de8fb0ce4b15d86851bf1eb9a9d1e352784812122b28691ddbc1127a70823_1600.jpg"
+    },
+    {
+      "index": 7,
+      "localPath": "mock-media/gog/1242384383/screenshots/07.jpg",
+      "remoteUrl": "https://images.gog-statics.com/075c9b7321f6652d663ad73807edb5030ab43ce57d61c6c09e1c91e6146221d7_1600.jpg"
+    },
+    {
+      "index": 8,
+      "localPath": "mock-media/gog/1242384383/screenshots/08.jpg",
+      "remoteUrl": "https://images.gog-statics.com/a930859a82ba6672acb30303d972efe030df0ce0669fc3ca99ce1dc56b044c0d_1600.jpg"
+    },
+    {
+      "index": 9,
+      "localPath": "mock-media/gog/1242384383/screenshots/09.jpg",
+      "remoteUrl": "https://images.gog-statics.com/599827659ade67abaf4ae83b94b5f58f22241dfe0330a706bbf0082a6a057148_1600.jpg"
+    },
+    {
+      "index": 10,
+      "localPath": "mock-media/gog/1242384383/screenshots/10.jpg",
+      "remoteUrl": "https://images.gog-statics.com/d5454e7ef5a2ad49de0a93640d646e7b9177d048a559c723132dd5836a38beda_1600.jpg"
+    },
+    {
+      "index": 11,
+      "localPath": "mock-media/gog/1242384383/screenshots/11.jpg",
+      "remoteUrl": "https://images.gog-statics.com/c886bd844728ee420b49f97ced2a64ea9494811c8cdd46ebffc222e9bdd9ab71_1600.jpg"
+    },
+    {
+      "index": 12,
+      "localPath": "mock-media/gog/1242384383/screenshots/12.jpg",
+      "remoteUrl": "https://images.gog-statics.com/8a419736463d92c8104cf1cad183e24be0327814bc4b767e0ee952616de0e8b5_1600.jpg"
+    },
+    {
+      "index": 13,
+      "localPath": "mock-media/gog/1242384383/screenshots/13.jpg",
+      "remoteUrl": "https://images.gog-statics.com/1d07cc9a2088a501c81827aabf46dc370f378f32b5ea84e64a66a1a0e8a92100_1600.jpg"
+    },
+    {
+      "index": 14,
+      "localPath": "mock-media/gog/1242384383/screenshots/14.jpg",
+      "remoteUrl": "https://images.gog-statics.com/58eee5399bb1f81faf275ef062ee6434be3af9940af0785dcd93da6e07808dd9_1600.jpg"
+    },
+    {
+      "index": 15,
+      "localPath": "mock-media/gog/1242384383/screenshots/15.jpg",
+      "remoteUrl": "https://images.gog-statics.com/2baec193343e54dc8e6d2eccc30e6cd09be3b766f1e12962270b7c4de6add7f6_1600.jpg"
+    },
+    {
+      "index": 16,
+      "localPath": "mock-media/gog/1242384383/screenshots/16.jpg",
+      "remoteUrl": "https://images.gog-statics.com/fe8de6c2bf5c323f5173bf063d5263484feeb556e1fd06fe5343f091297a4fd2_1600.jpg"
+    },
+    {
+      "index": 17,
+      "localPath": "mock-media/gog/1242384383/screenshots/17.jpg",
+      "remoteUrl": "https://images.gog-statics.com/faf701925493eabe4213f024b8b5091cc215ef6d60cfaa11e60828a6f3ba3b17_1600.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "index": 1,
+      "provider": "youtube",
+      "videoId": "BLXBi_cnxec",
+      "watchUrl": "https://www.youtube.com/watch?v=BLXBi_cnxec",
+      "embedUrl": "https://www.youtube.com/embed/BLXBi_cnxec?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1242384383/videos/thumb_01.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/BLXBi_cnxec/hqdefault.jpg"
+    }
+  ],
+  "ambientVideo": {
+    "localPath": "mock-media/gog/1242384383/videos/ambient_30s.mp4",
+    "youtubeId": "BLXBi_cnxec",
+    "embedUrl": "https://www.youtube.com/embed/BLXBi_cnxec?rel=0&modestbranding=1",
+    "hasLocalFile": true,
+    "clipSeconds": 30
+  }
+}

@@ -1,0 +1,944 @@
+{
+  "inDevelopment": {
+    "active": false
+  },
+  "copyrights": "© 2018 Koch Media GmbH and published by Deep Silver. Developed by 4A Games. Inspired by the internationally bestselling novel METRO 2035 by Dmitry Glukhovsky",
+  "isUsingDosBox": false,
+  "technologies": [],
+  "releaseStatus": "default",
+  "description": "<center><a target=“_blank” href=\"https://support.gog.com/hc/en-us/articles/360019935218\"><img alt=\"\" src=\"https://items.gog.com/metro_exodus/Metro_Exodus_PC_Enhanced_Logo_black.png\"></a></center>\n\nThe Metro Exodus PC Enhanced Edition is out now! The radical update which harnesses the power of Ray Tracing capable GPUs to deliver an incredible visual upgrade.\n<br><br>\nThe Metro Exodus PC Enhanced Edition is free for all existing owners of Metro Exodus on PC, but the upgrade is so extensive, it can not be delivered as a patch - instead, it is available as a separate entitlement. Upgrades include DLSS 2.0 Inclusion, Ray Traced Emissive Lighting used throughout, FOV slider, increased framerates and display resolutions. A Ray Tracing capable GPU is the minimum spec for this beast, and you can upgrade right now for free if you own Metro Exodus. \n<br><br>\n<p class=\"module\">\nPlease <a href=\"https://support.gog.com/hc/en-us/articles/360019935218\">check here</a> how to access Metro Exodus Enhanced Edition on GOG.<br>\n</p>\n<hr><br>\n<br>\n\n<p class=\"module\">Metro Exodus - Gold Edition contains the main game and two major pieces of story-driven DLC: The Two Colonels & Sam's Story</p>\n<hr>\n<h4>Metro Exodus</h4>\n\nThe year is 2036.\n<br>\n\n<br>\nA quarter-century after nuclear war devastated the earth, a few thousand survivors still cling to existence beneath the ruins of Moscow, in the tunnels of the Metro.\n<br>\n\n<br>\nThey have struggled against the poisoned elements, fought mutated beasts and paranormal horrors, and suffered the flames of civil war. \n<br>\n\n<br>\nBut now, as Artyom, you must flee the Metro and lead a band of Spartan Rangers on an incredible, continent-spanning journey across post-apocalyptic Russia in search of a new life in the East.\n<br>\n\n<br>\nMetro Exodus is an epic, story-driven first person shooter from 4A Games that blends deadly combat and stealth with exploration and survival horror in one of the most immersive game worlds ever created.\n<br>\n\n<br>\nExplore the Russian wilderness across vast, non-linear levels and follow a thrilling story-line that spans an entire year through spring, summer and autumn to the depths of nuclear winter.\n<br>\n\n<br>\nInspired by the novels of Dmitry Glukhovsky, Metro Exodus continues Artyom’s story in the greatest Metro adventure yet.<h4><b>Features</b></h4><ul class=\"bb_ul\"><li>Embark on an incredible journey - board the Aurora, a heavily modified steam locomotive, and join a handful of survivors as they search for a new life in the East\n<br>\n</li><li>Experience Sandbox Survival - a gripping story links together classic Metro gameplay with new huge, non-linear levels \n<br>\n</li><li>A beautiful, hostile world - discover the post-apocalyptic Russian wilderness, brought to life with stunning day / night cycles and dynamic weather\n<br>\n</li><li>Deadly combat and stealth - scavenge and craft in the field to customize your arsenal of hand-made weaponry, and engage human and mutant foes in thrilling tactical combat\n<br>\n</li><li>Your choices determine your comrades’ fate - not all your companions will survive the journey; your decisions have consequence in a gripping storyline that offers massive re-playability\n<br>\n</li><li>The ultimate in atmosphere and immersion - a flickering candle in the darkness; a ragged gasp as your gasmask frosts over; the howl of a mutant on the night wind - Metro will immerse and terrify you like no other game…</li></ul>\n<br>\n<i>Metro Exodus base game also supports Chinese Simplified (text), Chinese Traditional (text), Czech (text), Ukrainian (text) and Japanese (text) languages.</i>\n<hr>\n<h4>Metro Exodus - The Two Colonels</h4>\nJust below the surface, under the dead city of Novosibirsk, Colonel Khlebnikov makes his way home to his son, Kirill, for New Years Eve. <br>\n <br>\nBut all is not well with the people here: the slime is further consuming the tunnels, mutant attacks appear to be on the rise and the precious ‘green stuff’ that protects the people from radiation poisoning is running low. In order to secure the survival of any of the people, those in charge may need to take drastic measures… <br>\n <br>\nFollowing the journey and experiences of Khlebnikov during the last days of life in Novosibirsk, retraced by Colonel Miller a year later, players can expect the classic story-driven gameplay of the Metro series in this new linear chapter, complete with a brand new weapon, the deadly flame-thrower, claustrophobic environments, and the all-too-familiar hair-raising tension.<br>\n<hr>\n<h4>Metro Exodus - Sam's Story</h4>\nSam, a US marine at the Moscow embassy before the bombs were dropped, has long dreamed of returning to his homeland, and maybe finding his family alive. The prospect seemed impossible in the darkened tunnels of the Metro, but when the Spartans discovered that Moscow was not the only city left alive after the war, holding out hope didn’t feel so foolish anymore. \n <br><br>\nSam makes his way away from the Aurora in search of a way back to the USA, arriving at the remains of Vladivostok’s tsunami ravaged harbours, ruined industrial buildings, and crumbling residential districts.  To complete his journey, Sam will discover that he needs every tactic he has learned so far to survive, as his surroundings prove to be far trickier than expected. \n  <br><br>\nPlayers will forge Sam's path through the sandbox survival landscape of Vladivostok, as they take a brand new journey across the wasteland of post-apocalyptic Russia.\n\n",
+  "size": 0,
+  "overview": "<center><a target=“_blank” href=\"https://support.gog.com/hc/en-us/articles/360019935218\"><img alt=\"\" src=\"https://items.gog.com/metro_exodus/Metro_Exodus_PC_Enhanced_Logo_black.png\"></a></center>\n\nThe Metro Exodus PC Enhanced Edition is out now! The radical update which harnesses the power of Ray Tracing capable GPUs to deliver an incredible visual upgrade.\n<br><br>\nThe Metro Exodus PC Enhanced Edition is free for all existing owners of Metro Exodus on PC, but the upgrade is so extensive, it can not be delivered as a patch - instead, it is available as a separate entitlement. Upgrades include DLSS 2.0 Inclusion, Ray Traced Emissive Lighting used throughout, FOV slider, increased framerates and display resolutions. A Ray Tracing capable GPU is the minimum spec for this beast, and you can upgrade right now for free if you own Metro Exodus. \n<br><br>\n<p class=\"module\">\nPlease <a href=\"https://support.gog.com/hc/en-us/articles/360019935218\">check here</a> how to access Metro Exodus Enhanced Edition on GOG.<br>\n</p>\n<hr><br>\n<br>\n\n<p class=\"module\">Metro Exodus - Gold Edition contains the main game and two major pieces of story-driven DLC: The Two Colonels & Sam's Story</p>\n<hr>\n<h4>Metro Exodus</h4>\n\nThe year is 2036.\n<br>\n\n<br>\nA quarter-century after nuclear war devastated the earth, a few thousand survivors still cling to existence beneath the ruins of Moscow, in the tunnels of the Metro.\n<br>\n\n<br>\nThey have struggled against the poisoned elements, fought mutated beasts and paranormal horrors, and suffered the flames of civil war. \n<br>\n\n<br>\nBut now, as Artyom, you must flee the Metro and lead a band of Spartan Rangers on an incredible, continent-spanning journey across post-apocalyptic Russia in search of a new life in the East.\n<br>\n\n<br>\nMetro Exodus is an epic, story-driven first person shooter from 4A Games that blends deadly combat and stealth with exploration and survival horror in one of the most immersive game worlds ever created.\n<br>\n\n<br>\nExplore the Russian wilderness across vast, non-linear levels and follow a thrilling story-line that spans an entire year through spring, summer and autumn to the depths of nuclear winter.\n<br>\n\n<br>\nInspired by the novels of Dmitry Glukhovsky, Metro Exodus continues Artyom’s story in the greatest Metro adventure yet.<h4><b>Features</b></h4><ul class=\"bb_ul\"><li>Embark on an incredible journey - board the Aurora, a heavily modified steam locomotive, and join a handful of survivors as they search for a new life in the East\n<br>\n</li><li>Experience Sandbox Survival - a gripping story links together classic Metro gameplay with new huge, non-linear levels \n<br>\n</li><li>A beautiful, hostile world - discover the post-apocalyptic Russian wilderness, brought to life with stunning day / night cycles and dynamic weather\n<br>\n</li><li>Deadly combat and stealth - scavenge and craft in the field to customize your arsenal of hand-made weaponry, and engage human and mutant foes in thrilling tactical combat\n<br>\n</li><li>Your choices determine your comrades’ fate - not all your companions will survive the journey; your decisions have consequence in a gripping storyline that offers massive re-playability\n<br>\n</li><li>The ultimate in atmosphere and immersion - a flickering candle in the darkness; a ragged gasp as your gasmask frosts over; the howl of a mutant on the night wind - Metro will immerse and terrify you like no other game…</li></ul>\n<br>\n<i>Metro Exodus base game also supports Chinese Simplified (text), Chinese Traditional (text), Czech (text), Ukrainian (text) and Japanese (text) languages.</i>\n<hr>\n<h4>Metro Exodus - The Two Colonels</h4>\nJust below the surface, under the dead city of Novosibirsk, Colonel Khlebnikov makes his way home to his son, Kirill, for New Years Eve. <br>\n <br>\nBut all is not well with the people here: the slime is further consuming the tunnels, mutant attacks appear to be on the rise and the precious ‘green stuff’ that protects the people from radiation poisoning is running low. In order to secure the survival of any of the people, those in charge may need to take drastic measures… <br>\n <br>\nFollowing the journey and experiences of Khlebnikov during the last days of life in Novosibirsk, retraced by Colonel Miller a year later, players can expect the classic story-driven gameplay of the Metro series in this new linear chapter, complete with a brand new weapon, the deadly flame-thrower, claustrophobic environments, and the all-too-familiar hair-raising tension.<br>\n<hr>\n<h4>Metro Exodus - Sam's Story</h4>\nSam, a US marine at the Moscow embassy before the bombs were dropped, has long dreamed of returning to his homeland, and maybe finding his family alive. The prospect seemed impossible in the darkened tunnels of the Metro, but when the Spartans discovered that Moscow was not the only city left alive after the war, holding out hope didn’t feel so foolish anymore. \n <br><br>\nSam makes his way away from the Aurora in search of a way back to the USA, arriving at the remains of Vladivostok’s tsunami ravaged harbours, ruined industrial buildings, and crumbling residential districts.  To complete his journey, Sam will discover that he needs every tactic he has learned so far to survive, as his surroundings prove to be far trickier than expected. \n  <br><br>\nPlayers will forge Sam's path through the sandbox survival landscape of Vladivostok, as they take a brand new journey across the wasteland of post-apocalyptic Russia.\n\n",
+  "featuresDescription": "",
+  "_links": {
+    "self": {
+      "href": "https://api.gog.com/v2/games/1435294665?locale=en-US"
+    },
+    "store": {
+      "href": "https://www.gog.com/en/game/metro_exodus_gold_edition"
+    },
+    "support": {
+      "href": "https://www.gog.com/support/metro_exodus_gold_edition"
+    },
+    "forum": {
+      "href": "https://www.gog.com/forum/metro_series"
+    },
+    "icon": {
+      "href": "https://images.gog-statics.com/c296457e2655a7a88956e78c89e3c17611ecf2fd8603311a933a229b1ef57b92.png"
+    },
+    "iconSquare": {
+      "href": "https://images.gog-statics.com/5daf04797854e522f70d36dcb00632ed9ca09f8de345c104c5c9392195ae52e0.png"
+    },
+    "logo": {
+      "href": "https://images.gog-statics.com/bfc4b7cdc7abd8b2ec4466036c8a0bbfd07b9ad41b0ef9fbf0a1321a8c80488a.png"
+    },
+    "boxArtImage": {
+      "href": "https://images.gog-statics.com/25686aea720868a0dfc268c2cef629f5349c8e05f7eabda2ca97626e9821ff54.jpg"
+    },
+    "backgroundImage": {
+      "href": "https://images.gog-statics.com/5fa9ca6a705d5d76baf9723efa0bda8fe2775d79c8328b92e2a551c01c69302b.jpg"
+    },
+    "galaxyBackgroundImage": {
+      "href": "https://images.gog-statics.com/19e236156ba8c37be44d424a2dd8dd4d20b33a99d4d1f6f4287ef6ea1003d4a8.jpg"
+    },
+    "includesGames": [
+      {
+        "href": "https://api.gog.com/v2/games/1407287452?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/1414471894?locale=en-US"
+      },
+      {
+        "href": "https://api.gog.com/v2/games/2063590233?locale=en-US"
+      }
+    ]
+  },
+  "_embedded": {
+    "product": {
+      "isAvailableForSale": true,
+      "isVisibleInCatalog": true,
+      "isPreorder": false,
+      "isVisibleInAccount": true,
+      "id": 1435294665,
+      "title": "Metro Exodus - Gold Edition",
+      "isInstallable": true,
+      "globalReleaseDate": "2019-02-14T00:00:00+01:00",
+      "hasProductCard": true,
+      "gogReleaseDate": "2020-05-27T14:50:00+02:00",
+      "category": "PACK",
+      "hasPatrons": false,
+      "hasHowLongToBeatInformation": true,
+      "hasDreamlistStories": true,
+      "hasOpenCriticInformation": true,
+      "hasFaqInformation": true,
+      "isSecret": true,
+      "_links": {
+        "image": {
+          "href": "https://images.gog-statics.com/0550913e8ab28c1d22a00498f3acc46b137a1ddf797b89d176357102679157e3_{formatter}.png",
+          "templated": true,
+          "formatters": [
+            "800",
+            "1600",
+            "glx_logo",
+            "glx_logo_2x",
+            "product_630",
+            "product_630_2x"
+          ]
+        },
+        "checkout": {
+          "href": "https://www.gog.com/en/checkout/manual/1435294665"
+        },
+        "prices": {
+          "href": "https://api.gog.com/products/1435294665/prices?countryCode={country}",
+          "templated": true
+        }
+      }
+    },
+    "productType": "PACK",
+    "localizations": [
+      {
+        "_embedded": {
+          "language": {
+            "code": "br",
+            "name": "Portuguese (Brazilian)"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "de",
+            "name": "German"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "de",
+            "name": "German"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "es",
+            "name": "Spanish"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "es",
+            "name": "Spanish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "fr",
+            "name": "French"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "fr",
+            "name": "French"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "it",
+            "name": "Italian"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "it",
+            "name": "Italian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "ko",
+            "name": "Korean"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "pl",
+            "name": "Polish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "ru",
+            "name": "Russian"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "ru",
+            "name": "Russian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "uk",
+            "name": "Ukrainian"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "uk",
+            "name": "Ukrainian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      }
+    ],
+    "videos": [
+      {
+        "provider": "youtube",
+        "videoId": "dv_KUQg_ffY",
+        "thumbnailId": "dv_KUQg_ffY",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/dv_KUQg_ffY?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/dv_KUQg_ffY/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "9CF8rIwm598",
+        "thumbnailId": "9CF8rIwm598",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/9CF8rIwm598?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/9CF8rIwm598/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "f738RiyKPgU",
+        "thumbnailId": "f738RiyKPgU",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/f738RiyKPgU?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/f738RiyKPgU/hqdefault.jpg"
+          }
+        }
+      },
+      {
+        "provider": "youtube",
+        "videoId": "fy_noGX3GpM",
+        "thumbnailId": "fy_noGX3GpM",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/fy_noGX3GpM?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/fy_noGX3GpM/hqdefault.jpg"
+          }
+        }
+      }
+    ],
+    "bonuses": [
+      {
+        "id": 85400,
+        "name": "Metro Exodus",
+        "type": {
+          "name": "game add-ons",
+          "slug": "game-add-ons"
+        }
+      },
+      {
+        "id": 85403,
+        "name": "The Two Colonels DLC",
+        "type": {
+          "name": "game add-ons",
+          "slug": "game-add-ons"
+        }
+      },
+      {
+        "id": 85421,
+        "name": "Sam’s Story DLC",
+        "type": {
+          "name": "game add-ons",
+          "slug": "game-add-ons"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/40b9cdd97fc134520ec2ab77466897561cfd81e98537db0744479dfac190afb5_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/28d0be1f63ad704898f0fc1c1ea0c995f840ab9461f56fbd8d0ade18c597ed35_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/1c4959d640279ff9e2cc145ddaf22f754118695fd222b6c6b7d43f3032e80435_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/0e2f4b28951ebf83e748d9737c5367a12c1ed8b73177d4da7f1fb88bfceb87d5_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/521a178d0b29f3052171334bcb02cef86665fc6f7dd3d5131b7ca6a9131a77c4_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/7fec1d38f62c343fbfc7060c77ac045507c54f16f929da2d124224d5aef513d8_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/966232f3bf590bc63e8cf6f3c6a47d1b4bdc28670777cc44fcd88968337c64a7_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/f031f31ea745b5e2054772001a5dfc9ae688826a4c1452f4d1b78a34096604c2_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/4f41cbb2844439c3f789d1c499cd0429a990c4a4a02359c9931d92de404a899e_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/ab7299bb3db40902993ab5330ccbf015c761214546bc71b0d3042625ebf0e596_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/f86a506c41d84561032f31cd21f521eb1cd42df2c367382a0bad87882243a1f0_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/8884d8990525edc8f51b8c497837a36b23274db489e32a31ddd331e0d2742f65_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/f0262830b7c9b8870c74b8e244a7d26eab107a76c4a6cd9f95303046148a86a9_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      }
+    ],
+    "publisher": {
+      "name": "Deep Silver",
+      "searchIndex": "deep-silver"
+    },
+    "publishers": [
+      {
+        "name": "Deep Silver",
+        "searchIndex": "deep-silver"
+      }
+    ],
+    "developers": [
+      {
+        "name": "4A Games",
+        "searchIndex": "4a-games"
+      }
+    ],
+    "supportedOperatingSystems": [
+      {
+        "operatingSystem": {
+          "name": "windows",
+          "versions": "Windows"
+        },
+        "systemRequirements": [
+          {
+            "type": "minimum",
+            "description": "",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Windows 7/8/10 (64-bit)"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Intel Core i5-4440 or equivalent"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "8 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "GeForce GTX 670 / GeForce GTX 1050 / AMD Radeon HD 7870"
+              },
+              {
+                "id": "directx",
+                "name": "DirectX:",
+                "description": "Version 11"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "59 GB available space"
+              },
+              {
+                "id": "sound",
+                "name": "Sound:",
+                "description": "DirectX Compatible Sound Card"
+              }
+            ]
+          },
+          {
+            "type": "recommended",
+            "description": "",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Windows 10 (64-bit)"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Intel Core i7-4770k or equivalent"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "8 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "GeForce GTX 1070 / GeForce RTX 2060 / AMD RX VEGA 56"
+              },
+              {
+                "id": "directx",
+                "name": "DirectX:",
+                "description": "Version 12"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "59 GB available space"
+              },
+              {
+                "id": "sound",
+                "name": "Sound:",
+                "description": "DirectX Compatible Sound Card"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": 58,
+        "name": "Shooter",
+        "level": 1,
+        "slug": "shooter"
+      },
+      {
+        "id": 65,
+        "name": "FPP",
+        "level": 2,
+        "slug": "fpp"
+      },
+      {
+        "id": 72,
+        "name": "Sci-fi",
+        "level": 3,
+        "slug": "scifi"
+      }
+    ],
+    "properties": [
+      {
+        "name": "Story Rich",
+        "slug": "story-rich"
+      },
+      {
+        "name": "Atmospheric",
+        "slug": "atmospheric"
+      },
+      {
+        "name": "Sci-fi",
+        "slug": "sci-fi"
+      },
+      {
+        "name": "First-Person",
+        "slug": "first-person"
+      },
+      {
+        "name": "Science",
+        "slug": "science"
+      },
+      {
+        "name": "Horror",
+        "slug": "horror"
+      },
+      {
+        "name": "Mature",
+        "slug": "mature"
+      },
+      {
+        "name": "Nudity",
+        "slug": "nudity"
+      },
+      {
+        "name": "Survival",
+        "slug": "survival"
+      },
+      {
+        "name": "Violent",
+        "slug": "violent"
+      },
+      {
+        "name": "Gore",
+        "slug": "gore"
+      },
+      {
+        "name": "FPS",
+        "slug": "fps"
+      },
+      {
+        "name": "Shooter",
+        "slug": "shooter"
+      },
+      {
+        "name": "Post-apocalyptic",
+        "slug": "post-apocalyptic"
+      },
+      {
+        "name": "Stealth",
+        "slug": "stealth"
+      },
+      {
+        "name": "Survival Horror",
+        "slug": "survival-horror"
+      },
+      {
+        "name": "Psychological Horror",
+        "slug": "psychological-horror"
+      }
+    ],
+    "esrbRating": {
+      "category": {
+        "name": "Mature 17+",
+        "id": 18
+      },
+      "contentDescriptors": [
+        {
+          "descriptor": "Intense Violence",
+          "id": 26
+        },
+        {
+          "descriptor": "Blood and Gore",
+          "id": 31
+        },
+        {
+          "descriptor": "Sexual Themes",
+          "id": 35
+        },
+        {
+          "descriptor": "Partial Nudity",
+          "id": 37
+        },
+        {
+          "descriptor": "Strong Language",
+          "id": 46
+        },
+        {
+          "descriptor": "Use of Drugs",
+          "id": 56
+        }
+      ],
+      "ageRating": 17
+    },
+    "pegiRating": {
+      "ageRating": 18,
+      "contentDescriptors": [
+        {
+          "descriptor": "Bad Language"
+        },
+        {
+          "descriptor": "Violence"
+        }
+      ]
+    },
+    "uskRating": {
+      "ageRating": 18,
+      "category": {
+        "name": "Not approved for young persons aged under 18"
+      }
+    },
+    "features": [
+      {
+        "name": "Achievements",
+        "id": "achievements"
+      },
+      {
+        "name": "Cloud saves",
+        "id": "cloud_saves"
+      },
+      {
+        "name": "Controller support",
+        "id": "controller_support"
+      },
+      {
+        "name": "Overlay",
+        "id": "overlay"
+      },
+      {
+        "name": "Single-player",
+        "id": "single"
+      }
+    ],
+    "editions": [
+      {
+        "id": 1407287452,
+        "name": "Standard Edition",
+        "bonuses": [
+          {
+            "id": 85424,
+            "name": "Metro Exodus",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          }
+        ],
+        "hasProductCard": true,
+        "_links": {
+          "self": {
+            "href": "https://www.gog.com/en/game/metro_exodus"
+          },
+          "prices": {
+            "href": "https://api.gog.com/products/1407287452/prices?countryCode={country}",
+            "templated": true
+          }
+        }
+      },
+      {
+        "id": 1435294665,
+        "name": "Gold Edition",
+        "bonuses": [
+          {
+            "id": 85424,
+            "name": "Metro Exodus",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          },
+          {
+            "id": 85403,
+            "name": "The Two Colonels DLC",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          },
+          {
+            "id": 85421,
+            "name": "Sam’s Story DLC",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          }
+        ],
+        "hasProductCard": true,
+        "_links": {
+          "self": {
+            "href": "https://www.gog.com/en/game/metro_exodus_gold_edition"
+          },
+          "prices": {
+            "href": "https://api.gog.com/products/1435294665/prices?countryCode={country}",
+            "templated": true
+          }
+        }
+      },
+      {
+        "id": 1817832734,
+        "name": "Franchise Bundle Edition",
+        "bonuses": [
+          {
+            "id": 85424,
+            "name": "Metro Exodus",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          },
+          {
+            "id": 85406,
+            "name": "Metro 2033 Redux",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          },
+          {
+            "id": 85409,
+            "name": "Metro: Last Light Redux",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          },
+          {
+            "id": 85415,
+            "name": "The Two Colonels DLC",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          },
+          {
+            "id": 85418,
+            "name": "Sam’s Story DLC",
+            "type": {
+              "name": "game add-ons",
+              "slug": "game-add-ons"
+            }
+          }
+        ],
+        "hasProductCard": true,
+        "_links": {
+          "self": {
+            "href": "https://www.gog.com/en/game/metro_franchise_bundle"
+          },
+          "prices": {
+            "href": "https://api.gog.com/products/1817832734/prices?countryCode={country}",
+            "templated": true
+          }
+        }
+      }
+    ]
+  }
+}

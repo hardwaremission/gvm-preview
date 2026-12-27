@@ -481,7 +481,7 @@
     "localPath": "mock-media/gog/1584823040/videos/ambient_30s.mp4",
     "youtubeId": "KOWor0Oqc9o",
     "embedUrl": "https://www.youtube.com/embed/KOWor0Oqc9o?rel=0&modestbranding=1",
-    "hasLocalFile": false,
+    "hasLocalFile": true,
     "clipSeconds": 30
   }
 }
