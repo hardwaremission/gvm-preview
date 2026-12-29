@@ -1,0 +1,38 @@
+[
+  {
+    "index": 1,
+    "provider": "youtube",
+    "videoId": "xisSY6YhvXQ",
+    "watchUrl": "https://www.youtube.com/watch?v=xisSY6YhvXQ",
+    "embedUrl": "https://www.youtube.com/embed/xisSY6YhvXQ?rel=0&modestbranding=1",
+    "thumbnailLocalPath": "mock-media/gog/1640424747/videos/thumb_01.jpg",
+    "thumbnailRemoteUrl": "https://img.youtube.com/vi/xisSY6YhvXQ/hqdefault.jpg"
+  },
+  {
+    "index": 2,
+    "provider": "youtube",
+    "videoId": "_Drp8UOsIas",
+    "watchUrl": "https://www.youtube.com/watch?v=_Drp8UOsIas",
+    "embedUrl": "https://www.youtube.com/embed/_Drp8UOsIas?rel=0&modestbranding=1",
+    "thumbnailLocalPath": "mock-media/gog/1640424747/videos/thumb_02.jpg",
+    "thumbnailRemoteUrl": "https://img.youtube.com/vi/_Drp8UOsIas/hqdefault.jpg"
+  },
+  {
+    "index": 3,
+    "provider": "youtube",
+    "videoId": "1-l29HlKkXU",
+    "watchUrl": "https://www.youtube.com/watch?v=1-l29HlKkXU",
+    "embedUrl": "https://www.youtube.com/embed/1-l29HlKkXU?rel=0&modestbranding=1",
+    "thumbnailLocalPath": "mock-media/gog/1640424747/videos/thumb_03.jpg",
+    "thumbnailRemoteUrl": "https://img.youtube.com/vi/1-l29HlKkXU/hqdefault.jpg"
+  },
+  {
+    "index": 4,
+    "provider": "youtube",
+    "videoId": "c0i88t0Kacs",
+    "watchUrl": "https://www.youtube.com/watch?v=c0i88t0Kacs",
+    "embedUrl": "https://www.youtube.com/embed/c0i88t0Kacs?rel=0&modestbranding=1",
+    "thumbnailLocalPath": "mock-media/gog/1640424747/videos/thumb_04.jpg",
+    "thumbnailRemoteUrl": "https://img.youtube.com/vi/c0i88t0Kacs/hqdefault.jpg"
+  }
+]

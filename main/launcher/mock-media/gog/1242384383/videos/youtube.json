@@ -1,0 +1,11 @@
+[
+  {
+    "index": 1,
+    "provider": "youtube",
+    "videoId": "BLXBi_cnxec",
+    "watchUrl": "https://www.youtube.com/watch?v=BLXBi_cnxec",
+    "embedUrl": "https://www.youtube.com/embed/BLXBi_cnxec?rel=0&modestbranding=1",
+    "thumbnailLocalPath": "mock-media/gog/1242384383/videos/thumb_01.jpg",
+    "thumbnailRemoteUrl": "https://img.youtube.com/vi/BLXBi_cnxec/hqdefault.jpg"
+  }
+]

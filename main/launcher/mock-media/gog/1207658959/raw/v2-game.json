@@ -1,0 +1,690 @@
+{
+  "inDevelopment": {
+    "active": false
+  },
+  "copyrights": "© 1999 Electronic Arts Inc.",
+  "isUsingDosBox": false,
+  "technologies": [],
+  "releaseStatus": "default",
+  "description": " It feels good to be bad, but it feels even better to be the embodiment of evil! Discover your evil side as you build your own underground kingdom. Carve out a living, breathing world and attract a host of devilish creatures to swell the ranks of your dark hoards. Form an alliance with the Horned Reaper and expand your empire in your quest to reach the daylight and invade the realms above.\n<br>\n<br>\n\nDungeon Keeper 2 is everything its predecessor was, only better and badder! It is probably one of the most addictive and fun games ever created; with tons of dark humor, smooth gameplay, and high replayability value. In addition to that there is a well designed multiplayer mode and a pet-dungeon module that tests your ability to build the ultimate underground labyrinth filled with traps, monsters, and other hellish devices. If you liked Dungeon Keeper you will love this ultimate installment of the Bullfrog series. ",
+  "size": 451,
+  "overview": " It feels good to be bad, but it feels even better to be the embodiment of evil! Discover your evil side as you build your own underground kingdom. Carve out a living, breathing world and attract a host of devilish creatures to swell the ranks of your dark hoards. Form an alliance with the Horned Reaper and expand your empire in your quest to reach the daylight and invade the realms above.\n<br>\n<br>\n\nDungeon Keeper 2 is everything its predecessor was, only better and badder! It is probably one of the most addictive and fun games ever created; with tons of dark humor, smooth gameplay, and high replayability value. In addition to that there is a well designed multiplayer mode and a pet-dungeon module that tests your ability to build the ultimate underground labyrinth filled with traps, monsters, and other hellish devices. If you liked Dungeon Keeper you will love this ultimate installment of the Bullfrog series. ",
+  "featuresDescription": "",
+  "additionalRequirements": "<b>ACCEPTANCE OF <a href=\"http://items.gog.com/EULA.pdf\">END USER LICENSE AGREEMENT</a> REQUIRED TO PLAY</b>",
+  "_links": {
+    "self": {
+      "href": "https://api.gog.com/v2/games/1207658959?locale=en-US"
+    },
+    "store": {
+      "href": "https://www.gog.com/en/game/dungeon_keeper_2"
+    },
+    "support": {
+      "href": "https://www.gog.com/support/dungeon_keeper_2"
+    },
+    "forum": {
+      "href": "https://www.gog.com/forum/dungeon_keeper_series"
+    },
+    "icon": {
+      "href": "https://images.gog-statics.com/37d17039017a53f8c2b4023cc81bd17eef7a597c7ce4f60e33e58a82441de132.png"
+    },
+    "iconSquare": {
+      "href": "https://images.gog-statics.com/762c14da50225d5686d45ba221b5db523721e9cf1a7cac45c6396c44325909ed.png"
+    },
+    "logo": {
+      "href": "https://images.gog-statics.com/43b96bfa17e1095fc50338e815cfc3fa1c53463ae83ff543ebf72bfc2f9f5dfa.png"
+    },
+    "boxArtImage": {
+      "href": "https://images.gog-statics.com/30b33b50ee729e6c2a5b12e56a8df5ab79b0188c359a44f6e563be219c264f60.jpg"
+    },
+    "backgroundImage": {
+      "href": "https://images.gog-statics.com/6c719ff56ec41beca0f32306fa7a1ef5bfcd075ca8628c268152b144b0ff20f4.jpg"
+    },
+    "galaxyBackgroundImage": {
+      "href": "https://images.gog-statics.com/a0f926bc5fd4b667b3c39dbdbfbe72d7d98bc637e2cf2b0ad9d8b855b0ea2aa2.jpg"
+    },
+    "isIncludedInGames": [
+      {
+        "href": "https://api.gog.com/v2/games/1207665493?locale=en-US",
+        "id": 1207665493,
+        "releaseStatus": "unavailable",
+        "isSecret": false
+      }
+    ]
+  },
+  "_embedded": {
+    "product": {
+      "isAvailableForSale": true,
+      "isVisibleInCatalog": true,
+      "isPreorder": false,
+      "isVisibleInAccount": true,
+      "id": 1207658959,
+      "title": "Dungeon Keeper™ 2",
+      "isInstallable": true,
+      "globalReleaseDate": "1999-07-07T00:00:00+02:00",
+      "hasProductCard": true,
+      "gogReleaseDate": "2011-08-25T06:00:00+02:00",
+      "category": "GAME",
+      "hasPatrons": true,
+      "hasHowLongToBeatInformation": true,
+      "hasDreamlistStories": true,
+      "hasOpenCriticInformation": true,
+      "hasFaqInformation": true,
+      "isSecret": false,
+      "_links": {
+        "image": {
+          "href": "https://images.gog-statics.com/3f85f1590f99c8d3ff5c70321fd15e7f7b9e3db71d409bcf7549ae53934374d1_{formatter}.png",
+          "templated": true,
+          "formatters": [
+            "800",
+            "1600",
+            "glx_logo",
+            "glx_logo_2x",
+            "product_630",
+            "product_630_2x"
+          ]
+        },
+        "checkout": {
+          "href": "https://www.gog.com/en/checkout/manual/1207658959"
+        },
+        "prices": {
+          "href": "https://api.gog.com/products/1207658959/prices?countryCode={country}",
+          "templated": true
+        }
+      }
+    },
+    "productType": "GAME",
+    "localizations": [
+      {
+        "_embedded": {
+          "language": {
+            "code": "da",
+            "name": "Danish"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "da",
+            "name": "Danish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "de",
+            "name": "German"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "de",
+            "name": "German"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "es",
+            "name": "Spanish"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "es",
+            "name": "Spanish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "fr",
+            "name": "French"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "fr",
+            "name": "French"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "it",
+            "name": "Italian"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "it",
+            "name": "Italian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "nl",
+            "name": "Dutch"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "nl",
+            "name": "Dutch"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "pl",
+            "name": "Polish"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "pl",
+            "name": "Polish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "sv",
+            "name": "Swedish"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "sv",
+            "name": "Swedish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      }
+    ],
+    "videos": [
+      {
+        "provider": "youtube",
+        "videoId": "CXRVmtkX7Pc",
+        "thumbnailId": "CXRVmtkX7Pc",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/CXRVmtkX7Pc?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/CXRVmtkX7Pc/hqdefault.jpg"
+          }
+        }
+      }
+    ],
+    "bonuses": [
+      {
+        "id": 11963,
+        "name": "manual",
+        "type": {
+          "name": "manuals",
+          "slug": "manuals"
+        }
+      },
+      {
+        "id": 11973,
+        "name": "reference card",
+        "type": {
+          "name": "guides & reference",
+          "slug": "guides-reference"
+        }
+      },
+      {
+        "id": 11983,
+        "name": "Dungeon Keeper 2 level editor",
+        "type": {
+          "name": "game add-ons",
+          "slug": "game-add-ons"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/e8a9331397e102f10dcdbfcfac73d0680989e17a13ae72c71fe0eff35a4f1370_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/9a505893ab7e0f45ce6aa65d8a1207c1b3f4c704b2b07430e3a265c4ed055631_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/4243475afce22e2a86a2d896db2fa3f93a7c7a7723db42125ff85e207ed57f0d_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/cbaa43c525f90f26ea91e19ad7b12f3f419891cadd9b963911915f24b3549c24_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/97946776695cdcedd031c3f852abcb3faf8021afa38f413e0ffa95cd14e722be_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/c2543fb66e9746a6879a08dff7663a22779a51062dbdaf15575a6732480998af_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/5065768374a322ca1bec58452b6f8ea2359107d8deccde8e1748080ed2eaa1fb_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/001531a4d97a0257786453b27ff2efa8a634f3e0e4334d10c22550b3651dd49f_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/10d8d85ae8eab62a59f1f3ca669a6ce015e3974afa9c324bb1d16852c08fd946_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/39bb0c093fbfd106bfbf52d8de01a81be1482a397d9831bc368d1a5650d89b2b_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/4b48b3b64ecd530da9066ac6da630b3e7b2835adb3e539f1d272d96084639ada_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/7689017635b86f0d538befb64ae36c328c61785439d99f60d844cc8bf66f531b_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      }
+    ],
+    "publisher": {
+      "name": "Electronic Arts",
+      "searchIndex": "electronic-arts"
+    },
+    "publishers": [
+      {
+        "name": "Electronic Arts",
+        "searchIndex": "electronic-arts"
+      }
+    ],
+    "developers": [
+      {
+        "name": "Bullfrog Productions",
+        "searchIndex": "bullfrog-productions"
+      }
+    ],
+    "supportedOperatingSystems": [
+      {
+        "operatingSystem": {
+          "name": "windows",
+          "versions": "Windows"
+        },
+        "systemRequirements": [
+          {
+            "type": "minimum",
+            "description": "Windows XP or Windows Vista, 1.8 GHz Processor, 512MB RAM (1 GB recommended), 3D graphics card compatible with DirectX 7 (compatible with DirectX 9 recommended), 2GB HDD, Mouse, Keyboard.<br>\n<br>\n",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Windows (10, 11)"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "1.8 GHz"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "2 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "3D graphics card compatible with DirectX 9.0c"
+              },
+              {
+                "id": "directx",
+                "name": "DirectX:",
+                "description": "DirectX 9.0c"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "500 MB available space"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": 56,
+        "name": "Strategy",
+        "level": 1,
+        "slug": "strategy"
+      },
+      {
+        "id": 64,
+        "name": "Action",
+        "level": 2,
+        "slug": "action"
+      },
+      {
+        "id": 71,
+        "name": "Fantasy",
+        "level": 3,
+        "slug": "fantasy"
+      }
+    ],
+    "properties": [
+      {
+        "name": "Action",
+        "slug": "action"
+      },
+      {
+        "name": "Fantasy",
+        "slug": "fantasy"
+      },
+      {
+        "name": "Strategy",
+        "slug": "strategy"
+      },
+      {
+        "name": "Classic",
+        "slug": "classic"
+      },
+      {
+        "name": "Dark",
+        "slug": "dark"
+      },
+      {
+        "name": "Management",
+        "slug": "management"
+      },
+      {
+        "name": "Resource Management",
+        "slug": "resource-management"
+      },
+      {
+        "name": "Isometric",
+        "slug": "isometric"
+      },
+      {
+        "name": "City builder",
+        "slug": "city-builder"
+      },
+      {
+        "name": "Good Old Game",
+        "slug": "good-old-game"
+      },
+      {
+        "name": "Underground",
+        "slug": "underground"
+      }
+    ],
+    "esrbRating": {
+      "category": {
+        "name": "Mature 17+",
+        "id": 18
+      },
+      "contentDescriptors": [
+        {
+          "descriptor": "Violence",
+          "id": 25
+        },
+        {
+          "descriptor": "Animated Blood and Gore",
+          "id": 63
+        },
+        {
+          "descriptor": "Animated Violence",
+          "id": 66
+        }
+      ],
+      "ageRating": 17
+    },
+    "pegiRating": {
+      "ageRating": 12,
+      "contentDescriptors": [
+        {
+          "descriptor": "Violence"
+        }
+      ]
+    },
+    "uskRating": {
+      "ageRating": 12,
+      "category": {
+        "name": "Approved for children aged 12 and above"
+      }
+    },
+    "features": [
+      {
+        "name": "Cloud saves",
+        "id": "cloud_saves"
+      },
+      {
+        "name": "Multi-player",
+        "id": "multi"
+      },
+      {
+        "name": "Single-player",
+        "id": "single"
+      }
+    ],
+    "editions": [],
+    "series": {
+      "id": 77,
+      "name": "Dungeon Keeper"
+    }
+  }
+}

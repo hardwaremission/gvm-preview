@@ -1,0 +1,11 @@
+[
+  {
+    "index": 1,
+    "provider": "youtube",
+    "videoId": "mfWvfVi5hVQ",
+    "watchUrl": "https://www.youtube.com/watch?v=mfWvfVi5hVQ",
+    "embedUrl": "https://www.youtube.com/embed/mfWvfVi5hVQ?rel=0&modestbranding=1",
+    "thumbnailLocalPath": "mock-media/gog/1807117822/videos/thumb_01.jpg",
+    "thumbnailRemoteUrl": "https://img.youtube.com/vi/mfWvfVi5hVQ/hqdefault.jpg"
+  }
+]

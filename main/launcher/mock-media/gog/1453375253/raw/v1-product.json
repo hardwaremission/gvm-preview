@@ -1,0 +1,720 @@
+{
+  "id": 1453375253,
+  "title": "Stardew Valley",
+  "purchase_link": "https://www.gog.com/en/checkout/manual/stardew_valley",
+  "slug": "stardew_valley",
+  "content_system_compatibility": {
+    "windows": true,
+    "osx": true,
+    "linux": true
+  },
+  "languages": {
+    "br": "Português do Brasil",
+    "cn": "中文",
+    "de": "Deutsch",
+    "en": "English",
+    "es": "español",
+    "fr": "français",
+    "hu": "magyar",
+    "it": "italiano",
+    "jp": "日本語",
+    "ko": "한국어",
+    "ru": "русский",
+    "tr": "Türkçe"
+  },
+  "links": {
+    "purchase_link": "https://www.gog.com/en/checkout/manual/stardew_valley",
+    "product_card": "https://www.gog.com/game/stardew_valley",
+    "support": "https://www.gog.com/support/stardew_valley",
+    "forum": "https://www.gog.com/forum/stardew_valley"
+  },
+  "in_development": {
+    "active": false,
+    "until": null
+  },
+  "is_secret": false,
+  "is_installable": true,
+  "game_type": "game",
+  "is_pre_order": false,
+  "release_date": "2016-02-26T18:59:00+0100",
+  "images": {
+    "background": "//images-4.gog-statics.com/12871df007610d0c3df17d6b986292382fcf9eabd28708bcbd6cc66f98c484ef.jpg",
+    "logo": "//images-1.gog-statics.com/27d65260098fedca970a717b09a3e2513d8c2a84d02a81ac508b768c011cb46b_glx_logo.jpg",
+    "logo2x": "//images-1.gog-statics.com/27d65260098fedca970a717b09a3e2513d8c2a84d02a81ac508b768c011cb46b_glx_logo_2x.jpg",
+    "sidebarIcon": "//images-2.gog-statics.com/f2d5f144c555aeccb731d646954ece0022f81b3024fa69d83ae74b0acae0bf05_sbicon.png",
+    "sidebarIcon2x": "//images-3.gog-statics.com/f2d5f144c555aeccb731d646954ece0022f81b3024fa69d83ae74b0acae0bf05_sbicon_2x.png",
+    "menuNotificationAv": "//images-1.gog-statics.com/f2d5f144c555aeccb731d646954ece0022f81b3024fa69d83ae74b0acae0bf05_menu_notification_av.png",
+    "menuNotificationAv2": "//images-1.gog-statics.com/f2d5f144c555aeccb731d646954ece0022f81b3024fa69d83ae74b0acae0bf05_menu_notification_av2.png",
+    "icon": "//images-1.gog-statics.com/f2d5f144c555aeccb731d646954ece0022f81b3024fa69d83ae74b0acae0bf05.png"
+  },
+  "dlcs": {
+    "products": [
+      {
+        "id": 1541385446,
+        "link": "https://api.gog.com/products/1541385446",
+        "expanded_link": "https://api.gog.com/products/1541385446?expand=downloads,expanded_dlcs,description,screenshots,videos,related_products,changelog"
+      }
+    ],
+    "all_products_url": "https://api.gog.com/products?ids=1541385446",
+    "expanded_all_products_url": "https://api.gog.com/products?ids=1541385446&expand=downloads,expanded_dlcs,description,screenshots,videos,related_products,changelog"
+  },
+  "downloads": {
+    "installers": [
+      {
+        "id": "installer_windows_en",
+        "name": "Stardew Valley",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "1.6.15.24357.8705766150",
+        "total_size": 645922816,
+        "files": [
+          {
+            "id": "en1installer0",
+            "size": 645922816,
+            "downlink": "https://api.gog.com/products/1453375253/downlink/installer/en1installer0"
+          }
+        ]
+      },
+      {
+        "id": "installer_mac_en",
+        "name": "Stardew Valley",
+        "os": "mac",
+        "language": "en",
+        "language_full": "English",
+        "version": "1.6.15.24357.8705766150",
+        "total_size": 489684992,
+        "files": [
+          {
+            "id": "en2installer0",
+            "size": 489684992,
+            "downlink": "https://api.gog.com/products/1453375253/downlink/installer/en2installer0"
+          }
+        ]
+      },
+      {
+        "id": "installer_linux_en",
+        "name": "Stardew Valley",
+        "os": "linux",
+        "language": "en",
+        "language_full": "English",
+        "version": "1.6.15.24357.8705766150",
+        "total_size": 493879296,
+        "files": [
+          {
+            "id": "en3installer0",
+            "size": 493879296,
+            "downlink": "https://api.gog.com/products/1453375253/downlink/installer/en3installer0"
+          }
+        ]
+      }
+    ],
+    "patches": [
+      {
+        "id": "en1patch0",
+        "name": "Patch (1.6.15.24355.8684237877 to 1.6.15.24357.8705766150)",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "1.6.15.24357.8705766150",
+        "total_size": 5242880,
+        "files": [
+          {
+            "id": "en1patch0",
+            "size": 5242880,
+            "downlink": "https://api.gog.com/products/1453375253/downlink/patch/en1patch0"
+          }
+        ]
+      },
+      {
+        "id": "en1patch1",
+        "name": "Patch (1.6.14.24317.8331381720 to 1.6.15.24355.8684237877)",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "1.6.15.24355.8684237877",
+        "total_size": 10485760,
+        "files": [
+          {
+            "id": "en1patch1",
+            "size": 10485760,
+            "downlink": "https://api.gog.com/products/1453375253/downlink/patch/en1patch1"
+          }
+        ]
+      },
+      {
+        "id": "en1patch2",
+        "name": "Patch (1.6.13.24313.8303763006 to 1.6.14.24317.8331381720)",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "1.6.14.24317.8331381720",
+        "total_size": 7340032,
+        "files": [
+          {
+            "id": "en1patch2",
+            "size": 7340032,
+            "downlink": "https://api.gog.com/products/1453375253/downlink/patch/en1patch2"
+          }
+        ]
+      },
+      {
+        "id": "en1patch3",
+        "name": "Patch (1.6.12.24312.8292123749 to 1.6.13.24313.8303763006)",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "1.6.13.24313.8303763006",
+        "total_size": 6291456,
+        "files": [
+          {
+            "id": "en1patch3",
+            "size": 6291456,
+            "downlink": "https://api.gog.com/products/1453375253/downlink/patch/en1patch3"
+          }
+        ]
+      }
+    ],
+    "language_packs": [],
+    "bonus_content": [
+      {
+        "id": 93064,
+        "name": "MAC 1.5.6 32bit Build",
+        "type": "game add-ons",
+        "count": 1,
+        "total_size": 512753664,
+        "files": [
+          {
+            "id": 93064,
+            "size": 512753664,
+            "downlink": "https://api.gog.com/products/1453375253/downlink/product_bonus/93064"
+          }
+        ]
+      }
+    ]
+  },
+  "expanded_dlcs": [
+    {
+      "id": 1541385446,
+      "title": "Stardew Valley Soundtrack",
+      "purchase_link": "https://www.gog.com/en/checkout/manual/stardew_valley_soundtrack",
+      "slug": "stardew_valley_soundtrack",
+      "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+      },
+      "languages": [],
+      "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/stardew_valley_soundtrack",
+        "product_card": "https://www.gog.com/game/stardew_valley_soundtrack",
+        "support": "https://www.gog.com/support/stardew_valley_soundtrack",
+        "forum": "https://www.gog.com/forum/stardew_valley"
+      },
+      "in_development": {
+        "active": false,
+        "until": null
+      },
+      "is_secret": false,
+      "is_installable": false,
+      "game_type": "dlc",
+      "is_pre_order": false,
+      "release_date": "2022-09-23T14:50:00+0200",
+      "images": {
+        "background": "//images-3.gog-statics.com/a9805177b15534909f55e8d09a9d1db9bf8ca3738d0a75ce9fb31732b2385e01.jpg",
+        "logo": "//images-3.gog-statics.com/3ccf1a179b90f92f9280aecc75d350db43fb0a0aa03b49bf8fa3fd2a21087958_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/3ccf1a179b90f92f9280aecc75d350db43fb0a0aa03b49bf8fa3fd2a21087958_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/7cd8e353eed05919fcc28e10e5827c8e88831180be47f246e874d014996814c3_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/7cd8e353eed05919fcc28e10e5827c8e88831180be47f246e874d014996814c3_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/7cd8e353eed05919fcc28e10e5827c8e88831180be47f246e874d014996814c3_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/7cd8e353eed05919fcc28e10e5827c8e88831180be47f246e874d014996814c3_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/7cd8e353eed05919fcc28e10e5827c8e88831180be47f246e874d014996814c3.png"
+      },
+      "downloads": {
+        "installers": [],
+        "patches": [],
+        "language_packs": [],
+        "bonus_content": [
+          {
+            "id": 92476,
+            "name": "Soundtrack",
+            "type": "audio",
+            "count": 100,
+            "total_size": 331350016,
+            "files": [
+              {
+                "id": 92476,
+                "size": 331350016,
+                "downlink": "https://api.gog.com/products/1541385446/downlink/product_bonus/92476"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "description": {
+    "lead": " <img src=\"https://items.gog.com/stardew_valley/animalStrip2.png\">\n\n<br>\nYou've inherited your grandfather's old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Can you learn to live off the land and turn these overgrown fields into a thriving home? It won't be easy. Ever since Joja Corporation came to town, the old ways of life have all but disappeared. The community center, once the town's most vibrant hub of activity, now lies in shambles. But the valley seems full of opportunity. With a little dedication, you might just be the one to restore Stardew Valley to greatness!\n<br>\n\n<br>\n<b>Features </b>\n<br>\n<ul class=\"bb_ul\"><li><b>Turn your overgrown field into a lively farm!  </b> Raise animals, grow crops, start an orchard, craft useful machines, and more! You'll have plenty of space to create the farm of your dreams. \n<br>\n\n<br>\n</li><li><b>4 Player Farming!</b> Invite 1-3 players to join you in the valley online! Players can work together to build a thriving farm, share resources, and improve the local community.  As more hands are better than one, players have the option to scale profit margin on produce sold for a more challenging experience.\n<br>\n\n<br>\n</li><li><b>Improve your skills over time. </b> As you make your way from a struggling greenhorn to a master farmer, you'll level up in 5 different areas: farming, mining, combat, fishing, and foraging. As you progress, you'll learn new cooking and crafting recipes, unlock new areas to explore, and customize your skills by choosing from a variety of professions. \n<br>\n\n<br>\n</li><li><b>Become part of the local community. </b> With over 30 unique characters living in Stardew Valley, you won't have a problem finding new friends! Each person has their own daily schedule, birthday, unique mini-cutscenes, and new things to say throughout the week and year. As you make friends with them, they will open up to you, ask you for help with their personal troubles, or tell you their secrets! Take part in seasonal festivals such as the luau, haunted maze, and feast of the winter star. \n<br>\n\n<br>\n</li><li><b>Explore a vast, mysterious cave. </b> As you travel deeper underground, you'll encounter new and dangerous monsters, powerful weapons, new environments, valuable gemstones, raw materials for crafting and upgrading tools, and mysteries to be uncovered. \n<br>\n\n<br>\n</li><li><b>Breathe new life into the valley.</b> Since JojaMart opened, the old way of life in Stardew Valley has changed. Much of the town's infrastructure has fallen into disrepair. Help restore Stardew Valley to it's former glory by repairing the old community center, or take the alternate route and join forces with Joja Corporation.\n<br>\n\n<br>\n</li><li><b>Court and marry a partner to share your life on the farm with. </b> There are 12 available bachelors and bachelorettes to woo, each with unique character progression cutscenes. Once married, your partner will live on the farm with you. Who knows, maybe you'll have kids and start a family?\n<br>\n\n<br>\n</li><li><b>Spend a relaxing afternoon at one of the local fishing spots. </b> The waters are teeming with seasonal varieties of delicious fish. Craft bait, bobbers, and crab pots to help you in your journey toward catching every fish and becoming a local legend! \n<br>\n\n<br>\n</li><li><b>Donate artifacts and minerals to the local museum. </b>\n<br>\n\n<br>\n</li><li><b>Cook delicious meals and craft useful items to help you out.  </b>With over 100 cooking and crafting recipes, you'll have a wide variety of items to create. Some dishes you cook will even give you temporary boosts to skills, running speed, or combat prowess. Craft useful objects like scarecrows, oil makers, furnaces, or even the rare and expensive crystalarium. \n<br>\n\n<br>\n</li><li><b>Customize the appearance of your character and house. </b> With hundreds of decorative items to choose from, you'll have no trouble creating the home of your dreams!\n<br>\n\n<br>\n</li><li><b>Xbox controller support (with rumble)! (Keyboard still required for text input) </b>\n<br>\n\n<br>\n</li><li><b>Over two hours of original music. </b></li></ul>",
+    "full": " <img src=\"https://items.gog.com/stardew_valley/animalStrip2.png\">\n\n<br>\nYou've inherited your grandfather's old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Can you learn to live off the land and turn these overgrown fields into a thriving home? It won't be easy. Ever since Joja Corporation came to town, the old ways of life have all but disappeared. The community center, once the town's most vibrant hub of activity, now lies in shambles. But the valley seems full of opportunity. With a little dedication, you might just be the one to restore Stardew Valley to greatness!\n<br>\n\n<br>\n<b>Features </b>\n<br>\n<ul class=\"bb_ul\"><li><b>Turn your overgrown field into a lively farm!  </b> Raise animals, grow crops, start an orchard, craft useful machines, and more! You'll have plenty of space to create the farm of your dreams. \n<br>\n\n<br>\n</li><li><b>4 Player Farming!</b> Invite 1-3 players to join you in the valley online! Players can work together to build a thriving farm, share resources, and improve the local community.  As more hands are better than one, players have the option to scale profit margin on produce sold for a more challenging experience.\n<br>\n\n<br>\n</li><li><b>Improve your skills over time. </b> As you make your way from a struggling greenhorn to a master farmer, you'll level up in 5 different areas: farming, mining, combat, fishing, and foraging. As you progress, you'll learn new cooking and crafting recipes, unlock new areas to explore, and customize your skills by choosing from a variety of professions. \n<br>\n\n<br>\n</li><li><b>Become part of the local community. </b> With over 30 unique characters living in Stardew Valley, you won't have a problem finding new friends! Each person has their own daily schedule, birthday, unique mini-cutscenes, and new things to say throughout the week and year. As you make friends with them, they will open up to you, ask you for help with their personal troubles, or tell you their secrets! Take part in seasonal festivals such as the luau, haunted maze, and feast of the winter star. \n<br>\n\n<br>\n</li><li><b>Explore a vast, mysterious cave. </b> As you travel deeper underground, you'll encounter new and dangerous monsters, powerful weapons, new environments, valuable gemstones, raw materials for crafting and upgrading tools, and mysteries to be uncovered. \n<br>\n\n<br>\n</li><li><b>Breathe new life into the valley.</b> Since JojaMart opened, the old way of life in Stardew Valley has changed. Much of the town's infrastructure has fallen into disrepair. Help restore Stardew Valley to it's former glory by repairing the old community center, or take the alternate route and join forces with Joja Corporation.\n<br>\n\n<br>\n</li><li><b>Court and marry a partner to share your life on the farm with. </b> There are 12 available bachelors and bachelorettes to woo, each with unique character progression cutscenes. Once married, your partner will live on the farm with you. Who knows, maybe you'll have kids and start a family?\n<br>\n\n<br>\n</li><li><b>Spend a relaxing afternoon at one of the local fishing spots. </b> The waters are teeming with seasonal varieties of delicious fish. Craft bait, bobbers, and crab pots to help you in your journey toward catching every fish and becoming a local legend! \n<br>\n\n<br>\n</li><li><b>Donate artifacts and minerals to the local museum. </b>\n<br>\n\n<br>\n</li><li><b>Cook delicious meals and craft useful items to help you out.  </b>With over 100 cooking and crafting recipes, you'll have a wide variety of items to create. Some dishes you cook will even give you temporary boosts to skills, running speed, or combat prowess. Craft useful objects like scarecrows, oil makers, furnaces, or even the rare and expensive crystalarium. \n<br>\n\n<br>\n</li><li><b>Customize the appearance of your character and house. </b> With hundreds of decorative items to choose from, you'll have no trouble creating the home of your dreams!\n<br>\n\n<br>\n</li><li><b>Xbox controller support (with rumble)! (Keyboard still required for text input) </b>\n<br>\n\n<br>\n</li><li><b>Over two hours of original music. </b></li></ul>\n<br>\n<ul><li>product_feature_1453375253</li></ul>",
+    "whats_cool_about_it": "product_feature_1453375253"
+  },
+  "screenshots": [
+    {
+      "image_id": "3f56b69c38b21a44c8e1b526dd8835a1e391caf121339dcaf7ed0cb5b173e24a",
+      "formatter_template_url": "https://images-3.gog-statics.com/3f56b69c38b21a44c8e1b526dd8835a1e391caf121339dcaf7ed0cb5b173e24a_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/3f56b69c38b21a44c8e1b526dd8835a1e391caf121339dcaf7ed0cb5b173e24a_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/3f56b69c38b21a44c8e1b526dd8835a1e391caf121339dcaf7ed0cb5b173e24a_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/3f56b69c38b21a44c8e1b526dd8835a1e391caf121339dcaf7ed0cb5b173e24a_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/3f56b69c38b21a44c8e1b526dd8835a1e391caf121339dcaf7ed0cb5b173e24a_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/3f56b69c38b21a44c8e1b526dd8835a1e391caf121339dcaf7ed0cb5b173e24a_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/3f56b69c38b21a44c8e1b526dd8835a1e391caf121339dcaf7ed0cb5b173e24a_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "c2b5fafe3295f9c8a34f1df45446236fbeeaea2336846629cd8e194d4b69691a",
+      "formatter_template_url": "https://images-3.gog-statics.com/c2b5fafe3295f9c8a34f1df45446236fbeeaea2336846629cd8e194d4b69691a_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/c2b5fafe3295f9c8a34f1df45446236fbeeaea2336846629cd8e194d4b69691a_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/c2b5fafe3295f9c8a34f1df45446236fbeeaea2336846629cd8e194d4b69691a_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/c2b5fafe3295f9c8a34f1df45446236fbeeaea2336846629cd8e194d4b69691a_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/c2b5fafe3295f9c8a34f1df45446236fbeeaea2336846629cd8e194d4b69691a_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/c2b5fafe3295f9c8a34f1df45446236fbeeaea2336846629cd8e194d4b69691a_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/c2b5fafe3295f9c8a34f1df45446236fbeeaea2336846629cd8e194d4b69691a_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "c5bb7b9124161f779f391fac8df4998c5256b3abc650a46985686a0b7cb83930",
+      "formatter_template_url": "https://images-2.gog-statics.com/c5bb7b9124161f779f391fac8df4998c5256b3abc650a46985686a0b7cb83930_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/c5bb7b9124161f779f391fac8df4998c5256b3abc650a46985686a0b7cb83930_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/c5bb7b9124161f779f391fac8df4998c5256b3abc650a46985686a0b7cb83930_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/c5bb7b9124161f779f391fac8df4998c5256b3abc650a46985686a0b7cb83930_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/c5bb7b9124161f779f391fac8df4998c5256b3abc650a46985686a0b7cb83930_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/c5bb7b9124161f779f391fac8df4998c5256b3abc650a46985686a0b7cb83930_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/c5bb7b9124161f779f391fac8df4998c5256b3abc650a46985686a0b7cb83930_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "c8cd09b1612be6eb2e25d3b885a2c37f59828f459210d45191fa1584856f408b",
+      "formatter_template_url": "https://images-1.gog-statics.com/c8cd09b1612be6eb2e25d3b885a2c37f59828f459210d45191fa1584856f408b_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/c8cd09b1612be6eb2e25d3b885a2c37f59828f459210d45191fa1584856f408b_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/c8cd09b1612be6eb2e25d3b885a2c37f59828f459210d45191fa1584856f408b_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/c8cd09b1612be6eb2e25d3b885a2c37f59828f459210d45191fa1584856f408b_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/c8cd09b1612be6eb2e25d3b885a2c37f59828f459210d45191fa1584856f408b_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/c8cd09b1612be6eb2e25d3b885a2c37f59828f459210d45191fa1584856f408b_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/c8cd09b1612be6eb2e25d3b885a2c37f59828f459210d45191fa1584856f408b_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "d10b987d021738258192a1729e3497f3e2ff17af22d21d3f7a419b7226e4d22e",
+      "formatter_template_url": "https://images-2.gog-statics.com/d10b987d021738258192a1729e3497f3e2ff17af22d21d3f7a419b7226e4d22e_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/d10b987d021738258192a1729e3497f3e2ff17af22d21d3f7a419b7226e4d22e_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/d10b987d021738258192a1729e3497f3e2ff17af22d21d3f7a419b7226e4d22e_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/d10b987d021738258192a1729e3497f3e2ff17af22d21d3f7a419b7226e4d22e_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/d10b987d021738258192a1729e3497f3e2ff17af22d21d3f7a419b7226e4d22e_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/d10b987d021738258192a1729e3497f3e2ff17af22d21d3f7a419b7226e4d22e_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/d10b987d021738258192a1729e3497f3e2ff17af22d21d3f7a419b7226e4d22e_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "890f7c33be76482c07e1c94064a6bfd416ae9e1e67dbb039e41e86dba517fe07",
+      "formatter_template_url": "https://images-3.gog-statics.com/890f7c33be76482c07e1c94064a6bfd416ae9e1e67dbb039e41e86dba517fe07_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/890f7c33be76482c07e1c94064a6bfd416ae9e1e67dbb039e41e86dba517fe07_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/890f7c33be76482c07e1c94064a6bfd416ae9e1e67dbb039e41e86dba517fe07_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/890f7c33be76482c07e1c94064a6bfd416ae9e1e67dbb039e41e86dba517fe07_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/890f7c33be76482c07e1c94064a6bfd416ae9e1e67dbb039e41e86dba517fe07_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/890f7c33be76482c07e1c94064a6bfd416ae9e1e67dbb039e41e86dba517fe07_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/890f7c33be76482c07e1c94064a6bfd416ae9e1e67dbb039e41e86dba517fe07_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "ea0be7717a90ec48df9647ebc76e6604410262ad830a78f903faf90f5cd2a098",
+      "formatter_template_url": "https://images-4.gog-statics.com/ea0be7717a90ec48df9647ebc76e6604410262ad830a78f903faf90f5cd2a098_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/ea0be7717a90ec48df9647ebc76e6604410262ad830a78f903faf90f5cd2a098_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/ea0be7717a90ec48df9647ebc76e6604410262ad830a78f903faf90f5cd2a098_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/ea0be7717a90ec48df9647ebc76e6604410262ad830a78f903faf90f5cd2a098_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/ea0be7717a90ec48df9647ebc76e6604410262ad830a78f903faf90f5cd2a098_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/ea0be7717a90ec48df9647ebc76e6604410262ad830a78f903faf90f5cd2a098_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/ea0be7717a90ec48df9647ebc76e6604410262ad830a78f903faf90f5cd2a098_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "e0cfab871efca25b0f937de21ee57915d74c21b31ff79ba6e1265b5c7af6cb54",
+      "formatter_template_url": "https://images-3.gog-statics.com/e0cfab871efca25b0f937de21ee57915d74c21b31ff79ba6e1265b5c7af6cb54_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/e0cfab871efca25b0f937de21ee57915d74c21b31ff79ba6e1265b5c7af6cb54_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/e0cfab871efca25b0f937de21ee57915d74c21b31ff79ba6e1265b5c7af6cb54_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/e0cfab871efca25b0f937de21ee57915d74c21b31ff79ba6e1265b5c7af6cb54_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/e0cfab871efca25b0f937de21ee57915d74c21b31ff79ba6e1265b5c7af6cb54_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/e0cfab871efca25b0f937de21ee57915d74c21b31ff79ba6e1265b5c7af6cb54_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/e0cfab871efca25b0f937de21ee57915d74c21b31ff79ba6e1265b5c7af6cb54_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "c5ea908b0eda37cf1339c9a0b2b8f9a13915d49bcc6910f3b23159218bf03c68",
+      "formatter_template_url": "https://images-1.gog-statics.com/c5ea908b0eda37cf1339c9a0b2b8f9a13915d49bcc6910f3b23159218bf03c68_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/c5ea908b0eda37cf1339c9a0b2b8f9a13915d49bcc6910f3b23159218bf03c68_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/c5ea908b0eda37cf1339c9a0b2b8f9a13915d49bcc6910f3b23159218bf03c68_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/c5ea908b0eda37cf1339c9a0b2b8f9a13915d49bcc6910f3b23159218bf03c68_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/c5ea908b0eda37cf1339c9a0b2b8f9a13915d49bcc6910f3b23159218bf03c68_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/c5ea908b0eda37cf1339c9a0b2b8f9a13915d49bcc6910f3b23159218bf03c68_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/c5ea908b0eda37cf1339c9a0b2b8f9a13915d49bcc6910f3b23159218bf03c68_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "981b99dd119b42d24e190f66dfb27f367c1c1a4149d6afdc2752037d998ccdc5",
+      "formatter_template_url": "https://images-4.gog-statics.com/981b99dd119b42d24e190f66dfb27f367c1c1a4149d6afdc2752037d998ccdc5_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/981b99dd119b42d24e190f66dfb27f367c1c1a4149d6afdc2752037d998ccdc5_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/981b99dd119b42d24e190f66dfb27f367c1c1a4149d6afdc2752037d998ccdc5_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/981b99dd119b42d24e190f66dfb27f367c1c1a4149d6afdc2752037d998ccdc5_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/981b99dd119b42d24e190f66dfb27f367c1c1a4149d6afdc2752037d998ccdc5_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/981b99dd119b42d24e190f66dfb27f367c1c1a4149d6afdc2752037d998ccdc5_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/981b99dd119b42d24e190f66dfb27f367c1c1a4149d6afdc2752037d998ccdc5_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "02fde1ee12036cfd6f1aabf681efc8086187113635b00ee95359cb2e57173e29",
+      "formatter_template_url": "https://images-1.gog-statics.com/02fde1ee12036cfd6f1aabf681efc8086187113635b00ee95359cb2e57173e29_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/02fde1ee12036cfd6f1aabf681efc8086187113635b00ee95359cb2e57173e29_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/02fde1ee12036cfd6f1aabf681efc8086187113635b00ee95359cb2e57173e29_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/02fde1ee12036cfd6f1aabf681efc8086187113635b00ee95359cb2e57173e29_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/02fde1ee12036cfd6f1aabf681efc8086187113635b00ee95359cb2e57173e29_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/02fde1ee12036cfd6f1aabf681efc8086187113635b00ee95359cb2e57173e29_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/02fde1ee12036cfd6f1aabf681efc8086187113635b00ee95359cb2e57173e29_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "43aab88249fde5b1894ed72e528a14032602f348046ca88d828a4f3bb1423085",
+      "formatter_template_url": "https://images-2.gog-statics.com/43aab88249fde5b1894ed72e528a14032602f348046ca88d828a4f3bb1423085_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/43aab88249fde5b1894ed72e528a14032602f348046ca88d828a4f3bb1423085_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/43aab88249fde5b1894ed72e528a14032602f348046ca88d828a4f3bb1423085_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/43aab88249fde5b1894ed72e528a14032602f348046ca88d828a4f3bb1423085_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/43aab88249fde5b1894ed72e528a14032602f348046ca88d828a4f3bb1423085_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/43aab88249fde5b1894ed72e528a14032602f348046ca88d828a4f3bb1423085_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/43aab88249fde5b1894ed72e528a14032602f348046ca88d828a4f3bb1423085_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "b60e930d668bd4ef9926a8aa79fb2b1ab1619681da6e573ccb1631aa6d8c0f12",
+      "formatter_template_url": "https://images-2.gog-statics.com/b60e930d668bd4ef9926a8aa79fb2b1ab1619681da6e573ccb1631aa6d8c0f12_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/b60e930d668bd4ef9926a8aa79fb2b1ab1619681da6e573ccb1631aa6d8c0f12_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/b60e930d668bd4ef9926a8aa79fb2b1ab1619681da6e573ccb1631aa6d8c0f12_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/b60e930d668bd4ef9926a8aa79fb2b1ab1619681da6e573ccb1631aa6d8c0f12_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/b60e930d668bd4ef9926a8aa79fb2b1ab1619681da6e573ccb1631aa6d8c0f12_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/b60e930d668bd4ef9926a8aa79fb2b1ab1619681da6e573ccb1631aa6d8c0f12_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/b60e930d668bd4ef9926a8aa79fb2b1ab1619681da6e573ccb1631aa6d8c0f12_ggvgl_2x.jpg"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "video_url": "https://fast.wistia.net/embed/iframe/ecb64x23yw",
+      "thumbnail_url": "https://embed-ssl.wistia.com/deliveries/ed435d459f9f4797f0d87f2e71f7196722c82795.jpg",
+      "provider": "wistia"
+    },
+    {
+      "video_url": "https://fast.wistia.net/embed/iframe/f2qyx6hmns",
+      "thumbnail_url": "https://embed-ssl.wistia.com/deliveries/a6ea232d071da3de9cfd5c0647be185618c516a3.jpg",
+      "provider": "wistia"
+    },
+    {
+      "video_url": "https://fast.wistia.net/embed/iframe/j5vzby7t2z",
+      "thumbnail_url": "https://embed-ssl.wistia.com/deliveries/5603c620cff2d24e1ef4a74f7bbcf8d5151e04db.jpg",
+      "provider": "wistia"
+    },
+    {
+      "video_url": "https://www.youtube.com/embed/UqC_MELvUXQ?wmode=opaque&rel=0",
+      "thumbnail_url": "https://img.youtube.com/vi/UqC_MELvUXQ/hqdefault.jpg",
+      "provider": "youtube"
+    },
+    {
+      "video_url": "https://www.youtube.com/embed/HZ-st7cCrQA?wmode=opaque&rel=0",
+      "thumbnail_url": "https://img.youtube.com/vi/HZ-st7cCrQA/hqdefault.jpg",
+      "provider": "youtube"
+    }
+  ],
+  "related_products": [
+    {
+      "id": 1541385446,
+      "title": "Stardew Valley Soundtrack",
+      "purchase_link": "https://www.gog.com/en/checkout/manual/stardew_valley_soundtrack",
+      "slug": "stardew_valley_soundtrack",
+      "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+      },
+      "languages": [],
+      "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/stardew_valley_soundtrack",
+        "product_card": "https://www.gog.com/game/stardew_valley_soundtrack",
+        "support": "https://www.gog.com/support/stardew_valley_soundtrack",
+        "forum": "https://www.gog.com/forum/stardew_valley"
+      },
+      "in_development": {
+        "active": false,
+        "until": null
+      },
+      "is_secret": false,
+      "is_installable": false,
+      "game_type": "dlc",
+      "is_pre_order": false,
+      "release_date": "2022-09-23T14:50:00+0200",
+      "images": {
+        "background": "//images-3.gog-statics.com/a9805177b15534909f55e8d09a9d1db9bf8ca3738d0a75ce9fb31732b2385e01.jpg",
+        "logo": "//images-3.gog-statics.com/3ccf1a179b90f92f9280aecc75d350db43fb0a0aa03b49bf8fa3fd2a21087958_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/3ccf1a179b90f92f9280aecc75d350db43fb0a0aa03b49bf8fa3fd2a21087958_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/7cd8e353eed05919fcc28e10e5827c8e88831180be47f246e874d014996814c3_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/7cd8e353eed05919fcc28e10e5827c8e88831180be47f246e874d014996814c3_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/7cd8e353eed05919fcc28e10e5827c8e88831180be47f246e874d014996814c3_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/7cd8e353eed05919fcc28e10e5827c8e88831180be47f246e874d014996814c3_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/7cd8e353eed05919fcc28e10e5827c8e88831180be47f246e874d014996814c3.png"
+      }
+    }
+  ],
+  "changelog": "<h4>1.6.3 update (March 27th, 2024)</h4><h5>[New content &amp; features]</h5>\n<ul>\n<li>Added scaling edibility to  juice, jellies, wine, and pickles.</li>\n<li>Void egg  is now poisonous.</li>\n</ul>\n<h5>[Balance changes]</h5>\n<ul>\n<li>You can now access Clint's shop and geode service while your tool is being upgraded.</li>\n<li>Added  Krobus portrait.</li>\n<li>Added minecart shortcut to year 1 Spirit's Eve  festival.</li>\n<li>You can now paint the new cabins (at third upgrade level).</li>\n</ul>\n<h5>[Balance changes]</h5>\n<ul>\n<li>\n<ul>\n<li>Increased  raccoon bug meat and bat wing request amount.</li>\n</ul>\n</li>\n<li>Harvesting  moss now grants 1 foraging exp per moss.</li>\n<li>The Infinite Power achievement is now more generous with how it activates, allowing pre-1.6 saves to trigger the achievement.</li>\n<li>You now have to collect (not just donate) the four prismatic shards for the  &quot;Four Precious Stones&quot; Qi quest.</li>\n<li>The Junimo Kart Qi quest now rewards 20 Qi gems.</li>\n<li>Adult mossy green rain trees boost the moss growth rate of nearby trees.</li>\n<li>Moss now grows more slowly on sunny summer days, and recovers more slowly after harvest.</li>\n<li>Reduced meteorite prismatic shard chance (100% -&gt; 25%).</li>\n<li>Ancient seed packets can no longer be sold at the traveling cart.</li>\n</ul>\n<h5>[Quality of life changes]</h5>\n<ul>\n<li>Waterfall and some other ambient positional sounds now fade out more smoothly.</li>\n<li>If you don't have a pet in year two, you can now start adopting them from Marnie's shop.</li>\n</ul>\n<h5>[Bug fixes]</h5>\n<ul>\n<li>Added the new cabin styles to the multiplayer starter layouts.</li>\n<li>Starter cabins now appear in the actual order intended.</li>\n<li>If a journal quest title is too wide, the clock icon and the rest of the text will be shifted down to make room.</li>\n<li>You can now press the Escape or menu button to &quot;go back&quot; on a shipping menu category page.</li>\n<li>Made berry bush state consistent overnight and on load (both at 20% plus a small new random bonus chance).</li>\n<li>Minor graphical fixes.</li>\n<li>Fixed glitch where farming speed is changed depending on the player's direction.</li>\n<li>Fixed several translation errors and missing translations.</li>\n<li>Fixed large character sprites having a visual glitch (e.g. bear, island frog, or Clint when hammering).</li>\n<li>Fixed a visual error in the shop menu if an item's name was longer than the width of the menu.</li>\n<li>Fixed a crash related to the new festival.</li>\n<li>Fixed a bug that caused excess trash to be fished.</li>\n<li>Fixed bug preventing Emily's 10-heart mail and event from triggering.</li>\n<li>Fixed graphics issues with the shipping menu.</li>\n<li>Fixed several more cases of out-of-bounds spawning.</li>\n</ul>\n<h5>[Changes for mod authors]</h5>\n<ul>\n<li>Fixed items able to have a null  Name  or  DisplayName  in 1.6. They now default to the qualified item ID and &quot;<em>Unnamed Item (<id>)</em>&quot; respectively.</li>\n<li>The  <code>${...}$</code>  gender-switch syntax now works in events.</li>\n<li>The  character.EventActor  flag is now synced in multiplayer.</li>\n<li>Added paint masks for the new cabins style.</li>\n<li>The  debug whereis  command now lists event actors too.</li>\n<li>Fixed pet license name delimiter conflicting with unique string ID format.</li>\n<li>Fixed NPC duplication bug with movie theater.</li>\n<li>Fixed fruit trees above growth stage 4 no longer producing fruit.</li>\n<li>Fixed current location's building interiors not being actively synced.</li>\n<li>Fixed error processing a machine with no  Data/Machines  entry.</li>\n<li>Fixed broken fruit tree sprite if it's synced from another player and has a custom texture in  Data/FruitTrees.</li>\n</ul><hr><h4>1.6.2 update (March 21st, 2024)</h4><h5>[Balance changes]</h5>\n<ul>\n<li>Added scaling edibility to  juice, jellies, wine, and pickles.</li>\n<li>Void egg  is now poisonous.</li>\n</ul>\n<h5>[Bug fixes]</h5>\n<ul>\n<li>Fixed an issue with Willy's rod.</li>\n<li>Fixed for invisible tea sprites.</li>\n<li>Fixed an error in the Luau event in Portuguese.</li>\n<li>Fixed visual error with pre-1.6 basic wines.</li>\n<li>Fixed a soft-lock if you charged a tool and then strafed to a warp spot, and released the tool while warping.</li>\n<li>Fixed inedible ingredients being poisonous after turning into jelly or pickles.</li>\n<li>Fixed  Volcano dwarf bombs not matching regular dwarf bombs.</li>\n<li>Fixed  adventure guild open hours on map.</li>\n<li>Fixed various translation issues.</li>\n</ul><hr><h4>1.6.1 update (March 19th, 2024)</h4><ul>\n<li>Fixed botched German egg quest text (for new players going forward)</li>\n<li>Prevent animal page from crashing when clicking on the scroll bar when there are a low number of animals</li>\n<li>Fix Junimo harvester in save crash</li>\n<li>Fix Meadowlands farm quest persisting if the farm icon was selected, but then another farm was started</li>\n<li>Fixed the telephone robin house upgrade question being malformed</li>\n<li>Improved cases where the quest title could go off the edge of the quest log</li>\n<li>Fixed eyebrow accessory looking weird when fishing</li>\n<li>Don't allow clipboard to be set to a null string</li>\n<li>Fixed crash when farmhand re-connects to town during green rain (and potentially other related crashes)</li>\n<li>Fixed several map tile issues and places where forage could spawn out of bounds</li>\n</ul><hr><h4>1.6 update (March 19th, 2024)</h4><p>The Stardew Valley 1.6 update is here!<br />\nI hope you all enjoy the update.</p>\n<p>This update adds new content to the game, focusing mainly on the valley, with additions and improvements to almost all areas of the game. There are also a ton of quality of life features, and bug fixes.  </p>\n<p>Some of the changes:  </p>\n<ul>\n<li>\n<p>A new major festival  </p>\n</li>\n<li>\n<p>Two new mini festivals  </p>\n</li>\n<li>\n<p>A new environmental event  </p>\n</li>\n<li>\n<p>Hundreds of new lines of dialogue  </p>\n</li>\n<li>\n<p>A new end-game skill system  </p>\n</li>\n<li>\n<p>New crops, crafting items, furniture, and more  </p>\n</li>\n<li>\n<p>A new farm type: Meadowlands Farm  </p>\n</li>\n<li>\n<p>Multiple pets  </p>\n</li>\n<li>\n<p>WAY MORE, I don't want to spoil everything\nFull patch notes (with spoilers) can be found <a href=\"https://www.stardewvalley.net/stardew-valley-1-6-update-full-changelog/\">here</a> and <a href=\"https://stardewvalleywiki.com/Version_History#1.6\">here</a></p>\n</li>\n</ul><hr><h4>1.5.5 update (November 30th, 2021)</h4><p>Hey everyone,</p>\n<p>1.5.5 just went live. It's a small update, which doesn't add new content, but has some important technical changes for modders, some quality of life changes, and some bug fixes:</p>\n<h5>[Architectural changes]</h5>\n<ul>\n<li>Migrated the game from XNA (targeting .NET Framework 4.5.2) to MonoGame (targeting .NET 5). This futureproofs the game and allows mods to access more than 4 gigs of RAM.</li>\n<li>Made various internal changes for mod authors.</li>\n</ul>\n<h5>[Quality of life changes]</h5>\n<ul>\n<li>Holding the CTRL key in addition to shift now lets you purchase/craft stacks of 25 items at a time.</li>\n<li>When starting a new save, many settings now default to what they were the last time you played the game. Some settings like zoom level, gamepad mode, and multiplayer server privacy aren't copied over.</li>\n<li>You can now build or move farm buildings onto artifact spots. This destroys the artifact spots.</li>\n<li>You can now nudge pets out of the way while building/moving a building by clicking on them.</li>\n<li>You can now buy back items accidentally sold in the same shopping session.</li>\n<li>The in-game time is now shown on the upper-right hand corner of the screen when playing Journey of the Prairie King in multiplayer.</li>\n<li>Grass placed using Grass Starter during Winter no longer disappears when the game is reloaded (but it still won't grow or spread).</li>\n</ul>\n<h5>[Localization fixes]</h5>\n<ul>\n<li>Fixed Shane's 6-heart event soft-locking in the Hungarian translation.</li>\n<li>Fixed incorrect backslash characters in various events in the Hungarian localization.</li>\n<li>Fixed typos in the French localization.</li>\n<li>Fixed a typo in Livin' Off The Land that incorrectly states that Super Cucumber can be caught in Winter.</li>\n</ul>\n<h5>[Cosmetic fixes]</h5>\n<ul>\n<li>Added commas to the price display on the various building construction menus.</li>\n<li>Adjusted collisions in the Calico Desert to avoid a minor sorting issue on the top-left edge of the raised cliffside.</li>\n<li>Fixed issue where Sebastian's sprite would shift into an invalid position at 1:00 PM when he's working on his bike on the farm.</li>\n</ul>\n<h5>[General fixes]</h5>\n<ul>\n<li>After completing the Cryptic Note quest, subsequently reaching the 100th floor of the Skull Cavern will guarantee a loot chest.</li>\n<li>Fixed an issue where hard mode mines could become permanently enabled.</li>\n<li>The Blacksmith profession now affects Radioactive Bars.</li>\n<li>Garden Pots no longer lose any applied fertilizers when they are harvested from.</li>\n<li>Fixed the explosion radius not being centered when dislodging flooring and certain other types of items.</li>\n<li>When placing a Garden Pot on Ginger Island on a rainy day, it will now spawn with its dirt correctly watered.</li>\n<li>Fixed an issue where moving a cabin with a cellar would cause the stairs to the cellar to warp the players out of bounds for the rest of the play session.</li>\n<li>Fixed a case where entering the Farm from the south on horseback and triggering an event could cause the player to get stuck in a wall.</li>\n<li>Fixed various invisible tiles preventing certain spots in the Mountain lake from spawning fish activity bubbles.</li>\n<li>Fixed the tile holding the plant on Elliott's table not being passable from behind.</li>\n<li>Fixed some tiles on the left side of the beach farm being unbuildable.</li>\n</ul>\n<p>If you are a modder, please check out PathosChild's 1.5.5 migration guide, which goes into greater depth on some of the changes in this patch.</p>\n<p>A 1.5.6 update is also currently underway. We're working directly with PathosChild (creator of SMAPI, a very popular Stardew modding tool) to add even more modding support to the game, including some long requested &quot;holy grail&quot; changes which should make some aspects of modding much easier in the future. We've given PathosChild source code access to help us accomplish this task.</p>\n<p>There may be some new content in 1.5.6, too, but it's not going to be anything huge like 1.5.</p>\n<p>Thanks for playing Stardew Valley!\n-Ape</p>\n<hr />\n<h4>Patch 1.5.4 (January 22nd, 2021)</h4>\n<p>Hi everyone,\nThe 1.5.4 patch is now available. It fixes some more lingering issues from the 1.5 update, and makes some slight adjustments to the game. Hopefully it will be the last bug fix patch necessary for 1.5</p>\n<h5>Changelog (w/ Spoilers):</h5>\n<ul>\n<li>Adjusted the logic for checking for Perfection so that it accounts for games where the farm switched to the Joja route partway through a Community Center playthrough.</li>\n<li>Lucky Rings no longer lose their luck bonus overnight.</li>\n<li>Fixed an issue where fishing with multiple rods in your inventory after catching a treasure could cause your character to softlock when casting from a different rod. This was the cause of the fishing rod softlock next to Willy’s house and during the Festival of Ice.</li>\n<li>Pam no longer visits the Island Resort on Sandy’s birthday.</li>\n<li>Fixed a rare crash that could occur when watching an event in multiplayer as the clock hits midnight/1:00 AM.</li>\n<li>The sound of fiber crops being harvested can no longer be heard if you are in another area.</li>\n<li>The Stardew Valley Fair shop no longer sells multiples of the randomly chosen items. - - Tea Sapling has also been replaced by Triple Shot Espresso.</li>\n<li>Qi Challenge and Special Order related items are now properly removed from both Marlon’s Item Recovery Service, and items requested to be recovered are now removed from the mailbox once the quest expires.</li>\n<li>Fixed an exploit where entering the Skull Caves would immediately unlock all 120 floors on the elevator.</li>\n<li>Fixed a rare instance where a charged Hoe could dislodge a nonempty chest and destroying its contents if it was placed in a specific configuration next to other chests.</li>\n<li>Fixed an issue where the buttons in the Calico Jack and Calico Spin minigames wouldn’t respond to controller input if the UI Scale setting didn’t match Zoom Level setting.</li>\n<li>Bombing certain floor tiles in the Quarry mine area no longer spawns items.</li>\n<li>You can no longer collect Golden Coconuts from Palm Trees in the Desert.</li>\n<li>You can no longer interact with objects while warping using the Scepter of Return.</li>\n<li>You can no longer place and retrieve certain wallpapers in chests to obtain a Lost Book.</li>\n<li>Trees no longer grow on top of placed furniture items.</li>\n<li>Fixed a minor graphical inconsistency with the quality indicator on procedurally colored objects such as flowers.</li>\n<li>Fixed a formatting issue with Leo’s first event in the Korean localization, preventing the event from completing.</li>\n<li>The Special Order board is no longer invisible during summer in the Korean localization.\nVarious localization corrections.</li>\n</ul>\n<p>-Ape</p><hr><h4>Patch 1.5.3 (January 15th, 2021)</h4><p>Hi everyone,\nThe 1.5.3 patch is now available. It fixes some more lingering issues from the 1.5 update, makes some slight adjustments to the game, and adds better support for high-res displays.</p>\n<h4>Changelog (w/ Spoilers):</h4>\n<ul>\n<li>Added an experimental change to allow the game to render correctly on ultra-wide displays.</li>\n<li>Potential fix for various cases where the player could get stuck/soft-locked in an animation after using a tool. This fixes the Horse Flute softlock, and may potentially solve getting softlocked while trying to fish (on the Beach dock/during the Festival of Ice minigame, etc.).</li>\n<li>If the player is flagged as having seen the Summit event but does not have its music marked as heard, they can re-trigger the event. The Summit event now automatically marks its music as being heard as soon as the event is started.\nThe Summit event now properly triggers if the player is married to another player character.</li>\n<li>Skipping the Island departure event in such a way that the character is still pathing while the screen completely fades out no longer causes them to spawn on the island on the upper left corner of the map.</li>\n<li>Fix for post-6 heart Leo using the wrong schedule on Wednesdays.</li>\n<li>Slight adjustments to Leo’s gift tastes.</li>\n<li>Crab Pots are now affected by the crab pot related professions of the farmer who refills the bait. This fixes a case in multiplayer where a player’s profession (such as Mariner) would appear to not work because the Crab Pot was originally placed in the water by someone else.</li>\n<li>Fixed an issue where the Quality Bobber was not applying its bonus.</li>\n<li>You can now catch Night Market fish using Magic Bait in the southwest corner of the Beach.</li>\n<li>Fixed an issue where you could get soft-locked if you hooked a fish right as the Pirate cave event begins.</li>\n<li>Fixed some minor data entry issues on Normal Bundles that also appear in Remixed - - - Bundles (Animal Bundle requiring a Small Brown Egg instead of a Large White Egg, and normal Cheese not being an option in the Artisan bundle)</li>\n<li>Made Prismatic Slimes a little more common (1/125 chance to 1/83 chance) and also made Luck modify the chances of encountering it.</li>\n<li>Fixed bug preventing Prismatic Slimes from not dropping Prismatic Jelly in rare cases.</li>\n<li>The Strange Capsule now only spawns once per game.</li>\n<li>Made Stone Owl rarer and touched up the sprite.</li>\n<li>Fixed bug where the Strange Capsule would leave a residual light glow.</li>\n<li>The overnight Lost &amp; Found tool check now also checks the Island Farmhouse fridge.</li>\n<li>Penny’s 14 heart event now places your existing bed in a chest rather than replacing it.</li>\n<li>Qi Beans/Fruit are now properly removed from any machines/craftables after the Qi Challenge expires.</li>\n<li>You can no longer catch Qi Beans when fishing during festivals.</li>\n<li>Fixed a crash that could occur if a Dust Spirit’s stone-breaking move would cause a Qi Bean to spawn.</li>\n<li>Removed a long delay after talking to the Gourmand when you’ve got the crop he’s requested growing, but not yet fully grown.</li>\n<li>Furniture is no longer visible/can no longer block movement during events that take place outside of the Farm.</li>\n<li>The daytime music from Ginger Island can now properly be played on the Saloon jukebox.</li>\n<li>Fix for a crash using a Warp Totem while the Mermaid Show is playing.</li>\n<li>You can now properly go back to sleep immediately after waking up after passing out.</li>\n<li>Fixed various item duplication glitches related to moving Rings around in certain menus.</li>\n<li>Fixed certain gemstones appearing on the Daily Quest board before they are actually accessible in-game.</li>\n<li>Fixed the menu backgrounds option displaying incorrectly when playing on splitscreen on a rainy day.</li>\n<li>The Farmer no longer blinks while charging a tool. This was causing a minor visual issue.</li>\n<li>Fixed incorrect button mapping shown on Local Coop Join screen.</li>\n<li>Various localization fixes.</li>\n<li>(Modding) Added an exception when specifying invalid items in randomized bundles.</li>\n<li>(Modding) Fixed big craftables losing mod data when removed.</li>\n<li>(Modding) Fixed an issue where going from one floor to another on horseback inside the Volcano could cause the player to be positioned incorrectly on the next floor.</li>\n</ul>\n<p>-Ape</p><hr><h4>Patch 1.5.2  (January 8th, 2021)</h4><p>Hi everyone,</p>\n<p>The 1.5.2 patch is now available on PC. This patch addresses some lingering issues with the 1.5 update, and makes some slight adjustments.</p>\n<h5>Full patch notes:</h5>\n<ul>\n<li>Qi Fruit can now be grown on the Farm during Winter.</li>\n<li>Tools now track the previous two enchantments that were added to them and prevents those enchantments from being randomly selected.</li>\n<li>Adjusted one of the Journal Scrap treasure map images to more accurately represent the in-game location.</li>\n<li>Junimos will now harvest crops on the farm even if you spent the night on the Island. - - - They will also properly harvest crops even if you are not physically present on the farm.</li>\n<li>You can now place Mini-Fridges inside the Island Farmhouse.</li>\n<li>You can now collect Honey from Beehouses on the Island farm in Winter.</li>\n<li>Garden Pots on the Island farm no longer become watered on days it is raining in Stardew Valley.</li>\n<li>Forage crops no longer disappear overnight on the Island farm on Saturdays/Sundays.</li>\n<li>Added a failsafe preventing players from warping to the upper left corner of the southern Island map.</li>\n<li>Fixed an issue preventing Perfection in the Joja route.</li>\n<li>Fixed graphical issues with the post-Perfection event.</li>\n<li>Coral and other aquatic forage items are now included for the “Botanist” profession.</li>\n<li>Coral is now considered a “red” item.</li>\n<li>Added Dark Cowboy Hat to Skull Cave chest loot table.</li>\n<li>Hearts that are dropped during Qi’s Hungry Challenge can always be collected even if your inventory is full.</li>\n<li>Qi Seasoning will no longer increase speed buffs. The duration of buffs granted by Qi - - Seasoned food/drinks has been increased by 50%.</li>\n<li>The “Level Up” screen’s “Ok” button will never be positioned offscreen. You can also dismiss the menu by pressing the ESC key.</li>\n<li>The Key to the City now allows you to go into Pierre’s Seed Shop, even if you completed the game through the Joja route.</li>\n<li>Fixed an issue where large amounts of Beets placed in a Mill would not produce the proper amount of Sugar.</li>\n<li>Fixed gifting related Special Order objectives not correctly checking the minimum liked value of items gifted.</li>\n<li>You can no longer complete the “Danger In The Deep” Qi Challenge by visiting the Skull Caves.</li>\n<li>Special Order related items that are stashed in Junimo Chests are now properly removed once the Special Order expires.</li>\n<li>Fruit tree saplings and seeds sold at Festivals now properly reduce their price according to the profit margins setting.</li>\n<li>Fixed an issue where most minigames would appear misaligned in split screen.</li>\n<li>Fixed a crash that could occur in the Mermaid Show in split screen.</li>\n<li>When two split screen players select the same farmhand, one of them will no longer get stuck on a Loading screen.</li>\n<li>Passing out in Qi’s secret room no longer causes you to wake up on the mainland.</li>\n<li>Fixed Sign items no longer showing their placement indicator once a Fish Pond had been built on the farm.</li>\n<li>Combined Rings now properly display the stat buffs of all of their component rings instead of just the first.</li>\n<li>Combined Rings now properly uses their localized name.</li>\n<li>Fixed a Ring duplication glitch in the Dye Pot menu.</li>\n<li>Fixed a crash and other issues related to obtaining the Iridium Krobus item.</li>\n<li>Potential fix for a random crash that occurs when going to bed.</li>\n<li>Potential fix for a crash in the mines.</li>\n<li>Fishing from the pond on your farm using Magic Bait no longer crashes the game.</li>\n<li>Fixed a crash when Crabpots are removed by a farmhand.</li>\n<li>Ducks now sell for the appropriate price.</li>\n<li>Reduced the sell price of Cookout Kits from 3000g to 80g.</li>\n<li>Fixed a bug causing Cheese Cauliflower to not display in Collections tab.</li>\n<li>Breaking open Geodes and Artifact Troves no longer erroneously count as 2 item collects on the Collections tab.</li>\n<li>You can no longer sit on chairs if the game is currently pausing your character due to an animation (such as using a tool or kissing your spouse).</li>\n<li>Fixed a crash that could occur when clicking in the scrollbar region of a shop menu when there are less than 4 items available.</li>\n<li>Bomb fuse sounds are now forcibly silenced overnight, fixing an issue where placing a bomb and sleeping could cause the fuse sound to play indefinitely.</li>\n<li>You can no longer instantly kill Fector as a Zombie in Journey of the Prairie King.</li>\n<li>Adjusted the rendering of very wide furniture items so that they do not extend too far past an inventory slot.</li>\n<li>Fixed an issue where weeds could appear as Batteries.</li>\n<li>Weapon cooldown timers no longer display on weapons in the Shop menu.</li>\n<li>Fixed a missing event in Willy’s shop from the Hungarian localization.</li>\n<li>Fixed an issue with Leo’s 6-Heart event in the German localization. This fix is applied retroactively .</li>\n<li>Fixed an issue where some weapons added in 1.5 would display an incorrect weapon name in the German localization.</li>\n<li>Fixed crashes related to Lewis’s phone call in various localizations.</li>\n<li>Various minor typo fixes.</li>\n<li>Various localization fixes.</li>\n<li>(Modding) Made the order and naming of tilesheets on the Beach Farm more consistent with the other farm types.</li>\n</ul>\n<p>Hope you’re having fun with the new update.\npe</p><hr><h4>Patch 1.5.1 (December, 24th 2020)</h4><p>The 1.5.1 patch is now available on PC. It fixes several bugs and issues that were discovered since the launch of 1.5. Below is a changelog:</p>\n<p><strong>Warning: Spoilers</strong></p>\n<h5>Changes:</h5>\n<ul>\n<li>The crystal cave puzzle now gradually get easier after repeated misses.</li>\n<li>The “Spawn monsters on the farm” advanced game option will no longer reset when selecting a different farm type after the setting has been modified.</li>\n<li>Spouses will no longer stand around looking at rug-type furniture items. This fixes a case where a spouse might stare at a Floor Divider, which could cause them to block the player’s way through a narrow hallway.</li>\n</ul>\n<h5>General Bug Fixes:</h5>\n<ul>\n<li>Fix a crash that can occur overnight if you place the  Auto-Petter anywhere that isn’t a Coop or a Barn.</li>\n<li>When dismissing the Forge menu, items that can’t fit in your inventory will now be dropped downwards instead of upwards, to avoid items being dropped into the lava.</li>\n<li>Stacks of items that can be redeemed at the Stardew Valley Fair now properly grant you the whole stack, instead of just one of the item.</li>\n<li>Fixed various issues related to having a child named Leo or Kent. Existing friendship points for these characters will be transferred over to your children.</li>\n<li>You can longer place objects in some out-of-bounds areas in the Farmhouse.</li>\n<li>Fixed pets sometimes warping out of bounds in the Farmhouse.</li>\n<li>Fixed some of the new hairstyles clipping through hats.</li>\n<li>Fixed an issue where purchasing the Master Slingshot would give the player a normal Slingshot.</li>\n<li>You can now properly select the “Beach Farm” on the new game screen when playing with controller at minimum resolution.</li>\n<li>Leo is no longer available as a Feast Of The Winter Star gift recipient if he isn’t in Town.</li>\n<li>Fixed a crash that occurs when demolishing Cabins.</li>\n<li>Fixed being able to place objects in certain tiles that block player movement such as the rockslide that blocks the path to the Mines.</li>\n<li>Fixed a bug where killing Big Slimes carrying hearts during Qi’s Hungry Challenge, while wearing the Burglar’s Ring, would cause the hearts to be collectable in the player’s inventory.</li>\n<li>Maru no longer stands on the wrong tile outside the farm on Saturdays if you’re married to her.</li>\n<li>Fixed Hair #56 accidentally being replaced.</li>\n<li>Birdie’s item trade quest no longer removes all stacks of an item when they are given to their intended recipient.</li>\n<li>(Modding) Fixed the Return Scepter not returning to overwritten Farmhouse entry locations.</li>\n</ul>\n<h5>Localization Fixes:</h5>\n<ul>\n<li>Various localization fixes and changes.</li>\n<li>Fixed a bug in the German localization preventing characters from completing Birdie’s Quest.</li>\n<li>Fixed a bug in the Spanish localization preventing Birdie’s introduction event from completing.</li>\n<li>Fixed a crash when bombing the cave entrance next to the Field Office in the Spanish localization.</li>\n<li>Fixed issues with Lewis’s phone call in various localizations.</li>\n</ul>\n<h5>Multiplayer Fixes:</h5>\n<ul>\n<li>Fixed an exploit where you could regain stamina in bed in multiplayer, even if the game was paused.</li>\n<li>Fixed a rare issue that would cause the game’s host to warp to an invalid position if a farmhand had just completed a Community Center bundle.</li>\n</ul>\n<h5>Changes from Hotfix #3 (12/23/2020):</h5>\n<ul>\n<li>Fix for shared events in multiplayer potentially putting players out of bounds.</li>\n<li>Allow Local Multiplayer clients to play other players’ characters. This fixes an issue with - players continuing multiplayer farms in local multiplayer not being able to select their old farmers.</li>\n<li>Fixed the am/pm display not displaying properly in non-English languages.</li>\n<li>Various localization fixes and changes.</li>\n</ul>\n<h5>Changes from Hotfix #2 (12/22/2020):</h5>\n<ul>\n<li>Hotfix for malformed item data causing the game to crash on the Turkish localization.</li>\n</ul>\n<h5>Changes from Hotfix #1 (12/21/2020):</h5>\n<ul>\n<li>Hotfix for game crashing when interacting with the Junimo Notes in the Community center on non-English localizations.</li>\n<li>If you are still experiencing any issues with the update, the best place to report them is on the Stardew Valley Forums: <a href=\"https://forums.stardewvalley.net\">https://forums.stardewvalley.net</a></li>\n</ul>\n<p>Hope you’re having fun playing 1.5 so far!</p>\n<p>-Ape</p><hr><h4>Update 1.5 (December 21th, 2020)</h4><p>Hi everyone,</p>\n<p>Santa came early... Stardew Valley's 1.5 update is now available! As always, this update is completely free for anyone who owns Stardew Valley.</p>\n<p>1.5 adds a big piece of new content to the &quot;end-game&quot; of Stardew Valley.\nNow, completing the Community Center is just the beginning...</p>\n<p>It's not all about end-game content, though... there's plenty of new stuff all throughout the game, as well as useful improvements and convenience features.</p>\n<p>This update also adds local (split-screen) co-op.</p>\n<p>I like to keep most of the big stuff secret, so that you'll be surprised when you encounter it in game.\nHowever, if you don't mind spoiling it, and want to know everything that's in the update,\nhere's a full <a href=\"https://www.stardewvalley.net/stardew-valley-1-5-update-full-changelog/\">changelog</a>.</p>\n<p>A no-spoiler list of some of the new features:</p>\n<ul>\n<li>Local (split-screen) co-op</li>\n<li>New people to meet</li>\n<li>New goals</li>\n<li>Many new items</li>\n<li>A new type of quest</li>\n<li>A new farm layout</li>\n<li>New game options like &quot;remixed&quot; bundles (see below)</li>\n<li>New character events</li>\n<li>A new Community Upgrade</li>\n<li>Home renovations (after you've fully upgraded your house)</li>\n<li>Ducks can now swim</li>\n<li>You can sit in chairs</li>\n<li>You can move your bed</li>\n<li>Fish Tanks</li>\n<li>A bunch of new furniture items as well as new furniture types like wall sconces\nNew secrets</li>\n<li>9 new music tracks\nAnd so much more... you'll just have to see, I can't bear to spoil it</li>\n</ul>\n<p>If you are starting a new farm for this update, make sure to check out the new farm layout (Beach Farm) and the advanced game options menu (click the wrench icon in the lower left of the character creation screen). Choosing &quot;Remixed&quot; bundles randomizes the Community Center bundles with some brand new ones, and variations of the classics.</p>\n<p>NOTE: To play split-screen mode, you'll need cabins on your farm to house the other players (Robin can build them, or If you're starting a new game, you can choose to start with cabins already placed on the farm via the advanced game options menu). Once the cabins are there, open your game menu, scroll down to multiplayer, and select &quot;Start local co-op&quot; . The other player can now press start on a controller to initiate split-screen.</p>\n<p>Well, please have fun with the new update, and as always, thanks for playing Stardew Valley!</p>\n<p>-ConcernedApe</p><hr><h4>Patch 1.4.4 (31 January 2020)</h4><ul>\n<li>Adjusted dropped item pickups so that they’re more responsive for clients in multiplayer and will “rubber band back” to their previous locations less frequently.</li>\n<li>Adjusted item collection code so that machines tucked in corners can be refilled without using cursor mode.</li>\n<li>Added Elliott’s 14-heart not properly working in non-English languages.</li>\n<li>Fixed a data entry issue that caused some fish ponds to use incorrect data.</li>\n<li>Fixed the Shrimp Enthusiast Shirt applying the wrong shirt artwork.</li>\n<li>Fixed a softlock when watching the 2nd Fall movie in all non-English languages.</li>\n<li>Fixed the cursor not appearing in the level up profession selector if the Controller Style Menus option is toggled off while using a controller.</li>\n<li>Unsuccessfully crafting an unstackable item while already holding an item on your cursor no longer grants you credit for crafting it.</li>\n<li>Fixed an issue where Garden Pots would consume seeds without planting them if they were planted from more than a tile away.</li>\n<li>Fixed the color selector sliders on the Farmhand creation screen having incorrect navigation on controller.</li>\n<li>Fixed the logic for fruit tree obstruction checking the wrong tile.</li>\n<li>Fixed the dagger swipe sound effect repeating an extra time in multiplayer if another player is in the same area.</li>\n<li>Krobus will no longer get jealous if you gift characters you’re dating after he moves in.</li>\n<li>Penny now leaves Garden Pots alone in her 14 heart event.</li>\n<li>Fixed an issue that could cause Sam’s 6 heart event to soft-lock.</li>\n<li>The game now re-issues the player the Qi’s Challenge quest if they had previously opened the mail, but dismissed it without accepting the quest.</li>\n<li>Items placed in an ex’s room are now collected and placed in a chest after divorce.</li>\n<li>You can no longer give away quest items or non-giftable items during the Feast of the Winter Star.</li>\n<li>Adjusted some NPC gift reactions (Vincent and Jas now dislike Triple Shot Espresso, Dwarf now loves Lemon Stone, and Sam now enjoys concession stand Joja Cola.)</li>\n<li>Adjusted Desert map so that crab pots placed in the water no longer render incorrectly, and objects can no longer be placed on top of the Desert Trader.</li>\n<li>Removed Catfish from Willy’s fishing quests during Winter, as it’s impossible to catch one without a Rain Totem.\n-Fixed a crash that could occur on the host when a client connects to a game that was set to Friends or Invite Only that is now being hosted on a platform that doesn’t support those online modes.</li>\n<li>Fixed incorrectly looping ambient noise in the Deep Woods at night.</li>\n<li>Fixed an issue where the Japanese localization’s dialogue for a spouse watering your crops would incorrectly show both gender variants of the text.</li>\n<li>Fixed the Simplified Chinese localization incorrectly showing Sunflower Seeds as a Fall only crop.</li>\n<li>Removed the ‘&lt;‘ from the Simplified Chinese localization of the “Pet loves you” dialogue.</li>\n<li>Fixed an issue where Junimos would show an empty text bubble when bringing a bundle to the Junimo Hut after completing a bundle in Simplified Chinese or Korean.</li>\n<li>Fixed an issue where viewing the Junimo Note before learning to read it would cause certain text to permanently display much larger in the Simplified Chinese, Japanese, and Korean localizations</li>\n<li>Filled in some missing characters in the Korean fonts. This fixes some instances where an asterisk appears instead of a Korean character.</li>\n<li>Fixed a minor typo in Grandpa’s Note in the Korean localization.\nAlso, the mobile 1.4 update is currently in the process of rolling out to players over the next several days… first with android, and then followed by iOS.v</li>\n</ul>\n<h4>Update 1.4.361914464 (26 November 2019)</h4>\n<p>Hi everyone,</p>\n<p>The new 1.4 update for Stardew Valley is now available! As usual, this update is completely free for anyone who owns Stardew Valley. It's always fun &amp; exciting to share new content with you, and I really hope you enjoy discovering all the new stuff.</p>\n<p>This update not only adds new content and features to the game, but improves the gameplay experience with a ton of &quot;quality of life&quot; features... including some popular &amp; long-standing requests from the community. There's also an enormous amount of bug fixes and some optimizations improvements--in short, the game is more polished than ever. I hope this update will greatly improve your Stardew Valley experience, and make your time in the valley even more joyful, seemless, and fun.</p>\n<p>Below is a very, very condensed version of the 1,4 changelog, with some spoilers:</p>\n<ul>\n<li>A new mystery to the abandoned JojaMart ...</li>\n<li>Added some more character events... including a new 14-heart event for every spouse.</li>\n<li>Added Fish Ponds, a new farm building that allows you to raise fish and harvest a variety of items from them.</li>\n<li>Added a new farm map: Four Corners</li>\n<li>Added a tailoring &amp; clothing system</li>\n<li>Over 60 new items, some fun, some practical and some powerful</li>\n<li>Added 24 new hairstyles, 181 new shirts, 35 new hats, 14 new pants, and 2 new boots</li>\n<li>Added the ability to invite a certain friend to be your &quot;Housemate&quot;</li>\n<li>Junimo Kart has been almost completely re-done</li>\n<li>You can now choose from 3 cat breeds &amp; 3 dog breeds.</li>\n<li>Added a new end-game farm building</li>\n<li>Sheds can be upgraded to double their interior size</li>\n<li>Added a Desert Trader</li>\n<li>Added 2 new monsters and 2 new alternative levels to the mines</li>\n<li>A new type of upgrade at the Blacksmith's</li>\n<li>An emote menu for your farmer (default key is Y)</li>\n<li>The social tab now keeps track of villagers' likes and dislikes (click on a villager's icon)</li>\n<li>Marlon can now recover an item for you after getting knocked out in the mines</li>\n<li>You now have the option to play multiplayer with separate money coffers, instead of shared.</li>\n<li>Huge amount of Quality of Life improvements, like being able to stack &quot;big&quot; items (like kegs), or seeing the Junimo Note icon pulse when hovering over an item that's required for a bundle.</li>\n<li>14 new music tracks!</li>\n<li>Hundreds of bug fixes</li>\n</ul>\n<p>Again, please keep in mind this is a highly condensed version of the changelog that leaves out a lot of details. The actual changelog is much too long to paste here, but if you'd like to see the complete, spoiler-filled version, please check out this link.</p>\n<p><a href=\"https://www.stardewvalley.net/stardew-valley-1-4-update-full-changelog/\">https://www.stardewvalley.net/stardew-valley-1-4-update-full-changelog/</a></p>\n<p>I hope you have fun with the new update, and as always, thanks for playing Stardew Valley!</p><hr><h4>Update 1.3.36.241109 (03 March 2019)</h4><p>Hi everyone,</p>\n<p>The new languages update (1.3.36) is now live for everyone, and includes a couple of bug fixes.</p>\n<p>Changelog:</p>\n<ul>\n<li>Added French, Korean, Italian, Hungarian, and Turkish language support</li>\n<li>Fixes bug where giving a gift to an NPC caused the gift action to happen twice in rapid succession</li>\n<li>Fixes furniture rotation bug for &quot;stools&quot;</li>\n<li>Fixes morning music not being played correctly</li>\n<li>(spoiler) Fixes Junimos not disappearing after the final goodbye</li>\n<li>New &quot;About/Credits&quot; menu on title screen</li>\n</ul>\n<p>Thanks everyone who helped test out the beta, your feedback was really helpful!</p>\n<p>Next up is a big free content update (1.4), that includes lots of new stuff, as well as some really nice quality of life features.</p>\n<p>Thanks for playing Stardew Valley!</p>\n<p>-ConcernedApe</p><hr><h4>Update 1.3.33 (9 January 2019)</h4><h5>Changes:</h5>\n<ul>\n<li>Improved performance in locations with lots of light sources (e.g. torches).</li>\n<li>Improved performance on farms with lots of animals.</li>\n<li>Tweaked new &quot;H&quot; health icon.</li>\n</ul>\n<h5>Bug fixes:</h5>\n<ul>\n<li>Fixed multiplayer visual glitch when another player uses a tool and then starts moving in a new direction.</li>\n<li>Fixed &quot;fishing stance&quot; visual glitches in multiplayer.</li>\n</ul><hr><h4>Update 1.3.32 (19 November 2018)</h4><h5>Changes</h5>\n<ul>\n<li>Optimised network performance.</li>\n<li>Added more ways for the host to unpause the server (by pressing ESC, B, Back).</li>\n<li>Added alternative way to show the chat box (press right stick button on a controller).</li>\n<li>Added internal changes for modders (should have no effect on vanilla gameplay).\n<h5>Bug fixes</h5></li>\n<li>Fixed slimes not pouncing correctly.</li>\n<li>Fixed items-crafted stat being 0 after loading a file until you craft something again.</li>\n<li>Fixed rabbit's foot not affecting the breakup scene in non-English language modes.</li>\n<li>Fixed some rare tool-related crashes in multiplayer.</li>\n<li>Fixed an audio-related crash often caused when using bombs.</li>\n<li>Fixed Junimos dropping crops on the floor instead of collecting them.</li>\n<li>Fixed NPCs walking through the saloon doors.</li>\n<li>Fixed a few rare-ish crashes that can occur when connecting to another player's game.</li>\n<li>Fixed eye color being reset to brown after reloading.</li>\n<li>Fixed inability to use rod / slingshot in festival minigames.</li>\n<li>Fixed the title menu back button being hidden behind submenus.</li>\n<li>Fixed inability to move after receiving a gift at the Feast of the Winter Star.</li>\n<li>Fixed crash when saving after the game adds Lewis's shorts to Marnie's house.</li>\n<li>Fixed crash viewing the map when another player is in certain events.</li>\n<li>Fixed &quot;double sound&quot; when using singing stone.</li>\n<li>Fixed a Geneva Convention violation (by replacing red crosses in graphics).</li>\n<li>Fixed clicks on the chatbox not being registered when the game is paused.</li>\n<li>Fixed players sometimes walking off in a straight line through all terrain when they get disconnected.</li>\n<li>Fixed babies sometimes spawning in houses that don't belong to the parents.</li>\n<li>Fixed the potential for overnight events to cancel or skip a wedding event.</li>\n<li>Fixed a desync that could occur if a player tried to get into the casino after a different player has removed the bouncer.</li>\n<li>Fixed players able to simultaneously build overlapping farm buildings.</li>\n<li>Fixed only one player being able to get the dark talisman.</li>\n<li>Fixed the inability to place donated items on the bottom two rows of the museum.</li>\n<li>Fixed farmhands being unable to pick up items they dropped in festivals.</li>\n<li>Fixed Pam's upgraded house interior event not happening.</li>\n<li>Fixed visual glitches caused by triggering a shared event simultaneously with the return scepter.</li>\n<li>Fixed softlock caused by mistaken ability to use daggers during events.</li>\n<li>Fixed players all receiving the same personal overnight events on the same day (e.g. spouse asking if you want a baby).</li>\n<li>Fixed attempting to demolish cabins of abnormally disconnected farmhands causing the cabin to be destroyed after you leave the buildings menu.</li>\n<li>Fixed farmers getting stuck in the fishing casting animation after picking up someone else's rod.</li>\n<li>Fixed host sometimes appearing stuck using tool in shared events.</li>\n<li>Fixed softlock when you play the Journey of the Prairie King past 2am.</li>\n<li>Fixed glitched chest lid appearing when you destroy a cabin.</li>\n<li>Fixed duplicate songs in the jukebox.</li>\n<li>Fixed only one player's glow ring working at a time.</li>\n<li>Fixed farmhands not being able to see each others' bundle changes.</li>\n<li>Fixed bug causing some players to become married to two other players in 3-4 player farms.</li>\n<li>Fixed player sometimes getting stuck in bed after another player got in and then back got out.</li>\n</ul><hr><h4>Update 1.3.28 (14 August 2018)</h4><ul>\n<li>Fixed bug preventing buildings from being placed where there would be a path/flooring tile in front of the door.</li>\n<li>Fixed music not playing at the Luau festival and in town.</li>\n<li>Fixed clients occasionally crashing in rainy weather.</li>\n<li>Fixed server crash when there are no available network adapters.</li>\n<li>Fixed the load menu showing 'no saved games' while searching for files.</li>\n<li>Fixed crash that occurred if you collided with a monster on the first frame you entered a new location.</li>\n<li>Fixed Robin forgetting that she's meant to upgrade a farmhand cabin if the farmhand disconnects abnormally.</li>\n<li>Fixed farmhands not being able to set the next day's weather with rain totems.</li>\n<li>Fixed farmhands 'swimming' inside their cabins if they're disconnected while swimming in the spa.</li>\n<li>Fixed swimming-related visual bugs in on farmers' faces.</li>\n<li>Fixed furniture rotation graphical glitch.</li>\n<li>Fixed a crash that occurs if you try to copy an invite code while remotely logged into the machine the game is running on.</li>\n<li>Fixed a German localisation issue with '%Farm' appearing in text instead of the farm's name.</li>\n<li>Fixed spouse NPCs not kissing farmers.</li>\n<li>Various internal changes requested on the modding wishlist.</li>\n</ul><hr><h4>Update 1.3.27 (1st August 2018)</h4><ul>\n<li>Full changelog available here <a href=\"https://stardewvalley.net/stardew-valley-1-3-multiplayer-update-is-now-available/\">https://stardewvalley.net/stardew-valley-1-3-multiplayer-update-is-now-available/</a></li>\n</ul><hr><h4>Update (09 November 2017)</h4><ul>\n<li>Fixed overlay support for the Mac version of Stardew Valley.</li>\n</ul><hr><h4>Patch 1.2.33 (11 July 2017)</h4><ul>\n<li>Fixes a long-standing issue where starting a new save file after using exit to title can overwrite an existing file</li>\n<li>Restores some localised content that was unintentionally excluded in 1.2.31</li>\n</ul><hr><h4>Patch 1.2.31 (07 July 2017)</h4><ul>\n<li>Fixed a couple of crashes related to use of slot machines</li>\n<li>Fixed a couple of potential sources of unnecessarily increased memory usage</li>\n<li>Fixed some options in dialogue not being usable with a controller</li>\n<li>Fixed the 'loading...' message on loading screens wrapping incorrectly in some languages</li>\n<li>Added more space for the '(single)' text on the social page (Russian)</li>\n<li>Fixed the cut-off 'level up' title (Portuguese)</li>\n<li>Fixed some dialogue options in Linus's 0 heart event being missing (Portuguese)</li>\n</ul><hr><h4>Patch 1.2.30 (15 May 2017)</h4><ul>\n<li>windowed / fullscreen preferences are shared between all save files now</li>\n<li>fixed crashes while loading save files</li>\n</ul><hr><h4>Patch 1.2.29 (08 May 2017)</h4><ul>\n<li>fixed crashes while loading save files</li>\n<li>fixed crashes when going fullscreen</li>\n<li>fixed crashes while saving due to slay-monster quests</li>\n</ul><hr><h4>Patch 1.2.26 (25 April 2017)</h4><h5>Features:</h5>\n<ul>\n<li>Translations for German, Spanish, Brazilian Portuguese, Russian, Japanese and Simplified Chinese.</li>\n<li>When using a controller, the cursor will snap between menu buttons by default. If you disable that, the cursor will instead accelerate while moving.</li>\n<li>When using a controller, pressing the back button will skip events that are skippable.</li>\n<li>Exit to Title has returned.</li>\n</ul>\n<h5>Bugs fixed:</h5>\n<ul>\n<li>Fixed lighting shader not covering the whole screen on Mac and Linux.</li>\n<li>Switching from &quot;Windowed Borderless&quot; to &quot;Fullscreen&quot; should now go straight to fullscreen instead of Windowed mode.</li>\n<li>Wallpapers and floors no longer have a tile placement indicator showing a random object</li>\n<li>Increased stability of preference-saving code. This should fix infrequent crashes that require the player to delete startup_preferences.</li>\n<li>Fixed a crash that can happen when a pig tries to spawn a truffle but there's no space for it.</li>\n<li>Fixed a couple of rare crashes that could have occurred at any time during the game.</li>\n<li>Fixed a typo of the word 'pronounce' in the marriage event.</li>\n<li>Fixed the player not getting the recipe for Cookies if they skip Evelyn's event.</li>\n<li>Farming level now affects crop yield prior to level 10</li>\n</ul><hr><h4>Update 1.11(A) (22 March 2017)</h4><ul>\n<li>Added support for Cloud Saves in GOG Galaxy 1.2 and newer</li>\n</ul><hr><h4>Patch 1.11 (07 October 2016</h4><ul>\n<li>Farm bulidings can now be placed in more areas, including on grass. </li>\n<li>All the new farm maps now provide some kind of fishing opportunity, although the Riverlands farm is still superior </li>\n<li>The Riverlands farm now has the potential to spawn splashing fish nodes and ore panning nodes. </li>\n<li>On the Riverlands and Forest maps, some bushes can be destroyed with an upgraded axe </li>\n<li>Digging spots now appear on the Farm, although less frequent as elsewhere. The Hill- Top farm quarry also has a chance of spawning them.</li>\n<li>Slime Egg prices increased (green to 1000g, blue to 1750g, red to 2500g, purple to 5000g) </li>\n<li>Placing a Wicked Statue in a slime hutch prevents the witch from cursing it. </li>\n<li>Mutant Bug Lair now replenishes itself a bit each day. </li>\n<li>On the Forest map, forage items have a chance to spawn on any grassy area, not just in the west.</li>\n</ul>\n<h5>Bug Fixes:</h5>\n<ul>\n<li>Price of Galaxy Dagger has been corrected to 35,000 (it was at 350,000) </li>\n<li>The Artisan Perk description has been corrected to reflect the actual bonus (it's 40% now, but the description still says 50%) </li>\n<li>Weeds in the Mutant Bug Lair no longer change with the season (and no longer turn to battery packs in the winter) </li>\n<li>Monsters in the mutant bug lair will now always be mutant... not revert to the standard grub/fly after saving and reloading. </li>\n<li>Meteorites can no longer land on top of stumps or boulders </li>\n<li>You can once again place buildings in the little shaded strip right below cliffs. </li>\n<li>Fixes a crash that could occur while saving after seeing a town improvement cutscene on the Wilderness farm. </li>\n<li>Forage no longer spawns under stumps. </li>\n<li>Spring onions and seasonal berries can be iridium quality with the botanist perk </li>\n<li>Truffles should no longer spawn in the water </li>\n<li>Pets can no longer walk down the cellar stairs into the void. </li>\n<li>The Outlaw boss in Journey Of The Prairie King will warp back to the center of the map if he happens to run too far off screen in either direction </li>\n<li>Coop animals can now actually produce higher quality produce, like they were supposed to </li>\n<li>You can no longer fill your watering can at a well that's in construction </li>\n<li>The forage berry bushes are now affected by the botanist perk </li>\n<li>Forage items shouldn't spawn in inaccessible places. </li>\n<li>When you reach level 5 or 10 in a skill, but haven't slept yet, it no longer shows your new profession as &quot;Desperado&quot; </li>\n<li>Fixed issue where lightning that struck an object on the farm would cause that object to &quot;pop&quot; into the current map when the current map was not the farm. </li>\n<li>Spouses will now speak to you when they come home on Friday nights. </li>\n<li>Trees can no longer spread off the map into the void, causing the game to start getting slower with each day. </li>\n<li>Minor convenience adjustments and bug fixes.</li>\n</ul><hr><h4>Patch 1.1 (04 October 2016)</h4><ul>\n<li>Shane and Emily are now available to marry. They each have new events, music, and more! </li>\n<li>Spouses now have a unique outdoor area and behavior on the farm. </li>\n<li>You can now choose from 5 different farm maps at character creation. Each map is focused on a different skill area. </li>\n<li>Standard Farm - The original Stardew Valley farm. </li>\n<li>Riverland Farm - Lots of water, good for fishing. </li>\n<li>Forest Farm - Foraging opportunities and a unique weed that always drops mixed seeds. </li>\n<li>Hill-top Farm - Has a small mineral deposit from which ores spawn, including a unique geode-bearing ore. </li>\n<li>Wilderness Farm - Monsters spawn at night.</li>\n<li>&quot;Shed&quot; building... An empty room that can be decorated, filled with kegs, etc. </li>\n<li>&quot;Mill&quot; building... Can be used to turn wheat into flour and beets into sugar overnight. </li>\n<li>A new quest that can be started after the Community Center or JojaMart quest arc is complete. The new quest results in a new &quot;magical construction&quot; feature available from the Wizard's Tower. The new quest is triggered when you enter the Railroad area. </li>\n<li>Added several new locations that are related to the above quest. &quot;Junimo Hut&quot; building (Magical Construction). Junimos will harvest crops within a certain distance of the hut, instantly transporting the harvest back to the hut for you to gather at your convenience. </li>\n<li>&quot;Earth Obelisk&quot; building (Magical Construction). A permanent warp totem to the mountains. </li>\n<li>&quot;Water Obelisk&quot; building (Magical Construction). A permanent warp totem to the beach. </li>\n<li>&quot;Gold Clock&quot; building (Magical Construction). Prevents weeds from spawning and fences from decaying on your farm. </li>\n<li>You can now move your buildings via Robin's construction menu. </li>\n<li>New house upgrade from Robin that adds a cellar to your house and teaches you the &quot;cask&quot; crafting recipe. In the cellar, you can use Casks to age cheese and alcohol, increasing their quality. </li>\n<li>&quot;Iridium-star&quot; level quality is now attainable for goods, fruit, and forage items (if you have the botanist perk). Iridium-star level items have twice the value of normal items.\nNPC's now appreciate quality level in gifts, but it only has an effect on gifts they &quot;like&quot; or &quot;love&quot;. </li>\n<li>Added Coffee, a spring/summer crop, and Coffee Bean. The bean acts as the produce and the seed, similar to sunflowers. </li>\n<li>5 Coffee beans can be added to a Keg to make coffee. </li>\n<li>Honey can be placed in a keg to make mead. </li>\n<li>Void eggs can be placed in mayonnaise machines to make void mayonnaise. </li>\n<li>2 new fish, &quot;Void Salmon&quot; and &quot;Slimejack&quot; </li>\n<li>You can now choose to color your chests with one of 20 color options. </li>\n<li>Evil Shrines, where you can make offerings in exchange for dark magic. </li>\n<li>Divorce. You can file from a little book in mayor's house. </li>\n<li>You can now wallpaper the little hallways in your upgraded house. </li>\n<li>When you beat Journey Of The Prairie King, you can now start over in a harder mode, keeping your upgrades and coins. </li>\n<li>2 new &quot;Lost Books&quot; </li>\n<li>Krobus now sells a &quot;Return Scepter&quot;... a tool which acts as a permanent warp totem to the farm. </li>\n<li>Giving someone a gift on their birthday will never make your spouse jealous. </li>\n<li>Pierre now sells a &quot;Catalogue&quot; furniture item that can be used for unlimited free access to all wallpapers and floors. </li>\n<li>Robin now sells a &quot;Furniture Catalogue&quot; furniture item that can be used for unlimited free access to nearly all furnitures. </li>\n<li>If you’ve found the Galaxy Sword, you can now buy another from Marlon.</li>\n<li>You can also buy the Galaxy Dagger and Galaxy Hammer. </li>\n<li>Slime balls have a chance to drop petrified slime </li>\n<li>Added a graphics option to display “sharper” stack number digits. </li>\n<li>You can once again plant fruit trees around the edge of the Greenhouse interior.</li>\n</ul>\n<h5>Balance changes:</h5>\n<ul>\n<li>All animal products are increased in value by 25% </li>\n<li>The Rancher profession now increases the value of animal products by 20%, up from 10% </li>\n<li>The Artisan profession now increases the value of Artisan goods by 40%, down from 50% </li>\n<li>The Blacksmith profession now increases the value of metal bars by 50%, up from 25% </li>\n<li>The value of Blueberry is now 50g, down from 80g </li>\n<li>The value of Starfruit is now 750g, down from 800g </li>\n<li>The value of Cranberry is now 75g, down from 130g </li>\n<li>The value of Ancient Fruit is now 550g, down from 750g\nCranberry Seeds now sell for 60g, down from 120g (The price to buy them from the store is the same) </li>\n<li>Fences take twice as long to decay</li>\n</ul>\n<h5>Bug Fixes</h5>\n<ul>\n<li>Wild plums are now labeled as fruit. </li>\n<li>Grandpa's Shrine should now always properly give the reward for reaching 4 candles. </li>\n<li>Fixed issue where gathering an item with the &quot;botanist&quot; profession would fail if the inventory was full, even though the gold-level item was present in the inventory. </li>\n<li>Slime charmer ring should now protect against giant slimes </li>\n<li>You can no longer tap a stump </li>\n<li>Fixed Joja Warehouse graphic issue in winter </li>\n<li>&quot;Check action&quot;-mapped keys should now work to attach bait to a rod. </li>\n<li>Rain ambient sound should no longer play in Sandy's Oasis under any conditions. </li>\n<li>Your baby should now be properly born, even if you pass out in the mines on the eve of the birth. </li>\n<li>Moonlight Jellies engagement crash </li>\n<li>Galaxy sword should now be truly unloseable </li>\n<li>You can no longer lose hay to a hopper because you have no silo. </li>\n<li>You can no longer plant fruit trees off the farm. </li>\n<li>“Attack” foods now properly give an attack buff. </li>\n<li>Clay can no longer always be found one tile above a previously discovered clay spot. </li>\n<li>Blue Jazz flowers in the refrigerator are now properly consumed in cooking recipes. </li>\n<li>Fruit that drops when you chop a tree now properly stacks with fruit that drops when you shake a tree </li>\n<li>Worm bins no longer continue to produce worms every 10 minutes after midnight </li>\n<li>Jack-o-lanterns properly glow </li>\n<li>Torches and other light sources held by player are now properly lit after saving/reloading </li>\n<li>You will now see the final Joja cutscene if you switched to Joja after starting with the community center. </li>\n<li>When retrieving the cave carrot for Marnie, she will only take one from you. </li>\n<li>Fixed strange behaviors when picking up certain items with a full inventory. </li>\n<li>When a bomb is placed and then the player leaves the area, the resulting debris will no longer erroneously appear in the new area. </li>\n<li>Watering a trough in a slime hutch will now have no effect on the troughs in other slime hutches. </li>\n<li>Using the rain totem and then quickly entering your house no longer causes you to become stuck in the wall. </li>\n<li>The stone floor now look correct in any configuration. </li>\n<li>Numerous minor bug fixes. </li>\n<li>Typo fixes</li>\n</ul>\n<h5>Note:</h5>\n<p>The new balancing changes correct the values of a few outlier crops that were far more valuable than all others by a huge margin. I don't want Stardew Valley to make players feel &quot;forced&quot; into one particular way of making money. I think it's a lot more fun to feel like there are many different options for success. However, I do understand that growing blueberries and making ancient fruit wine is part of the Stardew culture at this point, so I've made sure that they are still very lucrative options. But these changes should help players feel like they have a few more options.</p><hr><h4>Update (05 August 2016)</h4><ul>\n<li>updated the Linux version of Stardew Valley with better support for 32-bit systems.</li>\n</ul><hr><h4>Update (03 August 2016)</h4><ul>\n<li>added the Mac &amp; Linux versions of Stardew Valley.</li>\n</ul><hr><h4>Patch 1.07 Hotfix (08 April 2016)</h4><ul>\n<li>quick fix for Harvey's bugged 4-heart event.</li>\n</ul><hr><h4>Patch 1.07 (07 April 2016)</h4><ul>\n<li>Spouses now say unique dialogues during festivals (most of the time), rather than the generic handful of dialogues </li>\n<li>Spouse stands next to you at the Dance of the Moonlight Jellies </li>\n<li>In-law dialogue... when you marry someone, their parents/relatives dialogues will change slightly to account for the change </li>\n<li>Sam, Sebastian, and Abigail now go to the saloon on fridays after you marry them. </li>\n<li>Spouses won't leave on rainy days, unless they have to go to work. </li>\n<li>Fruit trees produce higher quality fruit as they age. (once per year, up to gold star) </li>\n<li>Fruit tree harvesting now involves shaking the tree to drop the fruit </li>\n<li>Lightning strikes now have a unique effect on fruit trees </li>\n<li>Lightning is more likely to strike trees and crops, but lightning rods now have a very good chance of intercepting lightning strikes (if they aren't already processing a lightning bolt) </li>\n<li>Charcoal Kiln now requires 10 wood to produce 1 coal, down from 20 </li>\n<li>Maxed-out friendship levels will no longer decay </li>\n<li>Added another digit to the shipping menu money counters. </li>\n<li>Dying in mines is less harsh: money lost caps at 5000g, rate of item loss reduced, can't lose rings or the Galaxy Sword</li>\n<li>Your assigned movement keys are now used within Journey Of The Prairie King </li>\n<li>You can now retrieve powerups and coins that drop on the edge of the map in Journey Of The Prairie King </li>\n<li>The last two hearts are now greyed-out for marriage candidates until you give them the bouquet </li>\n<li>Willy now likes most fish dishes </li>\n<li>Adventurer's Guild now sells monster slayer rewards after you've unlocked them (you still get the free reward) </li>\n<li>Hardware mouse cursor option</li>\n</ul>\n<h5>Bug Fixes:</h5>\n<ul>\n<li>Tools left in chests within farm buildings won't count as &quot;missing&quot; </li>\n<li>Poppy properly consumed in poppyseed muffin recipe </li>\n<li>Can no longer incorrectly &quot;consume&quot; trap bobbers (click to make them disappear with strange sound) </li>\n<li>Agriculturist profession no longer causes an extra 25% growth rate when speed-gro isn't present. Speed increase effects should now properly apply to very slow-growing crops. </li>\n<li>Fixed sunflower seed price at JojaMart </li>\n<li>Chests should no longer appear on top of you in bed after upgrading your house. </li>\n<li>Item placement with the gamepad improved, and there is now an option to show an item placement indicator </li>\n<li>Snow yams shouldn't appear in the desert anymore </li>\n<li>Sea Cucumber should properly appear in the fishing tab of the Shipping menu </li>\n<li>Farm animals should no longer get stuck on fences placed directly to the right of the barn door. </li>\n<li>Various minor bug fixes. </li>\n<li>Minor changes/fixes to dialogue</li>\n</ul><hr><h4>Patch 1.06 (21 March 2016)</h4><ul>\n<li>Added unique dialogues for all spouses. </li>\n<li>Spouses now leave the house on mondays. </li>\n<li>Value of most animal products increased. </li>\n<li>Holly is now poisonous. </li>\n<li>Missing events problem shouldn't happen anymore. </li>\n<li>Fixed weird rectangle lighting problem. </li>\n<li>Flooring can now be removed by bombs. </li>\n<li>You can press a &quot;menu&quot; button (Esc. or 'E' by default) to close out of yes/no dialogues </li>\n<li>If no other function is mapped to it, the 'Y' key will choose &quot;yes&quot; in a yes/no dialogue </li>\n<li>You can use the trigger buttons on a gamepad to navigate through the Community Center menu. </li>\n<li>Fixed disappearing item problem. (items can still be destroyed by farm debris) </li>\n<li>Kegs now require oak resin to craft. </li>\n<li>Bee houses now require maple syrup to craft. </li>\n<li>Tortilla price changed from 75g to 50g. </li>\n<li>Nautilus shell (artifact) renamed to Nautilus fossil.</li>\n<li>Minor fixes. </li>\n<li>More secrets.</li>\n</ul><hr><h4>Patch 1.05 (10 March 2016)</h4><ul>\n<li>Restored a &quot;Lost&quot; Shane event. </li>\n<li>Changed earthquake to Summer 3rd... to make it clear that it's the season change that kills crops. </li>\n<li>Increased opportunities for iridium. The chance to find iridium in the skull caves increases significantly every ten levels.</li>\n<li>Added a zoom in/out feature to the options tab. </li>\n<li>Added volume sliders for ambient sounds and footstep sounds. </li>\n<li>Added snow transparency slider. </li>\n<li>Added option to turn off flash effects. </li>\n<li>Added lighting quality option. </li>\n<li>Leah's schedule has been fixed. </li>\n<li>Spouses who have jobs won't get stuck in the bus area anymore. </li>\n<li>Upgrading a house with crafted flooring should no longer cause a mess. </li>\n<li>Added quest (Rat Problem) to make it clearer that you have to investigate the Community Center. </li>\n<li>Restored more advanced NPC end-point behavior. </li>\n<li>&quot;Secret&quot; NPC's should no longer show up on calendar until you meet them. </li>\n<li>Escargot, chowder, etc. should now properly give fishing buff. </li>\n<li>You now truly cannot pass the bouncer.</li>\n<li>You can no longer get stuck trying to board the bus.</li>\n<li>Fixed issue with invisible trees preventing interaction with tiles. </li>\n<li>Dead flowers no longer affect honey. </li>\n<li>You can now dance with your spouse at the Flower Dance. </li>\n<li>Fixed issue where inactive window was still responding to input. </li>\n<li>Fixed fertilizer prices in Pierre's shop. </li>\n<li>Fixed Fector's Challenge</li>\n<li>You can now press the toolbar shortcut keys (1,2,3, etc. by default) to change the active slot while the inventory menu is up. </li>\n<li>Iron ore nodes can no longer be removed, only destroyed. </li>\n<li>Dog should no longer sit on chests... </li>\n<li>Spouses less likely to run away into the dark abyss. </li>\n<li>Naming your child after an NPC should no longer cause issues. </li>\n<li>Fixed issue where recipes would sometimes consume more ingredients than they should. </li>\n<li>Fixed crashes in certain cutscenes, when certain dialogue options were chosen. </li>\n<li>Many small bug and typo fixes.</li>\n<li>Grandpa's had a change of heart... he feels he's been a little too harsh with his judgements. He no longer mentions &quot;great honors&quot;, and his dialogue is a lot softer. If he's already visited you, check his shrine for a new opportunity...</li>\n</ul><hr><h4>Patch 1.04 (4 March 2016)</h4><h5>Gameplay Additions/Changes</h5>\n<ul>\n<li>Added a randomize character button to the character creation screen. </li>\n<li>Robin now sells crafting recipes for &quot;Wood Floor&quot;, &quot;Stone Floor&quot;, and &quot;Stepping Stone Path&quot;. </li>\n<li>Added a secret new way to modify a rare item. </li>\n<li>Increased grass growth rate. </li>\n<li>Increased forage spawn possibilities, and made it much less likely for forage to spawn behind trees. </li>\n<li>Reduced value of honey from 200g to 100g. </li>\n<li>Raised clint's ore prices. </li>\n<li>Inventory menus now indicate which slot is the &quot;active slot&quot;. </li>\n<li>Made the meteor look snazzier.</li>\n</ul>\n<h5>Bug Fixes</h5>\n<ul>\n<li>Fixed problem with swinging sword while riding horse. </li>\n<li>Fixed strange lighting behavior when holding torches. </li>\n<li>Fixed problem where stone fence was spawning debris. </li>\n<li>Spouse should no longer get stuck on their way to town. </li>\n<li>Wild seeds now produce the proper produce when in the greenhouse. </li>\n<li>Secret Gift exchange should now work properly. </li>\n<li>All scarecrows now give reports on their crow-scaring activity. </li>\n<li>Bouncer is now truly impassable. </li>\n<li>Trees no longer grow in front of warp statues.</li>\n<li>Willy's shop no longer counts as water. </li>\n<li>The meteor should no longer appear in pond or buildings. </li>\n<li>If an object is ever directly underneath you, preventing you from moving, right click to remove it. </li>\n<li>Mariner and Luremaster professions should now work properly </li>\n<li>Tappers are now properly destroyed by bombs. </li>\n<li>Fixed bathing hairstyle inconsistency. </li>\n<li>Fixed various item duplication and stacking issues. </li>\n<li>Poppyseed Muffin now actually looks like a muffin. </li>\n<li>Quest items should no longer disappear when you die. </li>\n<li>You can no longer give quest items to the wrong person. </li>\n<li>The skull cave quest can no longer be completed before receiving the actual journal entry.</li>\n</ul><hr><h4>Patch 1.03 (29 February 2016)</h4><h5>Gameplay Additions/Changes:</h5>\n<ul>\n<li>The cooking menu now looks for items in your refrigerator as well as your inventory.</li>\n<li>Scarecrow range reduce to 8 tiles radius.</li>\n<li>Run speed increase a very small amount.</li>\n<li>The price of mayonnaise and other artisan animal products now increased by the rancher profession.</li>\n<li>Once you befriend someone to 2 hearts, their room is permanently unlocked, even if you go below 2 hearts again.</li>\n</ul>\n<h5>Bug Fixes</h5>\n<ul>\n<li>Diagonal speed now proper.</li>\n<li>Fixed duplicate item issue in the mines.</li>\n<li>Ladders should no longer spawn underneath the player, locking them in place.</li>\n<li>Fixed problems with the Community Center menu. You can now throw items down and delete them ('delete' key) in the Community Center menu.</li>\n<li>Fixed item quality exploit.</li>\n<li>You can now throw items down while in the crafting menu.</li>\n<li>If you destroy the stable, you can now rebuild it.</li>\n<li>Spa won't recharge you while the game is paused.</li>\n<li>Fixed problems with the Stardew Valley Fair fishing game.</li>\n<li>Various stability fixes.</li>\n<li>Scrolling through Community Center tabs fixed.</li>\n</ul><hr><h4>Patch 1.02 (29 February 2016)</h4><ul>\n<li>If you never received your pet, you will now have another opportunity.</li>\n<li>When you go to sleep, the game now checks if any of your essential tools are missing. If so, they will appear next to your bed in the morning.</li>\n<li>The game now properly saves on level-up nights.</li>\n<li>Eating skill food and then going to bed on a level-up night works properly now.</li>\n<li>Fixed problem where completing the Crafts Room while standing in certain locations causes your character to get stuck.</li>\n<li>Player character should now walk correctly while in a cutscene after drinking coffee.</li>\n<li>Removed an item duplication exploit.</li>\n<li>Forage items should no longer spawn in the woods above the beach.</li>\n<li>Fixed Crab Pot problem (again)</li>\n<li>Fixed exploding armchair bug.</li>\n<li>Relaxing in the spa with your menu up no longer restores energy.</li>\n<li>Removed Leah's doppelganger.</li>\n<li>Debris should no longer spawn in the pathway between farm &amp; forest.</li>\n<li>Fixed disappearing tapper problem.</li>\n<li>Fixed a few minor graphics problems &amp; dialogue typos.</li>\n<li>Other minor issues (spoilers)</li>\n<li>Tools being upgraded no longer erroneously considered &quot;missing&quot;</li>\n<li>Clay duplication bug fixed</li>\n<li>Pet cutscene won't refer to the &quot;cat&quot; as a &quot;dog&quot; anymore.</li>\n<li>Leah's 10-heart event fixed</li>\n<li>Pepper Popper recipe now requires cheese.</li>\n</ul><hr><h4>Patch 1.01 (29 February 2016)</h4><ul>\n<li>Fixed random crash when going to sleep after getting your pet</li>\n<li>Sound effect volume now properly applied on load</li>\n<li>'Error item' should no longer appear for sale in the Saloon</li>\n<li>'Z' key is now bind-able</li>\n<li>No longer possible to exit the Community Center menus while having an item selected by the cursor (which used to delete that item).</li>\n<li>Finding your first artifact from a geode no longer destroys remaining held geodes.</li>\n<li>Mature wild crops no longer disappear on day of load.</li>\n<li>Crab pots can now be placed and removed without issue.</li>\n<li>Fixed crash when inspecting chests in the mines.</li>\n<li>You can no longer place chests in the mines</li>\n<li>Tree seeds no longer incorrectly show a &quot;Wrong Season&quot; message</li>\n<li>Fixed some map issues</li>\n</ul>"
+}

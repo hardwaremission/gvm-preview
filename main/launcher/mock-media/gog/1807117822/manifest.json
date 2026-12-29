@@ -1,0 +1,299 @@
+{
+  "id": "gog-1807117822",
+  "gogId": "1807117822",
+  "slug": "clair_obscur_expedition_33_deluxe_edition",
+  "title": "Clair Obscur: Expedition 33 Deluxe Edition",
+  "releaseDate": "2025-09-25T14:59:00+0200",
+  "developers": [
+    "Sandfall Interactive"
+  ],
+  "publishers": [
+    "Kepler Interactive"
+  ],
+  "descriptionLead": "'Thank You' 1.5 Update Available Now!\n\nThe Deluxe Edition includes:\n\n \n\t• Clair Obscur: Expedition 33 Base Game\n\n\t• The “Flowers” Collection - Six outfits and hairstyles inspired by the Flowers of Lumière, along with six additional “Gommage” outfit variations. One for each playable character.\n\n\t• “Clair” - A custom outfit for Maelle\n\n\t• “Obscur” - A custom outfit for Gustave",
+  "descriptionFull": "'Thank You' 1.5 Update Available Now!\n\nThe Deluxe Edition includes:\n\n \n\t• Clair Obscur: Expedition 33 Base Game\n\n\t• The “Flowers” Collection - Six outfits and hairstyles inspired by the Flowers of Lumière, along with six additional “Gommage” outfit variations. One for each playable character.\n\n\t• “Clair” - A custom outfit for Maelle\n\n\t• “Obscur” - A custom outfit for Gustave\n\n  \n\n• product_feature_1807117822",
+  "whatsCool": "product_feature_1807117822",
+  "copyrights": "Developed by Sandfall Interactive. Published by Kepler Interactive. All rights reserved.",
+  "sizeMb": 0,
+  "tags": [
+    "Role-playing",
+    "Turn-based",
+    "Fantasy"
+  ],
+  "features": [
+    "Achievements",
+    "Cloud saves",
+    "Controller support",
+    "Overlay",
+    "Single-player"
+  ],
+  "properties": [
+    "Fantasy",
+    "Role-playing",
+    "Turn-Based"
+  ],
+  "supportedOs": [
+    "windows"
+  ],
+  "localizations": [
+    {
+      "code": "ar",
+      "name": "Arabic",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "cn",
+      "name": "Chinese Simplified",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "zh",
+      "name": "Chinese Traditional",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "cz",
+      "name": "Czech",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "id",
+      "name": "Indonesian",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "jp",
+      "name": "Japanese",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "ko",
+      "name": "Korean",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "es_mx",
+      "name": "Latin American Spanish",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "pl",
+      "name": "Polish",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "br",
+      "name": "Portuguese (Brazilian)",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "ru",
+      "name": "Russian",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "th",
+      "name": "Thai",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "tr",
+      "name": "Turkish",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "uk",
+      "name": "Ukrainian",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "vi",
+      "name": "Vietnamese",
+      "audio": false,
+      "text": true
+    }
+  ],
+  "ageRatings": [
+    {
+      "system": "PEGI",
+      "rating": "PEGI 18",
+      "age": 18,
+      "descriptors": [
+        "Bad Language",
+        "Violence"
+      ]
+    },
+    {
+      "system": "ESRB",
+      "rating": "Mature 17+",
+      "age": 17,
+      "descriptors": [
+        "Violence",
+        "Blood and Gore",
+        "Suggestive Themes",
+        "Strong Language"
+      ]
+    },
+    {
+      "system": "USK",
+      "rating": "Approved for children aged 16 and above",
+      "age": 16,
+      "descriptors": []
+    }
+  ],
+  "dlcs": [
+    {
+      "id": "1709801985",
+      "title": "Clair Obscur: Expedition 33 - Deluxe Edition Upgrade",
+      "slug": "clair_obscur_expedition_33_deluxe_edition_upgrade"
+    }
+  ],
+  "bonuses": [],
+  "installers": [],
+  "changelog": "",
+  "storeUrl": "https://www.gog.com/en/game/clair_obscur_expedition_33_deluxe_edition",
+  "assets": {
+    "logo": {
+      "localPath": "mock-media/gog/1807117822/images/logo.png",
+      "remoteUrl": "https://images.gog-statics.com/d7212bc7dc43e6eda9833161ccb8301f31e01224aca8f03a01124bddb1292f76.png"
+    },
+    "glx_logo": {
+      "localPath": "mock-media/gog/1807117822/images/glx_logo.jpg",
+      "remoteUrl": "https://images-2.gog-statics.com/f66f749512143551ca5ec14c442522954cf5dc5677952c2d59130aa27cf6733a_glx_logo.jpg"
+    },
+    "glx_logo_2x": {
+      "localPath": "mock-media/gog/1807117822/images/glx_logo_2x.jpg",
+      "remoteUrl": "https://images-2.gog-statics.com/f66f749512143551ca5ec14c442522954cf5dc5677952c2d59130aa27cf6733a_glx_logo_2x.jpg"
+    },
+    "box_art": {
+      "localPath": "mock-media/gog/1807117822/images/box_art.jpg",
+      "remoteUrl": "https://images.gog-statics.com/277f8a1023f68de293fd8448e0b032523ed0addb6567951db8edbbc79fc80d2d.jpg"
+    },
+    "product_card": {
+      "localPath": "mock-media/gog/1807117822/images/product_card.png",
+      "remoteUrl": "https://images.gog-statics.com/f66f749512143551ca5ec14c442522954cf5dc5677952c2d59130aa27cf6733a_product_630_2x.png"
+    },
+    "background": {
+      "localPath": "mock-media/gog/1807117822/images/background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/b98b4566ebfcf95940c8f0dc3f3f2c6d1458288a122960a7e90f697df7c3f232.jpg"
+    },
+    "galaxy_background": {
+      "localPath": "mock-media/gog/1807117822/images/galaxy_background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/299f303014f175c509c3e1a884338d1af357f4b200c87253b5091b8a427b0df2.jpg"
+    }
+  },
+  "screenshots": [
+    {
+      "index": 1,
+      "localPath": "mock-media/gog/1807117822/screenshots/01.jpg",
+      "remoteUrl": "https://images.gog-statics.com/4030d55b7064a836d64be1dfa7b0c8a6bce706c0d49fd8609cee549a3a5ae346_1600.jpg"
+    },
+    {
+      "index": 2,
+      "localPath": "mock-media/gog/1807117822/screenshots/02.jpg",
+      "remoteUrl": "https://images.gog-statics.com/224f82355ec337fd789ae67ddb7b11610965bcc7104721c3ba7097ba3291cfa2_1600.jpg"
+    },
+    {
+      "index": 3,
+      "localPath": "mock-media/gog/1807117822/screenshots/03.jpg",
+      "remoteUrl": "https://images.gog-statics.com/3bb0b7a6f51e96ecd856a70183bbaeb99922d9fdccb913984921f9ef2b755bf1_1600.jpg"
+    },
+    {
+      "index": 4,
+      "localPath": "mock-media/gog/1807117822/screenshots/04.jpg",
+      "remoteUrl": "https://images.gog-statics.com/e8ba8f3cdf8422ea6b354093ca83868757f7ce3f5968b8d21153b985796b923b_1600.jpg"
+    },
+    {
+      "index": 5,
+      "localPath": "mock-media/gog/1807117822/screenshots/05.jpg",
+      "remoteUrl": "https://images.gog-statics.com/d0b158d4821cb31bb27c33c16727e16dcbc392c1ad1cf32bee913c81b041dde8_1600.jpg"
+    },
+    {
+      "index": 6,
+      "localPath": "mock-media/gog/1807117822/screenshots/06.jpg",
+      "remoteUrl": "https://images.gog-statics.com/398b3fc94000c1c1f6dfc7b5664fa67a4ab45ac3c8c56432243325140be43f01_1600.jpg"
+    },
+    {
+      "index": 7,
+      "localPath": "mock-media/gog/1807117822/screenshots/07.jpg",
+      "remoteUrl": "https://images.gog-statics.com/0381a6338cc68ae26f2ad6bfde431a0045d202aa5bbb5456523ac7b1b1c60108_1600.jpg"
+    },
+    {
+      "index": 8,
+      "localPath": "mock-media/gog/1807117822/screenshots/08.jpg",
+      "remoteUrl": "https://images.gog-statics.com/f3d692a0b61743a530bcd20d9c08d8bf2d8d56f39838b856913c53e58d09eeb1_1600.jpg"
+    },
+    {
+      "index": 9,
+      "localPath": "mock-media/gog/1807117822/screenshots/09.jpg",
+      "remoteUrl": "https://images.gog-statics.com/90402fdebd1bd0f1f9aea0be77ab598290080dec4ae704b5932b15d083c51f03_1600.jpg"
+    },
+    {
+      "index": 10,
+      "localPath": "mock-media/gog/1807117822/screenshots/10.jpg",
+      "remoteUrl": "https://images.gog-statics.com/7c0ecd3b3a810c9ca12b377ca880b5a01698908b566af9e9a8b42b413fbbd65b_1600.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "index": 1,
+      "provider": "youtube",
+      "videoId": "mfWvfVi5hVQ",
+      "watchUrl": "https://www.youtube.com/watch?v=mfWvfVi5hVQ",
+      "embedUrl": "https://www.youtube.com/embed/mfWvfVi5hVQ?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1807117822/videos/thumb_01.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/mfWvfVi5hVQ/hqdefault.jpg"
+    }
+  ],
+  "ambientVideo": {
+    "localPath": "mock-media/gog/1807117822/videos/ambient_30s.mp4",
+    "youtubeId": "mfWvfVi5hVQ",
+    "embedUrl": "https://www.youtube.com/embed/mfWvfVi5hVQ?rel=0&modestbranding=1",
+    "hasLocalFile": true,
+    "clipSeconds": 30
+  }
+}

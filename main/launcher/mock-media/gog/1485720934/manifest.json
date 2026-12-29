@@ -1,0 +1,392 @@
+{
+  "id": "gog-1485720934",
+  "gogId": "1485720934",
+  "slug": "kingdom_come_deliverance_ii_royal_edition",
+  "title": "Kingdom Come: Deliverance II Royal Edition",
+  "releaseDate": "2025-03-28T14:50:00+0100",
+  "developers": [
+    "Warhorse Studios"
+  ],
+  "publishers": [
+    "Deep Silver"
+  ],
+  "descriptionLead": "Live a life medieval with the unforgettable RPG experience of Kingdom Come: Deliverance II. Immerse yourself in a thrilling adventure - through the eyes of Henry - as you embark on a quest of epic proportions.\n\nThe Royal Edition includes the base game, all the exciting story DLC and additional expansion sets to make your Middle Ages journey truly unforgettable.\n\nKingdom Come: Deliverance II Royal Edition contains:\n\n• Gallant Huntsman’s Kit\n\n• Shields of Seasons Passing\n\n• The Lion’s Crest\n\n• Brushes with Death\n\n• Legacy of the Forge\n\n• Mysteria Ecclesiae\n\nPLAION’s Player Account system Prism Ray Online Services (“PROS”) is not implemented in the GOG version of Kingdom Come: Deliverance II. As such, any bonus content that relies on PROS to unlock will not be available in the GOG version.",
+  "descriptionFull": "Live a life medieval with the unforgettable RPG experience of Kingdom Come: Deliverance II. Immerse yourself in a thrilling adventure - through the eyes of Henry - as you embark on a quest of epic proportions.\n\nThe Royal Edition includes the base game, all the exciting story DLC and additional expansion sets to make your Middle Ages journey truly unforgettable.\n\nKingdom Come: Deliverance II Royal Edition contains:\n\n• Gallant Huntsman’s Kit\n\n• Shields of Seasons Passing\n\n• The Lion’s Crest\n\n• Brushes with Death\n\n• Legacy of the Forge\n\n• Mysteria Ecclesiae\n\nPLAION’s Player Account system Prism Ray Online Services (“PROS”) is not implemented in the GOG version of Kingdom Come: Deliverance II. As such, any bonus content that relies on PROS to unlock will not be available in the GOG version.\n\n• product_feature_1485720934",
+  "whatsCool": "product_feature_1485720934",
+  "copyrights": "© 2025 Warhorse Studios s.r.o. Published by Deep Silver. Deep Silver is a division of PLAION. Deep Silver and Plaion and their respective logos are trademarks of Plaion GmbH, Embracer Platz 1, 6604 Hoefen, Austria. Warhorse and Kingdom Come: Deliverance are registered trademarks of Warhorse Studios s.r.o. Portions of this software are included under license © 2019-2025 Crytek GmbH. All rights reserved. Crytek, Cryengine and their respective logos are trademarks of Crytek GmbH. All other trademarks, logos and copyrights are property of their respective owners. All rights reserved.",
+  "sizeMb": 0,
+  "tags": [
+    "Historical",
+    "Adventure",
+    "Role-playing"
+  ],
+  "features": [
+    "Achievements",
+    "Controller support",
+    "Single-player"
+  ],
+  "properties": [
+    "Adventure",
+    "Story Rich",
+    "Atmospheric",
+    "Role-playing",
+    "Exploration",
+    "First-Person",
+    "Choices Matter",
+    "Open World",
+    "Historical",
+    "Medieval",
+    "Crafting",
+    "Realistic"
+  ],
+  "supportedOs": [
+    "windows"
+  ],
+  "localizations": [
+    {
+      "code": "cn",
+      "name": "Chinese Simplified",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "zh",
+      "name": "Chinese Traditional",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "cz",
+      "name": "Czech",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "jp",
+      "name": "Japanese",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "ko",
+      "name": "Korean",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "pl",
+      "name": "Polish",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "br",
+      "name": "Portuguese (Brazilian)",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "ru",
+      "name": "Russian",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "audio": true,
+      "text": true
+    },
+    {
+      "code": "tr",
+      "name": "Turkish",
+      "audio": false,
+      "text": true
+    },
+    {
+      "code": "uk",
+      "name": "Ukrainian",
+      "audio": false,
+      "text": true
+    }
+  ],
+  "ageRatings": [
+    {
+      "system": "PEGI",
+      "rating": "PEGI 18",
+      "age": 18,
+      "descriptors": [
+        "Bad Language",
+        "Drugs",
+        "Violence",
+        "In-Game Purchases"
+      ]
+    },
+    {
+      "system": "ESRB",
+      "rating": "Mature 17+",
+      "age": 17,
+      "descriptors": [
+        "Intense Violence",
+        "Blood and Gore",
+        "Partial Nudity",
+        "Sexual Content",
+        "Strong Language",
+        "Use of Alcohol",
+        "Interactive Elements: In-Game Purchases"
+      ]
+    },
+    {
+      "system": "USK",
+      "rating": "Not approved for young persons aged under 18",
+      "age": 18,
+      "descriptors": []
+    }
+  ],
+  "dlcs": [
+    {
+      "id": "1223179941",
+      "title": "Kingdom Come: Deliverance II - Gallant Huntsman's Kit",
+      "slug": "kingdom_come_deliverance_ii_gallant_huntsmans_kit"
+    },
+    {
+      "id": "1340091827",
+      "title": "Kingdom Come: Deliverance II - Mysteria Ecclesiae ",
+      "slug": "kingdom_come_deliverance_ii_mysteria_ecclesiae"
+    },
+    {
+      "id": "1427462703",
+      "title": "Kingdom Come: Deliverance II - Voice pack - Japanese",
+      "slug": "kingdom_come_deliverance_ii_voice_pack_japanese"
+    },
+    {
+      "id": "1485865958",
+      "title": "Kingdom Come: Deliverance II - Voice pack - French",
+      "slug": "kingdom_come_deliverance_ii_voice_pack_french"
+    },
+    {
+      "id": "1576730773",
+      "title": "Kingdom Come: Deliverance II - Voice pack - German",
+      "slug": "kingdom_come_deliverance_ii_voice_pack_german"
+    },
+    {
+      "id": "1712194210",
+      "title": "Kingdom Come: Deliverance II - Voice pack – Spanish",
+      "slug": "kingdom_come_deliverance_ii_voice_pack_spanish"
+    },
+    {
+      "id": "1741646252",
+      "title": "Kingdom Come: Deliverance II - Voice pack - Czech",
+      "slug": "kingdom_come_deliverance_ii_voice_pack_czech"
+    },
+    {
+      "id": "1774073357",
+      "title": "Kingdom Come: Deliverance II - The Lion's Crest ",
+      "slug": "kingdom_come_deliverance_ii_the_lions_crest"
+    },
+    {
+      "id": "1816578202",
+      "title": "Kingdom Come: Deliverance II - Legacy of the Forge ",
+      "slug": "kingdom_come_deliverance_ii_legacy_of_the_forge"
+    },
+    {
+      "id": "1893634777",
+      "title": "Kingdom Come: Deliverance II - Brushes with Death",
+      "slug": "kingdom_come_deliverance_ii_brushes_with_death"
+    },
+    {
+      "id": "2057803684",
+      "title": "Kingdom Come: Deliverance II - Shields of Seasons Passing ",
+      "slug": "kingdom_come_deliverance_ii_shields_of_seasons_passing"
+    }
+  ],
+  "bonuses": [],
+  "installers": [],
+  "changelog": "",
+  "storeUrl": "https://www.gog.com/en/game/kingdom_come_deliverance_ii_royal_edition",
+  "assets": {
+    "icon": {
+      "localPath": "mock-media/gog/1485720934/images/icon.png",
+      "remoteUrl": "https://images.gog-statics.com/29aa3744ca03bd9ee530022b3c27ba1b54fd55b8410039d7f09dc8647cc0830e.png"
+    },
+    "icon_square": {
+      "localPath": "mock-media/gog/1485720934/images/icon_square.png",
+      "remoteUrl": "https://images.gog-statics.com/98089587cbd7bbc0f7cf2898e42195ae3fb2971a3715b8102043acc66190620a.png"
+    },
+    "sidebar_icon": {
+      "localPath": "mock-media/gog/1485720934/images/sidebar_icon.png",
+      "remoteUrl": "https://images-1.gog-statics.com/29aa3744ca03bd9ee530022b3c27ba1b54fd55b8410039d7f09dc8647cc0830e_sbicon.png"
+    },
+    "sidebar_icon_2x": {
+      "localPath": "mock-media/gog/1485720934/images/sidebar_icon_2x.png",
+      "remoteUrl": "https://images-3.gog-statics.com/29aa3744ca03bd9ee530022b3c27ba1b54fd55b8410039d7f09dc8647cc0830e_sbicon_2x.png"
+    },
+    "notification_av": {
+      "localPath": "mock-media/gog/1485720934/images/notification_av.png",
+      "remoteUrl": "https://images-3.gog-statics.com/29aa3744ca03bd9ee530022b3c27ba1b54fd55b8410039d7f09dc8647cc0830e_menu_notification_av.png"
+    },
+    "notification_av_2x": {
+      "localPath": "mock-media/gog/1485720934/images/notification_av_2x.png",
+      "remoteUrl": "https://images-4.gog-statics.com/29aa3744ca03bd9ee530022b3c27ba1b54fd55b8410039d7f09dc8647cc0830e_menu_notification_av2.png"
+    },
+    "logo": {
+      "localPath": "mock-media/gog/1485720934/images/logo.png",
+      "remoteUrl": "https://images.gog-statics.com/e6448427222c7e63bf376518b9262773ac7187d5e41ad91c3389f3df7245c964.png"
+    },
+    "glx_logo": {
+      "localPath": "mock-media/gog/1485720934/images/glx_logo.jpg",
+      "remoteUrl": "https://images-3.gog-statics.com/326029a858e0e9add303ed2844ec5c460656e62fe4d70cf664868d46477d4f4c_glx_logo.jpg"
+    },
+    "glx_logo_2x": {
+      "localPath": "mock-media/gog/1485720934/images/glx_logo_2x.jpg",
+      "remoteUrl": "https://images-2.gog-statics.com/326029a858e0e9add303ed2844ec5c460656e62fe4d70cf664868d46477d4f4c_glx_logo_2x.jpg"
+    },
+    "box_art": {
+      "localPath": "mock-media/gog/1485720934/images/box_art.jpg",
+      "remoteUrl": "https://images.gog-statics.com/8b8b632cdfd9ab96c673ba9691043024372385eda1639b8dd33e4a529b62f1d8.jpg"
+    },
+    "product_card": {
+      "localPath": "mock-media/gog/1485720934/images/product_card.png",
+      "remoteUrl": "https://images.gog-statics.com/326029a858e0e9add303ed2844ec5c460656e62fe4d70cf664868d46477d4f4c_product_630_2x.png"
+    },
+    "background": {
+      "localPath": "mock-media/gog/1485720934/images/background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/b512f61f53e736018039cd207a17025f7e9b07cc773b7ebfebdc32d99b4d2299.jpg"
+    },
+    "galaxy_background": {
+      "localPath": "mock-media/gog/1485720934/images/galaxy_background.jpg",
+      "remoteUrl": "https://images.gog-statics.com/97a6101969f6f44ad52f2f57a60a8fe373e65e4536933d5b346d77b8a175b143.jpg"
+    }
+  },
+  "screenshots": [
+    {
+      "index": 1,
+      "localPath": "mock-media/gog/1485720934/screenshots/01.jpg",
+      "remoteUrl": "https://images.gog-statics.com/e9a8457099d4ae8109835ae3aef947e7c94558ab84a17fb5fedf4bf6a63a708b_1600.jpg"
+    },
+    {
+      "index": 2,
+      "localPath": "mock-media/gog/1485720934/screenshots/02.jpg",
+      "remoteUrl": "https://images.gog-statics.com/ba82dec4085b8912c751dcd0c6e6b3373e4394604b35278c112f4239eaded822_1600.jpg"
+    },
+    {
+      "index": 3,
+      "localPath": "mock-media/gog/1485720934/screenshots/03.jpg",
+      "remoteUrl": "https://images.gog-statics.com/48372fdc3a6982fbd9bb1f0aba4216ef2f9cac831031f0cb25be98644446059f_1600.jpg"
+    },
+    {
+      "index": 4,
+      "localPath": "mock-media/gog/1485720934/screenshots/04.jpg",
+      "remoteUrl": "https://images.gog-statics.com/e29847188050043f17e8e6d4f05c8488a3e36b697975818d15f8f217d6b64cc6_1600.jpg"
+    },
+    {
+      "index": 5,
+      "localPath": "mock-media/gog/1485720934/screenshots/05.jpg",
+      "remoteUrl": "https://images.gog-statics.com/c78fcdd4ec480aaf6a92baa0642ece3efd17523c6e53c8f95d545e16462f0352_1600.jpg"
+    },
+    {
+      "index": 6,
+      "localPath": "mock-media/gog/1485720934/screenshots/06.jpg",
+      "remoteUrl": "https://images.gog-statics.com/6bebfde34ade28a2e3079a8e0a95bcf946b77883a3d42a1fd49073f59c0d7381_1600.jpg"
+    },
+    {
+      "index": 7,
+      "localPath": "mock-media/gog/1485720934/screenshots/07.jpg",
+      "remoteUrl": "https://images.gog-statics.com/3b32fb86da767d42b82c39542278a0e8e1373f07a5179c030b2062031228368a_1600.jpg"
+    },
+    {
+      "index": 8,
+      "localPath": "mock-media/gog/1485720934/screenshots/08.jpg",
+      "remoteUrl": "https://images.gog-statics.com/e28363b5ae716e7ac4a4d9746882a2a220282a9938773ab082d57fdeb43821c5_1600.jpg"
+    },
+    {
+      "index": 9,
+      "localPath": "mock-media/gog/1485720934/screenshots/09.jpg",
+      "remoteUrl": "https://images.gog-statics.com/2023b1f863fd2e939f23b352fe2a1941a77f5fdd0dbccb92f1459a41bed7abe4_1600.jpg"
+    },
+    {
+      "index": 10,
+      "localPath": "mock-media/gog/1485720934/screenshots/10.jpg",
+      "remoteUrl": "https://images.gog-statics.com/537ea186282d35fe7cf9bc40860d316cf022047cd1557792305834eed906dae5_1600.jpg"
+    },
+    {
+      "index": 11,
+      "localPath": "mock-media/gog/1485720934/screenshots/11.jpg",
+      "remoteUrl": "https://images.gog-statics.com/1f55407045d438acfba5459e52f9c414086a2bf3e30b37cb38fcdca2bbca1f62_1600.jpg"
+    },
+    {
+      "index": 12,
+      "localPath": "mock-media/gog/1485720934/screenshots/12.jpg",
+      "remoteUrl": "https://images.gog-statics.com/48bd1afc24024b0034bf1f5d58aaac1fbd2cfe6e9d6648739e1318599952435d_1600.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "index": 1,
+      "provider": "youtube",
+      "videoId": "Fm5dvk2BkcQ",
+      "watchUrl": "https://www.youtube.com/watch?v=Fm5dvk2BkcQ",
+      "embedUrl": "https://www.youtube.com/embed/Fm5dvk2BkcQ?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1485720934/videos/thumb_01.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/Fm5dvk2BkcQ/hqdefault.jpg"
+    },
+    {
+      "index": 2,
+      "provider": "youtube",
+      "videoId": "CjXj3zQoRtU",
+      "watchUrl": "https://www.youtube.com/watch?v=CjXj3zQoRtU",
+      "embedUrl": "https://www.youtube.com/embed/CjXj3zQoRtU?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1485720934/videos/thumb_02.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/CjXj3zQoRtU/hqdefault.jpg"
+    },
+    {
+      "index": 3,
+      "provider": "youtube",
+      "videoId": "0AJtNECnTeM",
+      "watchUrl": "https://www.youtube.com/watch?v=0AJtNECnTeM",
+      "embedUrl": "https://www.youtube.com/embed/0AJtNECnTeM?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1485720934/videos/thumb_03.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/0AJtNECnTeM/hqdefault.jpg"
+    },
+    {
+      "index": 4,
+      "provider": "youtube",
+      "videoId": "xvUjAW-4FQc",
+      "watchUrl": "https://www.youtube.com/watch?v=xvUjAW-4FQc",
+      "embedUrl": "https://www.youtube.com/embed/xvUjAW-4FQc?rel=0&modestbranding=1",
+      "thumbnailLocalPath": "mock-media/gog/1485720934/videos/thumb_04.jpg",
+      "thumbnailRemoteUrl": "https://img.youtube.com/vi/xvUjAW-4FQc/hqdefault.jpg"
+    }
+  ],
+  "ambientVideo": {
+    "localPath": "mock-media/gog/1485720934/videos/ambient_30s.mp4",
+    "youtubeId": "Fm5dvk2BkcQ",
+    "embedUrl": "https://www.youtube.com/embed/Fm5dvk2BkcQ?rel=0&modestbranding=1",
+    "hasLocalFile": true,
+    "clipSeconds": 30
+  }
+}
