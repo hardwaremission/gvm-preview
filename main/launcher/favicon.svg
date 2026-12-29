@@ -1,15 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="gvmBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0c1322" />
-      <stop offset="100%" stop-color="#060912" />
-    </linearGradient>
-    <linearGradient id="gvmAccent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#72beff" />
-      <stop offset="100%" stop-color="#2563eb" />
-    </linearGradient>
-  </defs>
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#gvmBg)" stroke="rgba(255,255,255,0.2)" stroke-width="2" />
-  <rect x="9" y="16" width="46" height="32" rx="8" fill="url(#gvmAccent)" />
-  <text x="32" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="18" letter-spacing="1" fill="#ffffff">GVM</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <path
+    d="M 106.14 24 Q 120 16 133.86 24 L 196.21 60 Q 210.07 68 210.07 84 L 210.07 156 Q 210.07 172 196.21 180 L 133.86 216 Q 120 224 106.14 216 L 43.79 180 Q 29.93 172 29.93 156 L 29.93 84 Q 29.93 68 43.79 60 Z"
+    fill="#0C1421"
+    stroke="#1FB4F8"
+    stroke-width="11.5"
+    stroke-linejoin="round"
+  />
+  <path d="M 82 70 Q 82 58 92.5 64 L 160 103 L 136 117 L 82 86 Z" fill="#22B8FA" />
+  <path d="M 82 95 L 106 109 L 106 171 L 92.5 178 Q 82 184 82 172 Z" fill="#22B8FA" />
+  <path d="M 114 140 L 168 109 L 178.5 115 Q 189 121 178.5 127 L 114 164 Z" fill="#1E5BF0" />
 </svg>
