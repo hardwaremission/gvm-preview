@@ -1,0 +1,532 @@
+{
+  "id": 1807117822,
+  "title": "Clair Obscur: Expedition 33 Deluxe Edition",
+  "purchase_link": "https://www.gog.com/en/checkout/manual/clair_obscur_expedition_33_deluxe_edition",
+  "slug": "clair_obscur_expedition_33_deluxe_edition",
+  "content_system_compatibility": {
+    "windows": true,
+    "osx": false,
+    "linux": false
+  },
+  "languages": {
+    "ar": "العربية",
+    "br": "Português do Brasil",
+    "cn": "中文",
+    "cz": "český",
+    "de": "Deutsch",
+    "en": "English",
+    "es": "español",
+    "es_mx": "Español (AL)",
+    "fr": "français",
+    "id": "bahasa Indonesia",
+    "it": "italiano",
+    "jp": "日本語",
+    "ko": "한국어",
+    "pl": "polski",
+    "ru": "русский",
+    "th": "ไทย",
+    "tr": "Türkçe",
+    "uk": "yкраїнська",
+    "vi": "Tiếng Việt",
+    "zh": "中文(繁體)"
+  },
+  "links": {
+    "purchase_link": "https://www.gog.com/en/checkout/manual/clair_obscur_expedition_33_deluxe_edition",
+    "product_card": "https://www.gog.com/game/clair_obscur_expedition_33_deluxe_edition",
+    "support": "https://www.gog.com/support/clair_obscur_expedition_33_deluxe_edition",
+    "forum": "https://www.gog.com/forum/clair_obscur_expedition_33"
+  },
+  "in_development": {
+    "active": false,
+    "until": null
+  },
+  "is_secret": false,
+  "is_installable": true,
+  "game_type": "pack",
+  "is_pre_order": false,
+  "release_date": "2025-09-25T14:59:00+0200",
+  "images": {
+    "background": "//images-4.gog-statics.com/b98b4566ebfcf95940c8f0dc3f3f2c6d1458288a122960a7e90f697df7c3f232.jpg",
+    "logo": "//images-2.gog-statics.com/f66f749512143551ca5ec14c442522954cf5dc5677952c2d59130aa27cf6733a_glx_logo.jpg",
+    "logo2x": "//images-2.gog-statics.com/f66f749512143551ca5ec14c442522954cf5dc5677952c2d59130aa27cf6733a_glx_logo_2x.jpg",
+    "sidebarIcon": null,
+    "sidebarIcon2x": null,
+    "menuNotificationAv": null,
+    "menuNotificationAv2": null
+  },
+  "dlcs": {
+    "products": [
+      {
+        "id": 1709801985,
+        "link": "https://api.gog.com/products/1709801985",
+        "expanded_link": "https://api.gog.com/products/1709801985?expand=downloads,expanded_dlcs,description,screenshots,videos,related_products,changelog"
+      }
+    ],
+    "all_products_url": "https://api.gog.com/products?ids=1709801985",
+    "expanded_all_products_url": "https://api.gog.com/products?ids=1709801985&expand=downloads,expanded_dlcs,description,screenshots,videos,related_products,changelog"
+  },
+  "downloads": {
+    "installers": [],
+    "patches": [],
+    "language_packs": [],
+    "bonus_content": []
+  },
+  "expanded_dlcs": [
+    {
+      "id": 1709801985,
+      "title": "Clair Obscur: Expedition 33 - Deluxe Edition Upgrade",
+      "purchase_link": "https://www.gog.com/en/checkout/manual/clair_obscur_expedition_33_deluxe_edition_upgrade",
+      "slug": "clair_obscur_expedition_33_deluxe_edition_upgrade",
+      "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+      },
+      "languages": {
+        "ar": "العربية",
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "cz": "český",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "es_mx": "Español (AL)",
+        "fr": "français",
+        "id": "bahasa Indonesia",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский",
+        "th": "ไทย",
+        "tr": "Türkçe",
+        "uk": "yкраїнська",
+        "vi": "Tiếng Việt",
+        "zh": "中文(繁體)"
+      },
+      "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/clair_obscur_expedition_33_deluxe_edition_upgrade",
+        "product_card": "https://www.gog.com/game/clair_obscur_expedition_33_deluxe_edition_upgrade",
+        "support": "https://www.gog.com/support/clair_obscur_expedition_33_deluxe_edition_upgrade",
+        "forum": "https://www.gog.com/forum/clair_obscur_expedition_33"
+      },
+      "in_development": {
+        "active": false,
+        "until": null
+      },
+      "is_secret": false,
+      "is_installable": true,
+      "game_type": "dlc",
+      "is_pre_order": false,
+      "release_date": "2025-09-25T14:59:00+0200",
+      "images": {
+        "background": "//images-2.gog-statics.com/35f641fac55cfcae7fe347b5fa7a9784e53b244c39da3a4f4369001491603b3d.jpg",
+        "logo": "//images-3.gog-statics.com/fa1285c22026c4fe8690ddbeaabd327dfb1a021b9faeade4ee647478d53014ae_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/fa1285c22026c4fe8690ddbeaabd327dfb1a021b9faeade4ee647478d53014ae_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/c9ac642f07fbeda4b4c7561f344a323a7ff7eef8bde2c00b4b4f615c5b6e5535_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/c9ac642f07fbeda4b4c7561f344a323a7ff7eef8bde2c00b4b4f615c5b6e5535_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/c9ac642f07fbeda4b4c7561f344a323a7ff7eef8bde2c00b4b4f615c5b6e5535_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/c9ac642f07fbeda4b4c7561f344a323a7ff7eef8bde2c00b4b4f615c5b6e5535_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/c9ac642f07fbeda4b4c7561f344a323a7ff7eef8bde2c00b4b4f615c5b6e5535.png"
+      },
+      "downloads": {
+        "installers": [
+          {
+            "id": "installer_windows_en",
+            "name": "Clair Obscur: Expedition 33 - Deluxe Edition Upgrade",
+            "os": "windows",
+            "language": "en",
+            "language_full": "English",
+            "version": "1.5.6 68322 GOG",
+            "total_size": 5242880,
+            "files": [
+              {
+                "id": "en1installer0",
+                "size": 5242880,
+                "downlink": "https://api.gog.com/products/1709801985/downlink/installer/en1installer0"
+              }
+            ]
+          }
+        ],
+        "patches": [],
+        "language_packs": [],
+        "bonus_content": []
+      }
+    }
+  ],
+  "description": {
+    "lead": "<p class=\"module\" style=\"box-shadow:0 1px 5px rgba(217,186,42);\">'Thank You' 1.5 Update Available Now!</p><br>\n\n<p>\n<img src=\"https://items.gog.com/clair_obscur_expedition_33_deluxe_edition/d304ce4ba7e7cedefd318494e0bcb81c-2e-avif-cb639.png\">\n</p>\n<h4>The Deluxe Edition includes:<br>\n </h4><ul>\n\t<li>Clair Obscur: Expedition 33 Base Game</li>\n\t<li>The “Flowers” Collection - Six outfits and hairstyles inspired by the Flowers of Lumière, along with six additional “Gommage” outfit variations. One for each playable character.</li>\n\t<li>“Clair” - A custom outfit for Maelle</li>\n\t<li>“Obscur” - A custom outfit for Gustave</li>\n</ul>\n<p>\n  \n</p>\n",
+    "full": "<p class=\"module\" style=\"box-shadow:0 1px 5px rgba(217,186,42);\">'Thank You' 1.5 Update Available Now!</p><br>\n\n<p>\n<img src=\"https://items.gog.com/clair_obscur_expedition_33_deluxe_edition/d304ce4ba7e7cedefd318494e0bcb81c-2e-avif-cb639.png\">\n</p>\n<h4>The Deluxe Edition includes:<br>\n </h4><ul>\n\t<li>Clair Obscur: Expedition 33 Base Game</li>\n\t<li>The “Flowers” Collection - Six outfits and hairstyles inspired by the Flowers of Lumière, along with six additional “Gommage” outfit variations. One for each playable character.</li>\n\t<li>“Clair” - A custom outfit for Maelle</li>\n\t<li>“Obscur” - A custom outfit for Gustave</li>\n</ul>\n<p>\n  \n</p>\n\n<br>\n<ul><li>product_feature_1807117822</li></ul>",
+    "whats_cool_about_it": "product_feature_1807117822"
+  },
+  "screenshots": [
+    {
+      "image_id": "4030d55b7064a836d64be1dfa7b0c8a6bce706c0d49fd8609cee549a3a5ae346",
+      "formatter_template_url": "https://images-3.gog-statics.com/4030d55b7064a836d64be1dfa7b0c8a6bce706c0d49fd8609cee549a3a5ae346_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/4030d55b7064a836d64be1dfa7b0c8a6bce706c0d49fd8609cee549a3a5ae346_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/4030d55b7064a836d64be1dfa7b0c8a6bce706c0d49fd8609cee549a3a5ae346_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/4030d55b7064a836d64be1dfa7b0c8a6bce706c0d49fd8609cee549a3a5ae346_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/4030d55b7064a836d64be1dfa7b0c8a6bce706c0d49fd8609cee549a3a5ae346_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/4030d55b7064a836d64be1dfa7b0c8a6bce706c0d49fd8609cee549a3a5ae346_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/4030d55b7064a836d64be1dfa7b0c8a6bce706c0d49fd8609cee549a3a5ae346_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "224f82355ec337fd789ae67ddb7b11610965bcc7104721c3ba7097ba3291cfa2",
+      "formatter_template_url": "https://images-1.gog-statics.com/224f82355ec337fd789ae67ddb7b11610965bcc7104721c3ba7097ba3291cfa2_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/224f82355ec337fd789ae67ddb7b11610965bcc7104721c3ba7097ba3291cfa2_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/224f82355ec337fd789ae67ddb7b11610965bcc7104721c3ba7097ba3291cfa2_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/224f82355ec337fd789ae67ddb7b11610965bcc7104721c3ba7097ba3291cfa2_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/224f82355ec337fd789ae67ddb7b11610965bcc7104721c3ba7097ba3291cfa2_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/224f82355ec337fd789ae67ddb7b11610965bcc7104721c3ba7097ba3291cfa2_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/224f82355ec337fd789ae67ddb7b11610965bcc7104721c3ba7097ba3291cfa2_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "3bb0b7a6f51e96ecd856a70183bbaeb99922d9fdccb913984921f9ef2b755bf1",
+      "formatter_template_url": "https://images-4.gog-statics.com/3bb0b7a6f51e96ecd856a70183bbaeb99922d9fdccb913984921f9ef2b755bf1_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/3bb0b7a6f51e96ecd856a70183bbaeb99922d9fdccb913984921f9ef2b755bf1_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/3bb0b7a6f51e96ecd856a70183bbaeb99922d9fdccb913984921f9ef2b755bf1_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/3bb0b7a6f51e96ecd856a70183bbaeb99922d9fdccb913984921f9ef2b755bf1_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/3bb0b7a6f51e96ecd856a70183bbaeb99922d9fdccb913984921f9ef2b755bf1_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/3bb0b7a6f51e96ecd856a70183bbaeb99922d9fdccb913984921f9ef2b755bf1_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/3bb0b7a6f51e96ecd856a70183bbaeb99922d9fdccb913984921f9ef2b755bf1_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "e8ba8f3cdf8422ea6b354093ca83868757f7ce3f5968b8d21153b985796b923b",
+      "formatter_template_url": "https://images-4.gog-statics.com/e8ba8f3cdf8422ea6b354093ca83868757f7ce3f5968b8d21153b985796b923b_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/e8ba8f3cdf8422ea6b354093ca83868757f7ce3f5968b8d21153b985796b923b_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/e8ba8f3cdf8422ea6b354093ca83868757f7ce3f5968b8d21153b985796b923b_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/e8ba8f3cdf8422ea6b354093ca83868757f7ce3f5968b8d21153b985796b923b_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/e8ba8f3cdf8422ea6b354093ca83868757f7ce3f5968b8d21153b985796b923b_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/e8ba8f3cdf8422ea6b354093ca83868757f7ce3f5968b8d21153b985796b923b_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/e8ba8f3cdf8422ea6b354093ca83868757f7ce3f5968b8d21153b985796b923b_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "d0b158d4821cb31bb27c33c16727e16dcbc392c1ad1cf32bee913c81b041dde8",
+      "formatter_template_url": "https://images-3.gog-statics.com/d0b158d4821cb31bb27c33c16727e16dcbc392c1ad1cf32bee913c81b041dde8_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/d0b158d4821cb31bb27c33c16727e16dcbc392c1ad1cf32bee913c81b041dde8_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/d0b158d4821cb31bb27c33c16727e16dcbc392c1ad1cf32bee913c81b041dde8_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/d0b158d4821cb31bb27c33c16727e16dcbc392c1ad1cf32bee913c81b041dde8_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/d0b158d4821cb31bb27c33c16727e16dcbc392c1ad1cf32bee913c81b041dde8_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/d0b158d4821cb31bb27c33c16727e16dcbc392c1ad1cf32bee913c81b041dde8_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/d0b158d4821cb31bb27c33c16727e16dcbc392c1ad1cf32bee913c81b041dde8_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "398b3fc94000c1c1f6dfc7b5664fa67a4ab45ac3c8c56432243325140be43f01",
+      "formatter_template_url": "https://images-4.gog-statics.com/398b3fc94000c1c1f6dfc7b5664fa67a4ab45ac3c8c56432243325140be43f01_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/398b3fc94000c1c1f6dfc7b5664fa67a4ab45ac3c8c56432243325140be43f01_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/398b3fc94000c1c1f6dfc7b5664fa67a4ab45ac3c8c56432243325140be43f01_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/398b3fc94000c1c1f6dfc7b5664fa67a4ab45ac3c8c56432243325140be43f01_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/398b3fc94000c1c1f6dfc7b5664fa67a4ab45ac3c8c56432243325140be43f01_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/398b3fc94000c1c1f6dfc7b5664fa67a4ab45ac3c8c56432243325140be43f01_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/398b3fc94000c1c1f6dfc7b5664fa67a4ab45ac3c8c56432243325140be43f01_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "0381a6338cc68ae26f2ad6bfde431a0045d202aa5bbb5456523ac7b1b1c60108",
+      "formatter_template_url": "https://images-2.gog-statics.com/0381a6338cc68ae26f2ad6bfde431a0045d202aa5bbb5456523ac7b1b1c60108_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/0381a6338cc68ae26f2ad6bfde431a0045d202aa5bbb5456523ac7b1b1c60108_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/0381a6338cc68ae26f2ad6bfde431a0045d202aa5bbb5456523ac7b1b1c60108_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/0381a6338cc68ae26f2ad6bfde431a0045d202aa5bbb5456523ac7b1b1c60108_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/0381a6338cc68ae26f2ad6bfde431a0045d202aa5bbb5456523ac7b1b1c60108_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/0381a6338cc68ae26f2ad6bfde431a0045d202aa5bbb5456523ac7b1b1c60108_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/0381a6338cc68ae26f2ad6bfde431a0045d202aa5bbb5456523ac7b1b1c60108_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "f3d692a0b61743a530bcd20d9c08d8bf2d8d56f39838b856913c53e58d09eeb1",
+      "formatter_template_url": "https://images-2.gog-statics.com/f3d692a0b61743a530bcd20d9c08d8bf2d8d56f39838b856913c53e58d09eeb1_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/f3d692a0b61743a530bcd20d9c08d8bf2d8d56f39838b856913c53e58d09eeb1_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/f3d692a0b61743a530bcd20d9c08d8bf2d8d56f39838b856913c53e58d09eeb1_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/f3d692a0b61743a530bcd20d9c08d8bf2d8d56f39838b856913c53e58d09eeb1_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/f3d692a0b61743a530bcd20d9c08d8bf2d8d56f39838b856913c53e58d09eeb1_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/f3d692a0b61743a530bcd20d9c08d8bf2d8d56f39838b856913c53e58d09eeb1_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/f3d692a0b61743a530bcd20d9c08d8bf2d8d56f39838b856913c53e58d09eeb1_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "90402fdebd1bd0f1f9aea0be77ab598290080dec4ae704b5932b15d083c51f03",
+      "formatter_template_url": "https://images-3.gog-statics.com/90402fdebd1bd0f1f9aea0be77ab598290080dec4ae704b5932b15d083c51f03_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/90402fdebd1bd0f1f9aea0be77ab598290080dec4ae704b5932b15d083c51f03_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/90402fdebd1bd0f1f9aea0be77ab598290080dec4ae704b5932b15d083c51f03_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/90402fdebd1bd0f1f9aea0be77ab598290080dec4ae704b5932b15d083c51f03_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/90402fdebd1bd0f1f9aea0be77ab598290080dec4ae704b5932b15d083c51f03_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/90402fdebd1bd0f1f9aea0be77ab598290080dec4ae704b5932b15d083c51f03_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/90402fdebd1bd0f1f9aea0be77ab598290080dec4ae704b5932b15d083c51f03_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "7c0ecd3b3a810c9ca12b377ca880b5a01698908b566af9e9a8b42b413fbbd65b",
+      "formatter_template_url": "https://images-1.gog-statics.com/7c0ecd3b3a810c9ca12b377ca880b5a01698908b566af9e9a8b42b413fbbd65b_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/7c0ecd3b3a810c9ca12b377ca880b5a01698908b566af9e9a8b42b413fbbd65b_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/7c0ecd3b3a810c9ca12b377ca880b5a01698908b566af9e9a8b42b413fbbd65b_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/7c0ecd3b3a810c9ca12b377ca880b5a01698908b566af9e9a8b42b413fbbd65b_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/7c0ecd3b3a810c9ca12b377ca880b5a01698908b566af9e9a8b42b413fbbd65b_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/7c0ecd3b3a810c9ca12b377ca880b5a01698908b566af9e9a8b42b413fbbd65b_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/7c0ecd3b3a810c9ca12b377ca880b5a01698908b566af9e9a8b42b413fbbd65b_ggvgl_2x.jpg"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "video_url": "https://www.youtube.com/embed/mfWvfVi5hVQ?wmode=opaque&rel=0",
+      "thumbnail_url": "https://img.youtube.com/vi/mfWvfVi5hVQ/hqdefault.jpg",
+      "provider": "youtube"
+    }
+  ],
+  "related_products": [
+    {
+      "id": 1709801985,
+      "title": "Clair Obscur: Expedition 33 - Deluxe Edition Upgrade",
+      "purchase_link": "https://www.gog.com/en/checkout/manual/clair_obscur_expedition_33_deluxe_edition_upgrade",
+      "slug": "clair_obscur_expedition_33_deluxe_edition_upgrade",
+      "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+      },
+      "languages": {
+        "ar": "العربية",
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "cz": "český",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "es_mx": "Español (AL)",
+        "fr": "français",
+        "id": "bahasa Indonesia",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский",
+        "th": "ไทย",
+        "tr": "Türkçe",
+        "uk": "yкраїнська",
+        "vi": "Tiếng Việt",
+        "zh": "中文(繁體)"
+      },
+      "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/clair_obscur_expedition_33_deluxe_edition_upgrade",
+        "product_card": "https://www.gog.com/game/clair_obscur_expedition_33_deluxe_edition_upgrade",
+        "support": "https://www.gog.com/support/clair_obscur_expedition_33_deluxe_edition_upgrade",
+        "forum": "https://www.gog.com/forum/clair_obscur_expedition_33"
+      },
+      "in_development": {
+        "active": false,
+        "until": null
+      },
+      "is_secret": false,
+      "is_installable": true,
+      "game_type": "dlc",
+      "is_pre_order": false,
+      "release_date": "2025-09-25T14:59:00+0200",
+      "images": {
+        "background": "//images-2.gog-statics.com/35f641fac55cfcae7fe347b5fa7a9784e53b244c39da3a4f4369001491603b3d.jpg",
+        "logo": "//images-3.gog-statics.com/fa1285c22026c4fe8690ddbeaabd327dfb1a021b9faeade4ee647478d53014ae_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/fa1285c22026c4fe8690ddbeaabd327dfb1a021b9faeade4ee647478d53014ae_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/c9ac642f07fbeda4b4c7561f344a323a7ff7eef8bde2c00b4b4f615c5b6e5535_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/c9ac642f07fbeda4b4c7561f344a323a7ff7eef8bde2c00b4b4f615c5b6e5535_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/c9ac642f07fbeda4b4c7561f344a323a7ff7eef8bde2c00b4b4f615c5b6e5535_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/c9ac642f07fbeda4b4c7561f344a323a7ff7eef8bde2c00b4b4f615c5b6e5535_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/c9ac642f07fbeda4b4c7561f344a323a7ff7eef8bde2c00b4b4f615c5b6e5535.png"
+      }
+    }
+  ],
+  "changelog": null
+}

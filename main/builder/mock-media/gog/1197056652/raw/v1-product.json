@@ -1,0 +1,539 @@
+{
+  "id": 1197056652,
+  "title": "Warhammer 40,000: Space Marine - Master Crafted Edition",
+  "purchase_link": "https://www.gog.com/en/checkout/manual/warhammer_40000_space_marine_master_crafted_edition",
+  "slug": "warhammer_40000_space_marine_master_crafted_edition",
+  "content_system_compatibility": {
+    "windows": true,
+    "osx": false,
+    "linux": false
+  },
+  "languages": {
+    "cz": "český",
+    "de": "Deutsch",
+    "en": "English",
+    "es": "español",
+    "fr": "français",
+    "it": "italiano",
+    "nl": "nederlands",
+    "pl": "polski"
+  },
+  "links": {
+    "purchase_link": "https://www.gog.com/en/checkout/manual/warhammer_40000_space_marine_master_crafted_edition",
+    "product_card": "https://www.gog.com/game/warhammer_40000_space_marine_master_crafted_edition",
+    "support": "https://www.gog.com/support/warhammer_40000_space_marine_master_crafted_edition",
+    "forum": "https://www.gog.com/forum/warhammer_40000_space_marine_master_crafted_edition"
+  },
+  "in_development": {
+    "active": false,
+    "until": null
+  },
+  "is_secret": false,
+  "is_installable": true,
+  "game_type": "game",
+  "is_pre_order": false,
+  "release_date": "2025-06-10T15:50:00+0200",
+  "images": {
+    "background": "//images-3.gog-statics.com/2ad6945b16ce19ca4c1157cb90125a8b0dc7d9d852b0660370915cf9f797b589.jpg",
+    "logo": "//images-3.gog-statics.com/8ef7517b5bb9e81386a5681c0fafb960bfe67eb1a47bb2027a6bc72f76326a73_glx_logo.jpg",
+    "logo2x": "//images-2.gog-statics.com/8ef7517b5bb9e81386a5681c0fafb960bfe67eb1a47bb2027a6bc72f76326a73_glx_logo_2x.jpg",
+    "sidebarIcon": "//images-3.gog-statics.com/b11efed8090742c3a2aaf4255d86a3a4c6389902a91e87c673b85d69740c8a7c_sbicon.png",
+    "sidebarIcon2x": "//images-1.gog-statics.com/b11efed8090742c3a2aaf4255d86a3a4c6389902a91e87c673b85d69740c8a7c_sbicon_2x.png",
+    "menuNotificationAv": "//images-1.gog-statics.com/b11efed8090742c3a2aaf4255d86a3a4c6389902a91e87c673b85d69740c8a7c_menu_notification_av.png",
+    "menuNotificationAv2": "//images-1.gog-statics.com/b11efed8090742c3a2aaf4255d86a3a4c6389902a91e87c673b85d69740c8a7c_menu_notification_av2.png",
+    "icon": "//images-2.gog-statics.com/b11efed8090742c3a2aaf4255d86a3a4c6389902a91e87c673b85d69740c8a7c.png"
+  },
+  "dlcs": [],
+  "downloads": {
+    "installers": [
+      {
+        "id": "installer_windows_en",
+        "name": "Warhammer 40,000: Space Marine - Master Crafted Edition",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "4326",
+        "total_size": 45803896832,
+        "files": [
+          {
+            "id": "en1installer0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/installer/en1installer0"
+          },
+          {
+            "id": "en1installer1",
+            "size": 4292870144,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/installer/en1installer1"
+          },
+          {
+            "id": "en1installer10",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/installer/en1installer10"
+          },
+          {
+            "id": "en1installer11",
+            "size": 2864709632,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/installer/en1installer11"
+          },
+          {
+            "id": "en1installer2",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/installer/en1installer2"
+          },
+          {
+            "id": "en1installer3",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/installer/en1installer3"
+          },
+          {
+            "id": "en1installer4",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/installer/en1installer4"
+          },
+          {
+            "id": "en1installer5",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/installer/en1installer5"
+          },
+          {
+            "id": "en1installer6",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/installer/en1installer6"
+          },
+          {
+            "id": "en1installer7",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/installer/en1installer7"
+          },
+          {
+            "id": "en1installer8",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/installer/en1installer8"
+          },
+          {
+            "id": "en1installer9",
+            "size": 4293918720,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/installer/en1installer9"
+          }
+        ]
+      }
+    ],
+    "patches": [
+      {
+        "id": "en1patch0",
+        "name": "Patch (4184a to 4326)",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "4326",
+        "total_size": 1048576,
+        "files": [
+          {
+            "id": "en1patch0",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/patch/en1patch0"
+          }
+        ]
+      },
+      {
+        "id": "en1patch1",
+        "name": "Patch (4184a to 4326)",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "4326",
+        "total_size": 342884352,
+        "files": [
+          {
+            "id": "en1patch1",
+            "size": 342884352,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/patch/en1patch1"
+          }
+        ]
+      },
+      {
+        "id": "en1patch2",
+        "name": "Patch (3955b to 4184a)",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "4184a",
+        "total_size": 1048576,
+        "files": [
+          {
+            "id": "en1patch2",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/patch/en1patch2"
+          }
+        ]
+      },
+      {
+        "id": "en1patch3",
+        "name": "Patch (3955b to 4184a)",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "4184a",
+        "total_size": 267386880,
+        "files": [
+          {
+            "id": "en1patch3",
+            "size": 267386880,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/patch/en1patch3"
+          }
+        ]
+      },
+      {
+        "id": "en1patch4",
+        "name": "Patch (3764 to 3955b)",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "3955b",
+        "total_size": 1048576,
+        "files": [
+          {
+            "id": "en1patch4",
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/patch/en1patch4"
+          }
+        ]
+      },
+      {
+        "id": "en1patch5",
+        "name": "Patch (3764 to 3955b)",
+        "os": "windows",
+        "language": "en",
+        "language_full": "English",
+        "version": "3955b",
+        "total_size": 661651456,
+        "files": [
+          {
+            "id": "en1patch5",
+            "size": 661651456,
+            "downlink": "https://api.gog.com/products/1197056652/downlink/patch/en1patch5"
+          }
+        ]
+      }
+    ],
+    "language_packs": [],
+    "bonus_content": []
+  },
+  "expanded_dlcs": [],
+  "description": {
+    "lead": "<div style=\"overflow: hidden;\"><a href=\"https://www.gog.com/partner/warhammer\"><img src=\"https://images-4.gog-statics.com/f567e84e7994b05d6ab561d6a44332622ce8765580e3b6cd95a2ece771d83ae1.png\" style=\"margin: 0px 15px 0 5px; float: left; width: 150px\"></a><span style=\"display: block;\"><br><br>\nDiscover the grim dark universes of Warhammer where there is only war. From Warhammer 40,000 to Warhammer Fantasy and more - discover it all on <a href=\"https://www.gog.com/partner/warhammer\"><b>GOG Warhammer Franchise page</b></a>.</span></div><hr><br>\n\n\nWarhammer 40,000: Space Marine returns. Enhanced for a new generation!<br>\nEnjoy quality of life & graphical improvements that take the Warhammer 40,000: Space Marine experience to the next level.<br>\n<br>\n<b>Improvements:</b>\n<ul>\n<li>Higher fidelity & improved textures</li>\n<li>4k Resolution</li>\n<li>Improved character models</li>\n<li>Modernised control scheme + interface overhaul</li>\n<li>Remastered audio</li>\n</ul>\n<br>\nStep into the armor of a relentless Space Marine and use a combination of lethal weaponry to crush overwhelming Ork forces. Immerse yourself in an intense and brutally violent world based on the richest science fantasy ever created.<br>\n<br>\nIn Warhammer 40,000: Space Marine you are captain Titus, a Space Marine of the Ultramarines chapter and a seasoned veteran of countless battles. A millions-strong Ork horde has invaded an Imperial forge world, one of the planet-sized factories where the war machines for humanity's never-ending battle for survival are created. Losing this planet is not an option, but a darker and far more evil threat is lurking large in the shadows of this world. With an Imperial liberation fleet en-route, the Ultramarines are sent in to hold key locations until reinforcements arrive. Captain Titus and a squad of Ultramarine veterans use bolters and chainswords to take the fight to the enemies of mankind.<br>\n<br>\n<b>Warhammer 40,000: Space Marine – Master Crafted Edition includes the original Space Marine game & all DLC:<br>\n<br>\n• Chaos Unleashed Map Pack<br>\n• Dreadnought Assault DLC<br>\n• Iron Hand Veteran Chapter Pack DLC<br>\n• Death Guard Champion Chapter Pack DLC<br>\n• Golden Relic Bolter<br>\n• Golden Relic Chainsword<br>\n• Power Sword<br>\n• Blood Angels Veteran Armour Set<br>\n• Salamanders Veteran Armour Set<br>\n• Alpha Legion Champion Armour Set<br>\n• Legion of the Damned Armour Set<br>\n• Emperor's Elite Pack<br>\n• Traitor Legions Pack</b><br>\n<br>\n<br>\n<b>STORM INTO BATTLE</b><br>\nStep fearlessly into the heart of combat as an unstoppable Space Marine. Never hide, never cower, just purge all that stand in your way.<br>\n<br>\n<br>\n<b>UNLEASH VISIBLE VIOLENT DEATH</b><br>\nUsing an innovative combat system, switch seamlessly from high-caliber ranged weapons to devastating close-combat strikes. Taking out an enemy has never been so satisfying.<br>\n<br>\n<br>\n<b>EXPERIENCE THE GRIM DARKNESS OF WARHAMMER 40,000</b><br>\nJump into a rich universe of awe-inspiring landscapes, deadly enemies, immense battles and ruthless annihilation.<br>\n<br>\n<br>\n<b>TAKE THE BATTLE ONLINE</b><br>\nForm your own Space Marine squad or Chaos Space Marine warband and face off in 8 vs 8 online matches. Gain experience and unlock new weapons and armor to customize the devastator, assault, and tactical marine classes. Supports Cross-Play functionality",
+    "full": "<div style=\"overflow: hidden;\"><a href=\"https://www.gog.com/partner/warhammer\"><img src=\"https://images-4.gog-statics.com/f567e84e7994b05d6ab561d6a44332622ce8765580e3b6cd95a2ece771d83ae1.png\" style=\"margin: 0px 15px 0 5px; float: left; width: 150px\"></a><span style=\"display: block;\"><br><br>\nDiscover the grim dark universes of Warhammer where there is only war. From Warhammer 40,000 to Warhammer Fantasy and more - discover it all on <a href=\"https://www.gog.com/partner/warhammer\"><b>GOG Warhammer Franchise page</b></a>.</span></div><hr><br>\n\n\nWarhammer 40,000: Space Marine returns. Enhanced for a new generation!<br>\nEnjoy quality of life & graphical improvements that take the Warhammer 40,000: Space Marine experience to the next level.<br>\n<br>\n<b>Improvements:</b>\n<ul>\n<li>Higher fidelity & improved textures</li>\n<li>4k Resolution</li>\n<li>Improved character models</li>\n<li>Modernised control scheme + interface overhaul</li>\n<li>Remastered audio</li>\n</ul>\n<br>\nStep into the armor of a relentless Space Marine and use a combination of lethal weaponry to crush overwhelming Ork forces. Immerse yourself in an intense and brutally violent world based on the richest science fantasy ever created.<br>\n<br>\nIn Warhammer 40,000: Space Marine you are captain Titus, a Space Marine of the Ultramarines chapter and a seasoned veteran of countless battles. A millions-strong Ork horde has invaded an Imperial forge world, one of the planet-sized factories where the war machines for humanity's never-ending battle for survival are created. Losing this planet is not an option, but a darker and far more evil threat is lurking large in the shadows of this world. With an Imperial liberation fleet en-route, the Ultramarines are sent in to hold key locations until reinforcements arrive. Captain Titus and a squad of Ultramarine veterans use bolters and chainswords to take the fight to the enemies of mankind.<br>\n<br>\n<b>Warhammer 40,000: Space Marine – Master Crafted Edition includes the original Space Marine game & all DLC:<br>\n<br>\n• Chaos Unleashed Map Pack<br>\n• Dreadnought Assault DLC<br>\n• Iron Hand Veteran Chapter Pack DLC<br>\n• Death Guard Champion Chapter Pack DLC<br>\n• Golden Relic Bolter<br>\n• Golden Relic Chainsword<br>\n• Power Sword<br>\n• Blood Angels Veteran Armour Set<br>\n• Salamanders Veteran Armour Set<br>\n• Alpha Legion Champion Armour Set<br>\n• Legion of the Damned Armour Set<br>\n• Emperor's Elite Pack<br>\n• Traitor Legions Pack</b><br>\n<br>\n<br>\n<b>STORM INTO BATTLE</b><br>\nStep fearlessly into the heart of combat as an unstoppable Space Marine. Never hide, never cower, just purge all that stand in your way.<br>\n<br>\n<br>\n<b>UNLEASH VISIBLE VIOLENT DEATH</b><br>\nUsing an innovative combat system, switch seamlessly from high-caliber ranged weapons to devastating close-combat strikes. Taking out an enemy has never been so satisfying.<br>\n<br>\n<br>\n<b>EXPERIENCE THE GRIM DARKNESS OF WARHAMMER 40,000</b><br>\nJump into a rich universe of awe-inspiring landscapes, deadly enemies, immense battles and ruthless annihilation.<br>\n<br>\n<br>\n<b>TAKE THE BATTLE ONLINE</b><br>\nForm your own Space Marine squad or Chaos Space Marine warband and face off in 8 vs 8 online matches. Gain experience and unlock new weapons and armor to customize the devastator, assault, and tactical marine classes. Supports Cross-Play functionality\n<br>\n<ul><li>product_feature_1197056652</li></ul>",
+    "whats_cool_about_it": "product_feature_1197056652"
+  },
+  "screenshots": [
+    {
+      "image_id": "adb4a4a3a48d7cf4150e3c55520faf0bf61424d7921ed71a8710a1a02506cf44",
+      "formatter_template_url": "https://images-2.gog-statics.com/adb4a4a3a48d7cf4150e3c55520faf0bf61424d7921ed71a8710a1a02506cf44_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/adb4a4a3a48d7cf4150e3c55520faf0bf61424d7921ed71a8710a1a02506cf44_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/adb4a4a3a48d7cf4150e3c55520faf0bf61424d7921ed71a8710a1a02506cf44_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/adb4a4a3a48d7cf4150e3c55520faf0bf61424d7921ed71a8710a1a02506cf44_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/adb4a4a3a48d7cf4150e3c55520faf0bf61424d7921ed71a8710a1a02506cf44_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/adb4a4a3a48d7cf4150e3c55520faf0bf61424d7921ed71a8710a1a02506cf44_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/adb4a4a3a48d7cf4150e3c55520faf0bf61424d7921ed71a8710a1a02506cf44_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "3dcd01b859bc86dcbed3f03b742fa1c52a8d7c8738e672134faea4fb4a62eb42",
+      "formatter_template_url": "https://images-2.gog-statics.com/3dcd01b859bc86dcbed3f03b742fa1c52a8d7c8738e672134faea4fb4a62eb42_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/3dcd01b859bc86dcbed3f03b742fa1c52a8d7c8738e672134faea4fb4a62eb42_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/3dcd01b859bc86dcbed3f03b742fa1c52a8d7c8738e672134faea4fb4a62eb42_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/3dcd01b859bc86dcbed3f03b742fa1c52a8d7c8738e672134faea4fb4a62eb42_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/3dcd01b859bc86dcbed3f03b742fa1c52a8d7c8738e672134faea4fb4a62eb42_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/3dcd01b859bc86dcbed3f03b742fa1c52a8d7c8738e672134faea4fb4a62eb42_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/3dcd01b859bc86dcbed3f03b742fa1c52a8d7c8738e672134faea4fb4a62eb42_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "49873a8ddbfd28a32955cec1970733a7bbd2bfdabd4436d9f97e8d115b5fa1bc",
+      "formatter_template_url": "https://images-1.gog-statics.com/49873a8ddbfd28a32955cec1970733a7bbd2bfdabd4436d9f97e8d115b5fa1bc_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/49873a8ddbfd28a32955cec1970733a7bbd2bfdabd4436d9f97e8d115b5fa1bc_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/49873a8ddbfd28a32955cec1970733a7bbd2bfdabd4436d9f97e8d115b5fa1bc_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/49873a8ddbfd28a32955cec1970733a7bbd2bfdabd4436d9f97e8d115b5fa1bc_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/49873a8ddbfd28a32955cec1970733a7bbd2bfdabd4436d9f97e8d115b5fa1bc_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/49873a8ddbfd28a32955cec1970733a7bbd2bfdabd4436d9f97e8d115b5fa1bc_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/49873a8ddbfd28a32955cec1970733a7bbd2bfdabd4436d9f97e8d115b5fa1bc_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "fd856b3b3737b83af890f3a406f7155874b39653881f2b57b4309809fde34211",
+      "formatter_template_url": "https://images-1.gog-statics.com/fd856b3b3737b83af890f3a406f7155874b39653881f2b57b4309809fde34211_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/fd856b3b3737b83af890f3a406f7155874b39653881f2b57b4309809fde34211_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/fd856b3b3737b83af890f3a406f7155874b39653881f2b57b4309809fde34211_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/fd856b3b3737b83af890f3a406f7155874b39653881f2b57b4309809fde34211_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/fd856b3b3737b83af890f3a406f7155874b39653881f2b57b4309809fde34211_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/fd856b3b3737b83af890f3a406f7155874b39653881f2b57b4309809fde34211_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/fd856b3b3737b83af890f3a406f7155874b39653881f2b57b4309809fde34211_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "8236e0eb7158bdb6fb4776f8ec08f3933f336c67b61c39930a0c1acaf35d7bb1",
+      "formatter_template_url": "https://images-1.gog-statics.com/8236e0eb7158bdb6fb4776f8ec08f3933f336c67b61c39930a0c1acaf35d7bb1_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/8236e0eb7158bdb6fb4776f8ec08f3933f336c67b61c39930a0c1acaf35d7bb1_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/8236e0eb7158bdb6fb4776f8ec08f3933f336c67b61c39930a0c1acaf35d7bb1_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/8236e0eb7158bdb6fb4776f8ec08f3933f336c67b61c39930a0c1acaf35d7bb1_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/8236e0eb7158bdb6fb4776f8ec08f3933f336c67b61c39930a0c1acaf35d7bb1_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/8236e0eb7158bdb6fb4776f8ec08f3933f336c67b61c39930a0c1acaf35d7bb1_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/8236e0eb7158bdb6fb4776f8ec08f3933f336c67b61c39930a0c1acaf35d7bb1_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "f60d72d15687fba01a51d57ae66d8cb4391100126142458bf697da253ba396cb",
+      "formatter_template_url": "https://images-3.gog-statics.com/f60d72d15687fba01a51d57ae66d8cb4391100126142458bf697da253ba396cb_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/f60d72d15687fba01a51d57ae66d8cb4391100126142458bf697da253ba396cb_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/f60d72d15687fba01a51d57ae66d8cb4391100126142458bf697da253ba396cb_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/f60d72d15687fba01a51d57ae66d8cb4391100126142458bf697da253ba396cb_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/f60d72d15687fba01a51d57ae66d8cb4391100126142458bf697da253ba396cb_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/f60d72d15687fba01a51d57ae66d8cb4391100126142458bf697da253ba396cb_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/f60d72d15687fba01a51d57ae66d8cb4391100126142458bf697da253ba396cb_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "bb08fdd38e931645883d44adbf4354d5112422a7ab1f52bb1deb8e7fb9101a5d",
+      "formatter_template_url": "https://images-1.gog-statics.com/bb08fdd38e931645883d44adbf4354d5112422a7ab1f52bb1deb8e7fb9101a5d_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/bb08fdd38e931645883d44adbf4354d5112422a7ab1f52bb1deb8e7fb9101a5d_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/bb08fdd38e931645883d44adbf4354d5112422a7ab1f52bb1deb8e7fb9101a5d_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/bb08fdd38e931645883d44adbf4354d5112422a7ab1f52bb1deb8e7fb9101a5d_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/bb08fdd38e931645883d44adbf4354d5112422a7ab1f52bb1deb8e7fb9101a5d_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/bb08fdd38e931645883d44adbf4354d5112422a7ab1f52bb1deb8e7fb9101a5d_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/bb08fdd38e931645883d44adbf4354d5112422a7ab1f52bb1deb8e7fb9101a5d_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "1ec26f1cf527354a6f47d53b2c6ca64d4a5715d6ae7bb27b9c350345fdcd734b",
+      "formatter_template_url": "https://images-3.gog-statics.com/1ec26f1cf527354a6f47d53b2c6ca64d4a5715d6ae7bb27b9c350345fdcd734b_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/1ec26f1cf527354a6f47d53b2c6ca64d4a5715d6ae7bb27b9c350345fdcd734b_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/1ec26f1cf527354a6f47d53b2c6ca64d4a5715d6ae7bb27b9c350345fdcd734b_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/1ec26f1cf527354a6f47d53b2c6ca64d4a5715d6ae7bb27b9c350345fdcd734b_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/1ec26f1cf527354a6f47d53b2c6ca64d4a5715d6ae7bb27b9c350345fdcd734b_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/1ec26f1cf527354a6f47d53b2c6ca64d4a5715d6ae7bb27b9c350345fdcd734b_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/1ec26f1cf527354a6f47d53b2c6ca64d4a5715d6ae7bb27b9c350345fdcd734b_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "ca753bf501dfedcb52bfc800cc0a06cee0e43fec403ce1dcf598971377cf1aa4",
+      "formatter_template_url": "https://images-4.gog-statics.com/ca753bf501dfedcb52bfc800cc0a06cee0e43fec403ce1dcf598971377cf1aa4_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/ca753bf501dfedcb52bfc800cc0a06cee0e43fec403ce1dcf598971377cf1aa4_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/ca753bf501dfedcb52bfc800cc0a06cee0e43fec403ce1dcf598971377cf1aa4_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/ca753bf501dfedcb52bfc800cc0a06cee0e43fec403ce1dcf598971377cf1aa4_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/ca753bf501dfedcb52bfc800cc0a06cee0e43fec403ce1dcf598971377cf1aa4_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/ca753bf501dfedcb52bfc800cc0a06cee0e43fec403ce1dcf598971377cf1aa4_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/ca753bf501dfedcb52bfc800cc0a06cee0e43fec403ce1dcf598971377cf1aa4_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "1406e0e147e488a636f0cdb57399291036dd1a6d733520ab7580ef459b0480d4",
+      "formatter_template_url": "https://images-3.gog-statics.com/1406e0e147e488a636f0cdb57399291036dd1a6d733520ab7580ef459b0480d4_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/1406e0e147e488a636f0cdb57399291036dd1a6d733520ab7580ef459b0480d4_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/1406e0e147e488a636f0cdb57399291036dd1a6d733520ab7580ef459b0480d4_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/1406e0e147e488a636f0cdb57399291036dd1a6d733520ab7580ef459b0480d4_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/1406e0e147e488a636f0cdb57399291036dd1a6d733520ab7580ef459b0480d4_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/1406e0e147e488a636f0cdb57399291036dd1a6d733520ab7580ef459b0480d4_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/1406e0e147e488a636f0cdb57399291036dd1a6d733520ab7580ef459b0480d4_ggvgl_2x.jpg"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "video_url": "https://www.youtube.com/embed/OX2HxgWHuxI?wmode=opaque&rel=0",
+      "thumbnail_url": "https://img.youtube.com/vi/OX2HxgWHuxI/hqdefault.jpg",
+      "provider": "youtube"
+    }
+  ],
+  "related_products": [],
+  "changelog": null
+}

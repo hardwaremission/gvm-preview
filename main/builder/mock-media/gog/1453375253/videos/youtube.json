@@ -1,0 +1,20 @@
+[
+  {
+    "index": 1,
+    "provider": "youtube",
+    "videoId": "UqC_MELvUXQ",
+    "watchUrl": "https://www.youtube.com/watch?v=UqC_MELvUXQ",
+    "embedUrl": "https://www.youtube.com/embed/UqC_MELvUXQ?rel=0&modestbranding=1",
+    "thumbnailLocalPath": "mock-media/gog/1453375253/videos/thumb_01.jpg",
+    "thumbnailRemoteUrl": "https://img.youtube.com/vi/UqC_MELvUXQ/hqdefault.jpg"
+  },
+  {
+    "index": 2,
+    "provider": "youtube",
+    "videoId": "HZ-st7cCrQA",
+    "watchUrl": "https://www.youtube.com/watch?v=HZ-st7cCrQA",
+    "embedUrl": "https://www.youtube.com/embed/HZ-st7cCrQA?rel=0&modestbranding=1",
+    "thumbnailLocalPath": "mock-media/gog/1453375253/videos/thumb_02.jpg",
+    "thumbnailRemoteUrl": "https://img.youtube.com/vi/HZ-st7cCrQA/hqdefault.jpg"
+  }
+]

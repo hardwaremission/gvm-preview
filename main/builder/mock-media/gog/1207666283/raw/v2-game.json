@@ -1,0 +1,582 @@
+{
+  "inDevelopment": {
+    "active": false
+  },
+  "copyrights": "LucasArts, the LucasArts logo, STAR WARS and related properties are trademarks in the United States and/or in other countries of Lucasfilm Ltd. and/or its affiliates. © Lucasfilm Ltd. All rights reserved. Used under Authorization.",
+  "isUsingDosBox": false,
+  "technologies": [],
+  "releaseStatus": "default",
+  "description": "\nChoose Your Path!\n<br><br>\nFour thousand years before the rise of the Galactic Empire, the Republic verges on collapse. Darth Malak , last surviving apprentice of the Dark Lord Revan, has unleashed an invincible Sith armada upon an unsuspecting galaxy.\n<br><br>\nCrushing all resistance, Malak’s war of conquest has left the Jedi Order scattered and vulnerable as countless Knights fall in battle, and many more swear allegiance to the new Sith Master. In the skies above the Outer Rim world of Taris, a Jedi battle fleet engages the forces of Darth Malak in a desperate effort to halt the Sith's galactic domination.\n<br><br>\nHundreds of Jedi Knights have already fallen in battle against the ruthless Sith. You are the last hope of the Jedi Order. Can you master the awesome power of the Force™ on your quest to save the Republic? Or will you fall to the lure of the dark side? Hero or villain, savior or conqueror... you alone will determine the destiny of the entire galaxy!\n<br>\n<ul><li>Learn to use the Force with over 40 different powers and build your own lightsaber.</li><li>Adventure through some of the most popular STAR WARS™ locations, including Tatooine and the Wookiee homeworld Kashyyyk.</li><li>Travel to eight enormous worlds in your own starship, the Ebon Hawk.</li><li>Choose your party from nine customisable characters, including Twi'leks, Droids™ and Wookiees.</li></ul>",
+  "size": 2479,
+  "overview": "\nChoose Your Path!\n<br><br>\nFour thousand years before the rise of the Galactic Empire, the Republic verges on collapse. Darth Malak , last surviving apprentice of the Dark Lord Revan, has unleashed an invincible Sith armada upon an unsuspecting galaxy.\n<br><br>\nCrushing all resistance, Malak’s war of conquest has left the Jedi Order scattered and vulnerable as countless Knights fall in battle, and many more swear allegiance to the new Sith Master. In the skies above the Outer Rim world of Taris, a Jedi battle fleet engages the forces of Darth Malak in a desperate effort to halt the Sith's galactic domination.\n<br><br>\nHundreds of Jedi Knights have already fallen in battle against the ruthless Sith. You are the last hope of the Jedi Order. Can you master the awesome power of the Force™ on your quest to save the Republic? Or will you fall to the lure of the dark side? Hero or villain, savior or conqueror... you alone will determine the destiny of the entire galaxy!\n<br>\n<ul><li>Learn to use the Force with over 40 different powers and build your own lightsaber.</li><li>Adventure through some of the most popular STAR WARS™ locations, including Tatooine and the Wookiee homeworld Kashyyyk.</li><li>Travel to eight enormous worlds in your own starship, the Ebon Hawk.</li><li>Choose your party from nine customisable characters, including Twi'leks, Droids™ and Wookiees.</li></ul>",
+  "featuresDescription": "",
+  "additionalRequirements": "<b>ACCEPTANCE OF <a style=\"color: #999999\" href=\"http://disneytermsofuse.com/ \">TERMS OF USE</a> REQUIRED TO PLAY</b><br><br>Please be advised that Windows 10 operating system will receive frequent hardware driver and software updates following its release; this may affect game compatibility",
+  "_links": {
+    "self": {
+      "href": "https://api.gog.com/v2/games/1207666283?locale=en-US"
+    },
+    "store": {
+      "href": "https://www.gog.com/en/game/star_wars_knights_of_the_old_republic"
+    },
+    "support": {
+      "href": "https://www.gog.com/support/star_wars_knights_of_the_old_republic"
+    },
+    "forum": {
+      "href": "https://www.gog.com/forum/star_wars_knights_of_the_old_republic_series"
+    },
+    "icon": {
+      "href": "https://images.gog-statics.com/a9d1e27c5fc554f76c46a156927f6459dacf52f7f2bbff3a3cd34ab9f53e3c5f.png"
+    },
+    "logo": {
+      "href": "https://images.gog-statics.com/04199f1aa0800ffd184c9499dca22c31b3171f1ab428aa6645fbe9bf90226316.png"
+    },
+    "boxArtImage": {
+      "href": "https://images.gog-statics.com/8554cbd9c3a114d123a7cfdbc7957253b8313950390d1dccb2e9acc2560e1f83.jpg"
+    },
+    "backgroundImage": {
+      "href": "https://images.gog-statics.com/63481cf5d25ccdfa1dfa4e8734521f599e08555e9719f5cdee9cc1ca1e538b20.jpg"
+    },
+    "galaxyBackgroundImage": {
+      "href": "https://images.gog-statics.com/c7ac601683c4f6224afcac953db69f6fcb01245d22ac80873beb9c917727160f.jpg"
+    },
+    "isIncludedInGames": [
+      {
+        "href": "https://api.gog.com/v2/games/1978604535?locale=en-US",
+        "id": 1978604535,
+        "releaseStatus": "unavailable",
+        "isSecret": false
+      }
+    ]
+  },
+  "_embedded": {
+    "product": {
+      "isAvailableForSale": true,
+      "isVisibleInCatalog": true,
+      "isPreorder": false,
+      "isVisibleInAccount": true,
+      "id": 1207666283,
+      "title": "STAR WARS™: Knights of the Old Republic",
+      "isInstallable": true,
+      "globalReleaseDate": "2003-11-19T00:00:00+01:00",
+      "hasProductCard": true,
+      "gogReleaseDate": "2014-10-28T08:00:00+01:00",
+      "category": "GAME",
+      "hasPatrons": false,
+      "hasHowLongToBeatInformation": true,
+      "hasDreamlistStories": true,
+      "hasOpenCriticInformation": true,
+      "hasFaqInformation": true,
+      "isSecret": false,
+      "_links": {
+        "image": {
+          "href": "https://images.gog-statics.com/61a5a59b9feb118d2e2b018de69976e6c0e3c10c5fa7c31a7f922c730b89d5a6_{formatter}.png",
+          "templated": true,
+          "formatters": [
+            "800",
+            "1600",
+            "glx_logo",
+            "glx_logo_2x",
+            "product_630",
+            "product_630_2x"
+          ]
+        },
+        "checkout": {
+          "href": "https://www.gog.com/en/checkout/manual/1207666283"
+        },
+        "prices": {
+          "href": "https://api.gog.com/products/1207666283/prices?countryCode={country}",
+          "templated": true
+        }
+      }
+    },
+    "productType": "GAME",
+    "localizations": [
+      {
+        "_embedded": {
+          "language": {
+            "code": "de",
+            "name": "German"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "de",
+            "name": "German"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "en",
+            "name": "English"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "es",
+            "name": "Spanish"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "fr",
+            "name": "French"
+          },
+          "localizationScope": {
+            "type": "audio"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "fr",
+            "name": "French"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      },
+      {
+        "_embedded": {
+          "language": {
+            "code": "it",
+            "name": "Italian"
+          },
+          "localizationScope": {
+            "type": "text"
+          }
+        }
+      }
+    ],
+    "videos": [
+      {
+        "provider": "youtube",
+        "videoId": "I-pfnPQAUgs",
+        "thumbnailId": "I-pfnPQAUgs",
+        "_links": {
+          "self": {
+            "href": "https://www.youtube.com/embed/I-pfnPQAUgs?wmode=opaque&rel=0"
+          },
+          "thumbnail": {
+            "href": "https://img.youtube.com/vi/I-pfnPQAUgs/hqdefault.jpg"
+          }
+        }
+      }
+    ],
+    "bonuses": [
+      {
+        "id": 36763,
+        "name": "manual",
+        "type": {
+          "name": "manuals",
+          "slug": "manuals"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/9e026d6f35cfa176c015b1eab2199dc2d1a60fe23b7e5339292f8588d6b96b0a_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/6b830d91bacbc2a9be323a88ea8886a090ef966674a73d9c279eae3c52a4826b_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/a7737b4de6a802e48a069a73e05811becb1b8d42a93aba6922b9db9b7fc86f05_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/dae210500f55bba191d6bf019e205deccf1e4996591b7880fbfb88232a35245a_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/33547a664eb880fd6722afaedd498e1706afb279d961ed4e161ea55f69fb2405_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/b2b920200836ae4de2deaaeda43cbf0852389e2806df866ad7758c3844f757d9_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/3fea4d350419a72ba0ec3907824bf43af4641153b7398d37d5aa67d5ff3982dc_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/317012401b8be8c76c0fe0dba0a93a4c75287941cbefce6791ffa2b44f7b3b13_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/9a6961f80ae09008c02fb0c8413d9dc621b6546a6f2e2d3ab3ceccfae3fcf081_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/c3cbd9360fefcc1a8fec522ebaf814243c0afe769f29ba49c7eebfd0ec7006bf_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "https://images.gog-statics.com/40704ad90f332ed4023cc751aba5249631eb00ff0b22b66388fab66fc527c1ad_{formatter}.jpg",
+            "templated": true,
+            "formatters": [
+              "product_card_screenshot_112",
+              "product_card_screenshot_748",
+              "product_card_screenshot_748_2x",
+              "1600"
+            ]
+          }
+        }
+      }
+    ],
+    "publisher": {
+      "name": "Disney",
+      "searchIndex": "disney"
+    },
+    "publishers": [
+      {
+        "name": "Disney",
+        "searchIndex": "disney"
+      }
+    ],
+    "developers": [
+      {
+        "name": "Lucasfilm",
+        "searchIndex": "lucasfilm"
+      }
+    ],
+    "supportedOperatingSystems": [
+      {
+        "operatingSystem": {
+          "name": "windows",
+          "versions": "Windows"
+        },
+        "systemRequirements": [
+          {
+            "type": "minimum",
+            "description": "Windows XP / Vista / 7 / 8 / 10 <br>\nProcessor: Intel Pentium 4 1.8 Ghz or AMD Athlon 1.8 GHz <br>\nMemory: 1 GB <br>\nGraphics:128 MB with Hardware T&L <br>\nDirectX®: Directx 9.0b or better <br>\nHard Drive: 3.5 GB <br>\nSound: Directx 9.0c compatible<br>\nKeyboard & Mouse<br>",
+            "requirements": [
+              {
+                "id": "system",
+                "name": "System:",
+                "description": "Windows XP / Vista / 7 / 8 / 10"
+              },
+              {
+                "id": "processor",
+                "name": "Processor:",
+                "description": "Intel Pentium 4 1.8 Ghz or AMD Athlon 1.8 GHz"
+              },
+              {
+                "id": "memory",
+                "name": "Memory:",
+                "description": "1 GB RAM"
+              },
+              {
+                "id": "graphics",
+                "name": "Graphics:",
+                "description": "128 MB with Hardware T&L"
+              },
+              {
+                "id": "network",
+                "name": "Network:",
+                "description": ""
+              },
+              {
+                "id": "directx",
+                "name": "DirectX:",
+                "description": "9.0b or better"
+              },
+              {
+                "id": "storage",
+                "name": "Storage:",
+                "description": "3.5 GB"
+              },
+              {
+                "id": "sound",
+                "name": "Sound:",
+                "description": "Directx 9.0c compatible"
+              },
+              {
+                "id": "other",
+                "name": "Other:",
+                "description": ""
+              }
+            ]
+          },
+          {
+            "type": "recommended",
+            "description": "",
+            "requirements": []
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": 57,
+        "name": "Role-playing",
+        "level": 1,
+        "slug": "rpg"
+      },
+      {
+        "id": 69,
+        "name": "Adventure",
+        "level": 2,
+        "slug": "adventure"
+      },
+      {
+        "id": 72,
+        "name": "Sci-fi",
+        "level": 3,
+        "slug": "scifi"
+      }
+    ],
+    "properties": [
+      {
+        "name": "Adventure",
+        "slug": "adventure"
+      },
+      {
+        "name": "Fantasy",
+        "slug": "fantasy"
+      },
+      {
+        "name": "Story Rich",
+        "slug": "story-rich"
+      },
+      {
+        "name": "Atmospheric",
+        "slug": "atmospheric"
+      },
+      {
+        "name": "Role-playing",
+        "slug": "role-playing"
+      },
+      {
+        "name": "Exploration",
+        "slug": "exploration"
+      },
+      {
+        "name": "Sci-fi",
+        "slug": "sci-fi"
+      },
+      {
+        "name": "Classic",
+        "slug": "classic"
+      },
+      {
+        "name": "Female Protagonist",
+        "slug": "female-protagonist"
+      },
+      {
+        "name": "Science",
+        "slug": "science"
+      },
+      {
+        "name": "Choices Matter",
+        "slug": "choices-matter"
+      },
+      {
+        "name": "Great Soundtrack",
+        "slug": "great-soundtrack"
+      },
+      {
+        "name": "Third Person",
+        "slug": "third-person"
+      },
+      {
+        "name": "Open World",
+        "slug": "open-world"
+      },
+      {
+        "name": "Space",
+        "slug": "space"
+      },
+      {
+        "name": "LGBTQ+",
+        "slug": "lgbtq-plus"
+      }
+    ],
+    "esrbRating": {
+      "category": {
+        "name": "Teen",
+        "id": 17
+      },
+      "contentDescriptors": [
+        {
+          "descriptor": "Violence",
+          "id": 25
+        }
+      ],
+      "ageRating": 13
+    },
+    "pegiRating": {
+      "ageRating": 12,
+      "contentDescriptors": [
+        {
+          "descriptor": "Violence"
+        }
+      ]
+    },
+    "uskRating": {
+      "ageRating": 12,
+      "category": {
+        "name": "Approved for children aged 12 and above"
+      }
+    },
+    "brRating": {
+      "ageRating": 14,
+      "contentDescriptors": []
+    },
+    "features": [
+      {
+        "name": "Cloud saves",
+        "id": "cloud_saves"
+      },
+      {
+        "name": "Single-player",
+        "id": "single"
+      }
+    ],
+    "editions": [],
+    "series": {
+      "id": 1033,
+      "name": "kotor series"
+    },
+    "globalWishlist": {
+      "globalWishlistId": "51154259850067439"
+    }
+  }
+}

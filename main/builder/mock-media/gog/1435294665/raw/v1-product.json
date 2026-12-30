@@ -1,0 +1,859 @@
+{
+  "id": 1435294665,
+  "title": "Metro Exodus - Gold Edition",
+  "purchase_link": "https://www.gog.com/en/checkout/manual/metro_exodus_gold_edition",
+  "slug": "metro_exodus_gold_edition",
+  "content_system_compatibility": {
+    "windows": true,
+    "osx": false,
+    "linux": false
+  },
+  "languages": {
+    "br": "Português do Brasil",
+    "de": "Deutsch",
+    "en": "English",
+    "es": "español",
+    "fr": "français",
+    "it": "italiano",
+    "ko": "한국어",
+    "pl": "polski",
+    "ru": "русский",
+    "uk": "yкраїнська"
+  },
+  "links": {
+    "purchase_link": "https://www.gog.com/en/checkout/manual/metro_exodus_gold_edition",
+    "product_card": "https://www.gog.com/game/metro_exodus_gold_edition",
+    "support": "https://www.gog.com/support/metro_exodus_gold_edition",
+    "forum": "https://www.gog.com/forum/metro_series"
+  },
+  "in_development": {
+    "active": false,
+    "until": null
+  },
+  "is_secret": false,
+  "is_installable": true,
+  "game_type": "pack",
+  "is_pre_order": false,
+  "release_date": "2020-05-27T14:50:00+0200",
+  "images": {
+    "background": "//images-1.gog-statics.com/5fa9ca6a705d5d76baf9723efa0bda8fe2775d79c8328b92e2a551c01c69302b.jpg",
+    "logo": "//images-2.gog-statics.com/0550913e8ab28c1d22a00498f3acc46b137a1ddf797b89d176357102679157e3_glx_logo.jpg",
+    "logo2x": "//images-4.gog-statics.com/0550913e8ab28c1d22a00498f3acc46b137a1ddf797b89d176357102679157e3_glx_logo_2x.jpg",
+    "sidebarIcon": "//images-1.gog-statics.com/c296457e2655a7a88956e78c89e3c17611ecf2fd8603311a933a229b1ef57b92_sbicon.png",
+    "sidebarIcon2x": "//images-2.gog-statics.com/c296457e2655a7a88956e78c89e3c17611ecf2fd8603311a933a229b1ef57b92_sbicon_2x.png",
+    "menuNotificationAv": "//images-1.gog-statics.com/c296457e2655a7a88956e78c89e3c17611ecf2fd8603311a933a229b1ef57b92_menu_notification_av.png",
+    "menuNotificationAv2": "//images-2.gog-statics.com/c296457e2655a7a88956e78c89e3c17611ecf2fd8603311a933a229b1ef57b92_menu_notification_av2.png",
+    "icon": "//images-2.gog-statics.com/c296457e2655a7a88956e78c89e3c17611ecf2fd8603311a933a229b1ef57b92.png"
+  },
+  "dlcs": {
+    "products": [
+      {
+        "id": 1414471894,
+        "link": "https://api.gog.com/products/1414471894",
+        "expanded_link": "https://api.gog.com/products/1414471894?expand=downloads,expanded_dlcs,description,screenshots,videos,related_products,changelog"
+      },
+      {
+        "id": 2063590233,
+        "link": "https://api.gog.com/products/2063590233",
+        "expanded_link": "https://api.gog.com/products/2063590233?expand=downloads,expanded_dlcs,description,screenshots,videos,related_products,changelog"
+      }
+    ],
+    "all_products_url": "https://api.gog.com/products?ids=1414471894,2063590233",
+    "expanded_all_products_url": "https://api.gog.com/products?ids=1414471894,2063590233&expand=downloads,expanded_dlcs,description,screenshots,videos,related_products,changelog"
+  },
+  "downloads": {
+    "installers": [],
+    "patches": [],
+    "language_packs": [],
+    "bonus_content": [
+      {
+        "id": 85400,
+        "name": "Metro Exodus",
+        "type": "game add-ons",
+        "count": 1,
+        "total_size": 1048576,
+        "files": [
+          {
+            "id": 85400,
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1435294665/downlink/product_bonus/85400"
+          }
+        ]
+      },
+      {
+        "id": 85403,
+        "name": "The Two Colonels DLC",
+        "type": "game add-ons",
+        "count": 1,
+        "total_size": 1048576,
+        "files": [
+          {
+            "id": 85403,
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1435294665/downlink/product_bonus/85403"
+          }
+        ]
+      },
+      {
+        "id": 85421,
+        "name": "Sam’s Story DLC",
+        "type": "game add-ons",
+        "count": 1,
+        "total_size": 1048576,
+        "files": [
+          {
+            "id": 85421,
+            "size": 1048576,
+            "downlink": "https://api.gog.com/products/1435294665/downlink/product_bonus/85421"
+          }
+        ]
+      }
+    ]
+  },
+  "expanded_dlcs": [
+    {
+      "id": 1414471894,
+      "title": "Metro Exodus - Sam's Story",
+      "purchase_link": "https://www.gog.com/en/checkout/manual/metro_exodus_sams_story",
+      "slug": "metro_exodus_sams_story",
+      "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+      },
+      "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "cz": "český",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский",
+        "uk": "yкраїнська",
+        "zh": "中文(繁體)"
+      },
+      "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/metro_exodus_sams_story",
+        "product_card": "https://www.gog.com/game/metro_exodus_sams_story",
+        "support": "https://www.gog.com/support/metro_exodus_sams_story",
+        "forum": "https://www.gog.com/forum/metro_series"
+      },
+      "in_development": {
+        "active": false,
+        "until": null
+      },
+      "is_secret": false,
+      "is_installable": true,
+      "game_type": "dlc",
+      "is_pre_order": false,
+      "release_date": "2020-05-27T14:50:00+0200",
+      "images": {
+        "background": "//images-3.gog-statics.com/ddca6663330943552c9cdf1720354ec3484db9656f0271de5f3857b64edd1284.jpg",
+        "logo": "//images-2.gog-statics.com/a3442b94296046e2fe81bd6c2bcd10b445e78f9bc6c7bcad92f7ab797f70d695_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/a3442b94296046e2fe81bd6c2bcd10b445e78f9bc6c7bcad92f7ab797f70d695_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/e5d1a1eef9d997462d1d4f99615fc1da79f74984d3bc2fef8cf4b201936bf38b_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/e5d1a1eef9d997462d1d4f99615fc1da79f74984d3bc2fef8cf4b201936bf38b_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/e5d1a1eef9d997462d1d4f99615fc1da79f74984d3bc2fef8cf4b201936bf38b_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/e5d1a1eef9d997462d1d4f99615fc1da79f74984d3bc2fef8cf4b201936bf38b_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/e5d1a1eef9d997462d1d4f99615fc1da79f74984d3bc2fef8cf4b201936bf38b.png"
+      },
+      "downloads": {
+        "installers": [
+          {
+            "id": "installer_windows_en",
+            "name": "Metro Exodus - Sam's Story",
+            "os": "windows",
+            "language": "en",
+            "language_full": "English",
+            "version": "1.0.8.39",
+            "total_size": 6725566464,
+            "files": [
+              {
+                "id": "en1installer0",
+                "size": 1048576,
+                "downlink": "https://api.gog.com/products/1414471894/downlink/installer/en1installer0"
+              },
+              {
+                "id": "en1installer1",
+                "size": 4293918720,
+                "downlink": "https://api.gog.com/products/1414471894/downlink/installer/en1installer1"
+              },
+              {
+                "id": "en1installer2",
+                "size": 2430599168,
+                "downlink": "https://api.gog.com/products/1414471894/downlink/installer/en1installer2"
+              }
+            ]
+          }
+        ],
+        "patches": [
+          {
+            "id": "en1patch1",
+            "name": "Metro Exodus Enhanced Edition - Sam's Story (1/3)",
+            "os": "windows",
+            "language": "en",
+            "language_full": "English",
+            "version": "3.0.8.39",
+            "total_size": 1048576,
+            "files": [
+              {
+                "id": "en1patch1",
+                "size": 1048576,
+                "downlink": "https://api.gog.com/products/1414471894/downlink/patch/en1patch1"
+              }
+            ]
+          },
+          {
+            "id": "en1patch2",
+            "name": "Metro Exodus Enhanced Edition - Sam's Story (2/3)",
+            "os": "windows",
+            "language": "en",
+            "language_full": "English",
+            "version": "3.0.8.39",
+            "total_size": 4194304000,
+            "files": [
+              {
+                "id": "en1patch2",
+                "size": 4194304000,
+                "downlink": "https://api.gog.com/products/1414471894/downlink/patch/en1patch2"
+              }
+            ]
+          },
+          {
+            "id": "en1patch3",
+            "name": "Metro Exodus Enhanced Edition - Sam's Story (3/3)",
+            "os": "windows",
+            "language": "en",
+            "language_full": "English",
+            "version": "3.0.8.39",
+            "total_size": 2306867200,
+            "files": [
+              {
+                "id": "en1patch3",
+                "size": 2306867200,
+                "downlink": "https://api.gog.com/products/1414471894/downlink/patch/en1patch3"
+              }
+            ]
+          }
+        ],
+        "language_packs": [],
+        "bonus_content": []
+      }
+    },
+    {
+      "id": 2063590233,
+      "title": "Metro Exodus - The Two Colonels",
+      "purchase_link": "https://www.gog.com/en/checkout/manual/metro_exodus_the_two_colonels",
+      "slug": "metro_exodus_the_two_colonels",
+      "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+      },
+      "languages": {
+        "br": "Português do Brasil",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский",
+        "uk": "yкраїнська"
+      },
+      "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/metro_exodus_the_two_colonels",
+        "product_card": "https://www.gog.com/game/metro_exodus_the_two_colonels",
+        "support": "https://www.gog.com/support/metro_exodus_the_two_colonels",
+        "forum": "https://www.gog.com/forum/metro_series"
+      },
+      "in_development": {
+        "active": false,
+        "until": null
+      },
+      "is_secret": false,
+      "is_installable": true,
+      "game_type": "dlc",
+      "is_pre_order": false,
+      "release_date": "2020-05-27T14:50:00+0200",
+      "images": {
+        "background": "//images-2.gog-statics.com/f84189ab156127f0ebf50e161952e6cfd83d872b09c18b63b0f6ac3ec5f53140.jpg",
+        "logo": "//images-4.gog-statics.com/def91bec99f4ef6b60f6e29a5bb8b77d3791a8186b4192b5cfad1930e25c50ea_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/def91bec99f4ef6b60f6e29a5bb8b77d3791a8186b4192b5cfad1930e25c50ea_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/ce8db758896f5a63c7eccfd0099b1d43b1c4e35f048ab9b35b3a52381a775993_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/ce8db758896f5a63c7eccfd0099b1d43b1c4e35f048ab9b35b3a52381a775993_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/ce8db758896f5a63c7eccfd0099b1d43b1c4e35f048ab9b35b3a52381a775993_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/ce8db758896f5a63c7eccfd0099b1d43b1c4e35f048ab9b35b3a52381a775993_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/ce8db758896f5a63c7eccfd0099b1d43b1c4e35f048ab9b35b3a52381a775993.png"
+      },
+      "downloads": {
+        "installers": [
+          {
+            "id": "installer_windows_en",
+            "name": "Metro Exodus - The Two Colonels",
+            "os": "windows",
+            "language": "en",
+            "language_full": "English",
+            "version": "1.0.8.39",
+            "total_size": 1243611136,
+            "files": [
+              {
+                "id": "en1installer0",
+                "size": 1243611136,
+                "downlink": "https://api.gog.com/products/2063590233/downlink/installer/en1installer0"
+              }
+            ]
+          }
+        ],
+        "patches": [
+          {
+            "id": "en1patch1",
+            "name": "Metro Exodus Enhanced Edition - The Two Colonels",
+            "os": "windows",
+            "language": "en",
+            "language_full": "English",
+            "version": "3.0.8.39",
+            "total_size": 1048576000,
+            "files": [
+              {
+                "id": "en1patch1",
+                "size": 1048576000,
+                "downlink": "https://api.gog.com/products/2063590233/downlink/patch/en1patch1"
+              }
+            ]
+          }
+        ],
+        "language_packs": [],
+        "bonus_content": []
+      }
+    }
+  ],
+  "description": {
+    "lead": "<center><a target=“_blank” href=\"https://support.gog.com/hc/en-us/articles/360019935218\"><img alt=\"\" src=\"https://items.gog.com/metro_exodus/Metro_Exodus_PC_Enhanced_Logo_black.png\"></a></center>\n\nThe Metro Exodus PC Enhanced Edition is out now! The radical update which harnesses the power of Ray Tracing capable GPUs to deliver an incredible visual upgrade.\n<br><br>\nThe Metro Exodus PC Enhanced Edition is free for all existing owners of Metro Exodus on PC, but the upgrade is so extensive, it can not be delivered as a patch - instead, it is available as a separate entitlement. Upgrades include DLSS 2.0 Inclusion, Ray Traced Emissive Lighting used throughout, FOV slider, increased framerates and display resolutions. A Ray Tracing capable GPU is the minimum spec for this beast, and you can upgrade right now for free if you own Metro Exodus. \n<br><br>\n<p class=\"module\">\nPlease <a href=\"https://support.gog.com/hc/en-us/articles/360019935218\">check here</a> how to access Metro Exodus Enhanced Edition on GOG.<br>\n</p>\n<hr><br>\n<br>\n\n<p class=\"module\">Metro Exodus - Gold Edition contains the main game and two major pieces of story-driven DLC: The Two Colonels & Sam's Story</p>\n<hr>\n<h4>Metro Exodus</h4>\n\nThe year is 2036.\n<br>\n\n<br>\nA quarter-century after nuclear war devastated the earth, a few thousand survivors still cling to existence beneath the ruins of Moscow, in the tunnels of the Metro.\n<br>\n\n<br>\nThey have struggled against the poisoned elements, fought mutated beasts and paranormal horrors, and suffered the flames of civil war. \n<br>\n\n<br>\nBut now, as Artyom, you must flee the Metro and lead a band of Spartan Rangers on an incredible, continent-spanning journey across post-apocalyptic Russia in search of a new life in the East.\n<br>\n\n<br>\nMetro Exodus is an epic, story-driven first person shooter from 4A Games that blends deadly combat and stealth with exploration and survival horror in one of the most immersive game worlds ever created.\n<br>\n\n<br>\nExplore the Russian wilderness across vast, non-linear levels and follow a thrilling story-line that spans an entire year through spring, summer and autumn to the depths of nuclear winter.\n<br>\n\n<br>\nInspired by the novels of Dmitry Glukhovsky, Metro Exodus continues Artyom’s story in the greatest Metro adventure yet.<h4><b>Features</b></h4><ul class=\"bb_ul\"><li>Embark on an incredible journey - board the Aurora, a heavily modified steam locomotive, and join a handful of survivors as they search for a new life in the East\n<br>\n</li><li>Experience Sandbox Survival - a gripping story links together classic Metro gameplay with new huge, non-linear levels \n<br>\n</li><li>A beautiful, hostile world - discover the post-apocalyptic Russian wilderness, brought to life with stunning day / night cycles and dynamic weather\n<br>\n</li><li>Deadly combat and stealth - scavenge and craft in the field to customize your arsenal of hand-made weaponry, and engage human and mutant foes in thrilling tactical combat\n<br>\n</li><li>Your choices determine your comrades’ fate - not all your companions will survive the journey; your decisions have consequence in a gripping storyline that offers massive re-playability\n<br>\n</li><li>The ultimate in atmosphere and immersion - a flickering candle in the darkness; a ragged gasp as your gasmask frosts over; the howl of a mutant on the night wind - Metro will immerse and terrify you like no other game…</li></ul>\n<br>\n<i>Metro Exodus base game also supports Chinese Simplified (text), Chinese Traditional (text), Czech (text), Ukrainian (text) and Japanese (text) languages.</i>\n<hr>\n<h4>Metro Exodus - The Two Colonels</h4>\nJust below the surface, under the dead city of Novosibirsk, Colonel Khlebnikov makes his way home to his son, Kirill, for New Years Eve. <br>\n <br>\nBut all is not well with the people here: the slime is further consuming the tunnels, mutant attacks appear to be on the rise and the precious ‘green stuff’ that protects the people from radiation poisoning is running low. In order to secure the survival of any of the people, those in charge may need to take drastic measures… <br>\n <br>\nFollowing the journey and experiences of Khlebnikov during the last days of life in Novosibirsk, retraced by Colonel Miller a year later, players can expect the classic story-driven gameplay of the Metro series in this new linear chapter, complete with a brand new weapon, the deadly flame-thrower, claustrophobic environments, and the all-too-familiar hair-raising tension.<br>\n<hr>\n<h4>Metro Exodus - Sam's Story</h4>\nSam, a US marine at the Moscow embassy before the bombs were dropped, has long dreamed of returning to his homeland, and maybe finding his family alive. The prospect seemed impossible in the darkened tunnels of the Metro, but when the Spartans discovered that Moscow was not the only city left alive after the war, holding out hope didn’t feel so foolish anymore. \n <br><br>\nSam makes his way away from the Aurora in search of a way back to the USA, arriving at the remains of Vladivostok’s tsunami ravaged harbours, ruined industrial buildings, and crumbling residential districts.  To complete his journey, Sam will discover that he needs every tactic he has learned so far to survive, as his surroundings prove to be far trickier than expected. \n  <br><br>\nPlayers will forge Sam's path through the sandbox survival landscape of Vladivostok, as they take a brand new journey across the wasteland of post-apocalyptic Russia.\n\n",
+    "full": "<center><a target=“_blank” href=\"https://support.gog.com/hc/en-us/articles/360019935218\"><img alt=\"\" src=\"https://items.gog.com/metro_exodus/Metro_Exodus_PC_Enhanced_Logo_black.png\"></a></center>\n\nThe Metro Exodus PC Enhanced Edition is out now! The radical update which harnesses the power of Ray Tracing capable GPUs to deliver an incredible visual upgrade.\n<br><br>\nThe Metro Exodus PC Enhanced Edition is free for all existing owners of Metro Exodus on PC, but the upgrade is so extensive, it can not be delivered as a patch - instead, it is available as a separate entitlement. Upgrades include DLSS 2.0 Inclusion, Ray Traced Emissive Lighting used throughout, FOV slider, increased framerates and display resolutions. A Ray Tracing capable GPU is the minimum spec for this beast, and you can upgrade right now for free if you own Metro Exodus. \n<br><br>\n<p class=\"module\">\nPlease <a href=\"https://support.gog.com/hc/en-us/articles/360019935218\">check here</a> how to access Metro Exodus Enhanced Edition on GOG.<br>\n</p>\n<hr><br>\n<br>\n\n<p class=\"module\">Metro Exodus - Gold Edition contains the main game and two major pieces of story-driven DLC: The Two Colonels & Sam's Story</p>\n<hr>\n<h4>Metro Exodus</h4>\n\nThe year is 2036.\n<br>\n\n<br>\nA quarter-century after nuclear war devastated the earth, a few thousand survivors still cling to existence beneath the ruins of Moscow, in the tunnels of the Metro.\n<br>\n\n<br>\nThey have struggled against the poisoned elements, fought mutated beasts and paranormal horrors, and suffered the flames of civil war. \n<br>\n\n<br>\nBut now, as Artyom, you must flee the Metro and lead a band of Spartan Rangers on an incredible, continent-spanning journey across post-apocalyptic Russia in search of a new life in the East.\n<br>\n\n<br>\nMetro Exodus is an epic, story-driven first person shooter from 4A Games that blends deadly combat and stealth with exploration and survival horror in one of the most immersive game worlds ever created.\n<br>\n\n<br>\nExplore the Russian wilderness across vast, non-linear levels and follow a thrilling story-line that spans an entire year through spring, summer and autumn to the depths of nuclear winter.\n<br>\n\n<br>\nInspired by the novels of Dmitry Glukhovsky, Metro Exodus continues Artyom’s story in the greatest Metro adventure yet.<h4><b>Features</b></h4><ul class=\"bb_ul\"><li>Embark on an incredible journey - board the Aurora, a heavily modified steam locomotive, and join a handful of survivors as they search for a new life in the East\n<br>\n</li><li>Experience Sandbox Survival - a gripping story links together classic Metro gameplay with new huge, non-linear levels \n<br>\n</li><li>A beautiful, hostile world - discover the post-apocalyptic Russian wilderness, brought to life with stunning day / night cycles and dynamic weather\n<br>\n</li><li>Deadly combat and stealth - scavenge and craft in the field to customize your arsenal of hand-made weaponry, and engage human and mutant foes in thrilling tactical combat\n<br>\n</li><li>Your choices determine your comrades’ fate - not all your companions will survive the journey; your decisions have consequence in a gripping storyline that offers massive re-playability\n<br>\n</li><li>The ultimate in atmosphere and immersion - a flickering candle in the darkness; a ragged gasp as your gasmask frosts over; the howl of a mutant on the night wind - Metro will immerse and terrify you like no other game…</li></ul>\n<br>\n<i>Metro Exodus base game also supports Chinese Simplified (text), Chinese Traditional (text), Czech (text), Ukrainian (text) and Japanese (text) languages.</i>\n<hr>\n<h4>Metro Exodus - The Two Colonels</h4>\nJust below the surface, under the dead city of Novosibirsk, Colonel Khlebnikov makes his way home to his son, Kirill, for New Years Eve. <br>\n <br>\nBut all is not well with the people here: the slime is further consuming the tunnels, mutant attacks appear to be on the rise and the precious ‘green stuff’ that protects the people from radiation poisoning is running low. In order to secure the survival of any of the people, those in charge may need to take drastic measures… <br>\n <br>\nFollowing the journey and experiences of Khlebnikov during the last days of life in Novosibirsk, retraced by Colonel Miller a year later, players can expect the classic story-driven gameplay of the Metro series in this new linear chapter, complete with a brand new weapon, the deadly flame-thrower, claustrophobic environments, and the all-too-familiar hair-raising tension.<br>\n<hr>\n<h4>Metro Exodus - Sam's Story</h4>\nSam, a US marine at the Moscow embassy before the bombs were dropped, has long dreamed of returning to his homeland, and maybe finding his family alive. The prospect seemed impossible in the darkened tunnels of the Metro, but when the Spartans discovered that Moscow was not the only city left alive after the war, holding out hope didn’t feel so foolish anymore. \n <br><br>\nSam makes his way away from the Aurora in search of a way back to the USA, arriving at the remains of Vladivostok’s tsunami ravaged harbours, ruined industrial buildings, and crumbling residential districts.  To complete his journey, Sam will discover that he needs every tactic he has learned so far to survive, as his surroundings prove to be far trickier than expected. \n  <br><br>\nPlayers will forge Sam's path through the sandbox survival landscape of Vladivostok, as they take a brand new journey across the wasteland of post-apocalyptic Russia.\n\n\n<br>\n<ul><li>product_feature_1435294665</li></ul>",
+    "whats_cool_about_it": "product_feature_1435294665"
+  },
+  "screenshots": [
+    {
+      "image_id": "40b9cdd97fc134520ec2ab77466897561cfd81e98537db0744479dfac190afb5",
+      "formatter_template_url": "https://images-2.gog-statics.com/40b9cdd97fc134520ec2ab77466897561cfd81e98537db0744479dfac190afb5_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/40b9cdd97fc134520ec2ab77466897561cfd81e98537db0744479dfac190afb5_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/40b9cdd97fc134520ec2ab77466897561cfd81e98537db0744479dfac190afb5_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/40b9cdd97fc134520ec2ab77466897561cfd81e98537db0744479dfac190afb5_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/40b9cdd97fc134520ec2ab77466897561cfd81e98537db0744479dfac190afb5_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/40b9cdd97fc134520ec2ab77466897561cfd81e98537db0744479dfac190afb5_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/40b9cdd97fc134520ec2ab77466897561cfd81e98537db0744479dfac190afb5_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "28d0be1f63ad704898f0fc1c1ea0c995f840ab9461f56fbd8d0ade18c597ed35",
+      "formatter_template_url": "https://images-4.gog-statics.com/28d0be1f63ad704898f0fc1c1ea0c995f840ab9461f56fbd8d0ade18c597ed35_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/28d0be1f63ad704898f0fc1c1ea0c995f840ab9461f56fbd8d0ade18c597ed35_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-3.gog-statics.com/28d0be1f63ad704898f0fc1c1ea0c995f840ab9461f56fbd8d0ade18c597ed35_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/28d0be1f63ad704898f0fc1c1ea0c995f840ab9461f56fbd8d0ade18c597ed35_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-3.gog-statics.com/28d0be1f63ad704898f0fc1c1ea0c995f840ab9461f56fbd8d0ade18c597ed35_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/28d0be1f63ad704898f0fc1c1ea0c995f840ab9461f56fbd8d0ade18c597ed35_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-1.gog-statics.com/28d0be1f63ad704898f0fc1c1ea0c995f840ab9461f56fbd8d0ade18c597ed35_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "1c4959d640279ff9e2cc145ddaf22f754118695fd222b6c6b7d43f3032e80435",
+      "formatter_template_url": "https://images-2.gog-statics.com/1c4959d640279ff9e2cc145ddaf22f754118695fd222b6c6b7d43f3032e80435_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-2.gog-statics.com/1c4959d640279ff9e2cc145ddaf22f754118695fd222b6c6b7d43f3032e80435_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/1c4959d640279ff9e2cc145ddaf22f754118695fd222b6c6b7d43f3032e80435_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-3.gog-statics.com/1c4959d640279ff9e2cc145ddaf22f754118695fd222b6c6b7d43f3032e80435_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/1c4959d640279ff9e2cc145ddaf22f754118695fd222b6c6b7d43f3032e80435_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-3.gog-statics.com/1c4959d640279ff9e2cc145ddaf22f754118695fd222b6c6b7d43f3032e80435_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/1c4959d640279ff9e2cc145ddaf22f754118695fd222b6c6b7d43f3032e80435_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "0e2f4b28951ebf83e748d9737c5367a12c1ed8b73177d4da7f1fb88bfceb87d5",
+      "formatter_template_url": "https://images-1.gog-statics.com/0e2f4b28951ebf83e748d9737c5367a12c1ed8b73177d4da7f1fb88bfceb87d5_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/0e2f4b28951ebf83e748d9737c5367a12c1ed8b73177d4da7f1fb88bfceb87d5_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/0e2f4b28951ebf83e748d9737c5367a12c1ed8b73177d4da7f1fb88bfceb87d5_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/0e2f4b28951ebf83e748d9737c5367a12c1ed8b73177d4da7f1fb88bfceb87d5_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/0e2f4b28951ebf83e748d9737c5367a12c1ed8b73177d4da7f1fb88bfceb87d5_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/0e2f4b28951ebf83e748d9737c5367a12c1ed8b73177d4da7f1fb88bfceb87d5_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/0e2f4b28951ebf83e748d9737c5367a12c1ed8b73177d4da7f1fb88bfceb87d5_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "521a178d0b29f3052171334bcb02cef86665fc6f7dd3d5131b7ca6a9131a77c4",
+      "formatter_template_url": "https://images-2.gog-statics.com/521a178d0b29f3052171334bcb02cef86665fc6f7dd3d5131b7ca6a9131a77c4_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/521a178d0b29f3052171334bcb02cef86665fc6f7dd3d5131b7ca6a9131a77c4_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/521a178d0b29f3052171334bcb02cef86665fc6f7dd3d5131b7ca6a9131a77c4_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/521a178d0b29f3052171334bcb02cef86665fc6f7dd3d5131b7ca6a9131a77c4_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/521a178d0b29f3052171334bcb02cef86665fc6f7dd3d5131b7ca6a9131a77c4_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/521a178d0b29f3052171334bcb02cef86665fc6f7dd3d5131b7ca6a9131a77c4_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/521a178d0b29f3052171334bcb02cef86665fc6f7dd3d5131b7ca6a9131a77c4_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "7fec1d38f62c343fbfc7060c77ac045507c54f16f929da2d124224d5aef513d8",
+      "formatter_template_url": "https://images-4.gog-statics.com/7fec1d38f62c343fbfc7060c77ac045507c54f16f929da2d124224d5aef513d8_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/7fec1d38f62c343fbfc7060c77ac045507c54f16f929da2d124224d5aef513d8_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/7fec1d38f62c343fbfc7060c77ac045507c54f16f929da2d124224d5aef513d8_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/7fec1d38f62c343fbfc7060c77ac045507c54f16f929da2d124224d5aef513d8_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/7fec1d38f62c343fbfc7060c77ac045507c54f16f929da2d124224d5aef513d8_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/7fec1d38f62c343fbfc7060c77ac045507c54f16f929da2d124224d5aef513d8_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/7fec1d38f62c343fbfc7060c77ac045507c54f16f929da2d124224d5aef513d8_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "966232f3bf590bc63e8cf6f3c6a47d1b4bdc28670777cc44fcd88968337c64a7",
+      "formatter_template_url": "https://images-2.gog-statics.com/966232f3bf590bc63e8cf6f3c6a47d1b4bdc28670777cc44fcd88968337c64a7_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/966232f3bf590bc63e8cf6f3c6a47d1b4bdc28670777cc44fcd88968337c64a7_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-1.gog-statics.com/966232f3bf590bc63e8cf6f3c6a47d1b4bdc28670777cc44fcd88968337c64a7_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/966232f3bf590bc63e8cf6f3c6a47d1b4bdc28670777cc44fcd88968337c64a7_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-1.gog-statics.com/966232f3bf590bc63e8cf6f3c6a47d1b4bdc28670777cc44fcd88968337c64a7_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/966232f3bf590bc63e8cf6f3c6a47d1b4bdc28670777cc44fcd88968337c64a7_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-3.gog-statics.com/966232f3bf590bc63e8cf6f3c6a47d1b4bdc28670777cc44fcd88968337c64a7_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "f031f31ea745b5e2054772001a5dfc9ae688826a4c1452f4d1b78a34096604c2",
+      "formatter_template_url": "https://images-1.gog-statics.com/f031f31ea745b5e2054772001a5dfc9ae688826a4c1452f4d1b78a34096604c2_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-3.gog-statics.com/f031f31ea745b5e2054772001a5dfc9ae688826a4c1452f4d1b78a34096604c2_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/f031f31ea745b5e2054772001a5dfc9ae688826a4c1452f4d1b78a34096604c2_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-2.gog-statics.com/f031f31ea745b5e2054772001a5dfc9ae688826a4c1452f4d1b78a34096604c2_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/f031f31ea745b5e2054772001a5dfc9ae688826a4c1452f4d1b78a34096604c2_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-2.gog-statics.com/f031f31ea745b5e2054772001a5dfc9ae688826a4c1452f4d1b78a34096604c2_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/f031f31ea745b5e2054772001a5dfc9ae688826a4c1452f4d1b78a34096604c2_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "4f41cbb2844439c3f789d1c499cd0429a990c4a4a02359c9931d92de404a899e",
+      "formatter_template_url": "https://images-1.gog-statics.com/4f41cbb2844439c3f789d1c499cd0429a990c4a4a02359c9931d92de404a899e_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/4f41cbb2844439c3f789d1c499cd0429a990c4a4a02359c9931d92de404a899e_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/4f41cbb2844439c3f789d1c499cd0429a990c4a4a02359c9931d92de404a899e_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/4f41cbb2844439c3f789d1c499cd0429a990c4a4a02359c9931d92de404a899e_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/4f41cbb2844439c3f789d1c499cd0429a990c4a4a02359c9931d92de404a899e_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/4f41cbb2844439c3f789d1c499cd0429a990c4a4a02359c9931d92de404a899e_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/4f41cbb2844439c3f789d1c499cd0429a990c4a4a02359c9931d92de404a899e_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "ab7299bb3db40902993ab5330ccbf015c761214546bc71b0d3042625ebf0e596",
+      "formatter_template_url": "https://images-1.gog-statics.com/ab7299bb3db40902993ab5330ccbf015c761214546bc71b0d3042625ebf0e596_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/ab7299bb3db40902993ab5330ccbf015c761214546bc71b0d3042625ebf0e596_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/ab7299bb3db40902993ab5330ccbf015c761214546bc71b0d3042625ebf0e596_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/ab7299bb3db40902993ab5330ccbf015c761214546bc71b0d3042625ebf0e596_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/ab7299bb3db40902993ab5330ccbf015c761214546bc71b0d3042625ebf0e596_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/ab7299bb3db40902993ab5330ccbf015c761214546bc71b0d3042625ebf0e596_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/ab7299bb3db40902993ab5330ccbf015c761214546bc71b0d3042625ebf0e596_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "f86a506c41d84561032f31cd21f521eb1cd42df2c367382a0bad87882243a1f0",
+      "formatter_template_url": "https://images-2.gog-statics.com/f86a506c41d84561032f31cd21f521eb1cd42df2c367382a0bad87882243a1f0_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/f86a506c41d84561032f31cd21f521eb1cd42df2c367382a0bad87882243a1f0_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/f86a506c41d84561032f31cd21f521eb1cd42df2c367382a0bad87882243a1f0_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/f86a506c41d84561032f31cd21f521eb1cd42df2c367382a0bad87882243a1f0_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/f86a506c41d84561032f31cd21f521eb1cd42df2c367382a0bad87882243a1f0_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/f86a506c41d84561032f31cd21f521eb1cd42df2c367382a0bad87882243a1f0_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/f86a506c41d84561032f31cd21f521eb1cd42df2c367382a0bad87882243a1f0_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "8884d8990525edc8f51b8c497837a36b23274db489e32a31ddd331e0d2742f65",
+      "formatter_template_url": "https://images-1.gog-statics.com/8884d8990525edc8f51b8c497837a36b23274db489e32a31ddd331e0d2742f65_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-4.gog-statics.com/8884d8990525edc8f51b8c497837a36b23274db489e32a31ddd331e0d2742f65_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-4.gog-statics.com/8884d8990525edc8f51b8c497837a36b23274db489e32a31ddd331e0d2742f65_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-1.gog-statics.com/8884d8990525edc8f51b8c497837a36b23274db489e32a31ddd331e0d2742f65_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-4.gog-statics.com/8884d8990525edc8f51b8c497837a36b23274db489e32a31ddd331e0d2742f65_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-1.gog-statics.com/8884d8990525edc8f51b8c497837a36b23274db489e32a31ddd331e0d2742f65_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-2.gog-statics.com/8884d8990525edc8f51b8c497837a36b23274db489e32a31ddd331e0d2742f65_ggvgl_2x.jpg"
+        }
+      ]
+    },
+    {
+      "image_id": "f0262830b7c9b8870c74b8e244a7d26eab107a76c4a6cd9f95303046148a86a9",
+      "formatter_template_url": "https://images-1.gog-statics.com/f0262830b7c9b8870c74b8e244a7d26eab107a76c4a6cd9f95303046148a86a9_{formatter}.png",
+      "formatted_images": [
+        {
+          "formatter_name": "ggvgt",
+          "image_url": "https://images-1.gog-statics.com/f0262830b7c9b8870c74b8e244a7d26eab107a76c4a6cd9f95303046148a86a9_ggvgt.jpg"
+        },
+        {
+          "formatter_name": "ggvgt_2x",
+          "image_url": "https://images-2.gog-statics.com/f0262830b7c9b8870c74b8e244a7d26eab107a76c4a6cd9f95303046148a86a9_ggvgt_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgm",
+          "image_url": "https://images-4.gog-statics.com/f0262830b7c9b8870c74b8e244a7d26eab107a76c4a6cd9f95303046148a86a9_ggvgm.jpg"
+        },
+        {
+          "formatter_name": "ggvgm_2x",
+          "image_url": "https://images-2.gog-statics.com/f0262830b7c9b8870c74b8e244a7d26eab107a76c4a6cd9f95303046148a86a9_ggvgm_2x.jpg"
+        },
+        {
+          "formatter_name": "ggvgl",
+          "image_url": "https://images-4.gog-statics.com/f0262830b7c9b8870c74b8e244a7d26eab107a76c4a6cd9f95303046148a86a9_ggvgl.jpg"
+        },
+        {
+          "formatter_name": "ggvgl_2x",
+          "image_url": "https://images-4.gog-statics.com/f0262830b7c9b8870c74b8e244a7d26eab107a76c4a6cd9f95303046148a86a9_ggvgl_2x.jpg"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "video_url": "https://www.youtube.com/embed/dv_KUQg_ffY?wmode=opaque&rel=0",
+      "thumbnail_url": "https://img.youtube.com/vi/dv_KUQg_ffY/hqdefault.jpg",
+      "provider": "youtube"
+    },
+    {
+      "video_url": "https://www.youtube.com/embed/9CF8rIwm598?wmode=opaque&rel=0",
+      "thumbnail_url": "https://img.youtube.com/vi/9CF8rIwm598/hqdefault.jpg",
+      "provider": "youtube"
+    },
+    {
+      "video_url": "https://www.youtube.com/embed/f738RiyKPgU?wmode=opaque&rel=0",
+      "thumbnail_url": "https://img.youtube.com/vi/f738RiyKPgU/hqdefault.jpg",
+      "provider": "youtube"
+    },
+    {
+      "video_url": "https://www.youtube.com/embed/fy_noGX3GpM?wmode=opaque&rel=0",
+      "thumbnail_url": "https://img.youtube.com/vi/fy_noGX3GpM/hqdefault.jpg",
+      "provider": "youtube"
+    }
+  ],
+  "related_products": [
+    {
+      "id": 1414471894,
+      "title": "Metro Exodus - Sam's Story",
+      "purchase_link": "https://www.gog.com/en/checkout/manual/metro_exodus_sams_story",
+      "slug": "metro_exodus_sams_story",
+      "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+      },
+      "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "cz": "český",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский",
+        "uk": "yкраїнська",
+        "zh": "中文(繁體)"
+      },
+      "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/metro_exodus_sams_story",
+        "product_card": "https://www.gog.com/game/metro_exodus_sams_story",
+        "support": "https://www.gog.com/support/metro_exodus_sams_story",
+        "forum": "https://www.gog.com/forum/metro_series"
+      },
+      "in_development": {
+        "active": false,
+        "until": null
+      },
+      "is_secret": false,
+      "is_installable": true,
+      "game_type": "dlc",
+      "is_pre_order": false,
+      "release_date": "2020-05-27T14:50:00+0200",
+      "images": {
+        "background": "//images-3.gog-statics.com/ddca6663330943552c9cdf1720354ec3484db9656f0271de5f3857b64edd1284.jpg",
+        "logo": "//images-2.gog-statics.com/a3442b94296046e2fe81bd6c2bcd10b445e78f9bc6c7bcad92f7ab797f70d695_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/a3442b94296046e2fe81bd6c2bcd10b445e78f9bc6c7bcad92f7ab797f70d695_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/e5d1a1eef9d997462d1d4f99615fc1da79f74984d3bc2fef8cf4b201936bf38b_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/e5d1a1eef9d997462d1d4f99615fc1da79f74984d3bc2fef8cf4b201936bf38b_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/e5d1a1eef9d997462d1d4f99615fc1da79f74984d3bc2fef8cf4b201936bf38b_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/e5d1a1eef9d997462d1d4f99615fc1da79f74984d3bc2fef8cf4b201936bf38b_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/e5d1a1eef9d997462d1d4f99615fc1da79f74984d3bc2fef8cf4b201936bf38b.png"
+      }
+    },
+    {
+      "id": 2063590233,
+      "title": "Metro Exodus - The Two Colonels",
+      "purchase_link": "https://www.gog.com/en/checkout/manual/metro_exodus_the_two_colonels",
+      "slug": "metro_exodus_the_two_colonels",
+      "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+      },
+      "languages": {
+        "br": "Português do Brasil",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский",
+        "uk": "yкраїнська"
+      },
+      "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/metro_exodus_the_two_colonels",
+        "product_card": "https://www.gog.com/game/metro_exodus_the_two_colonels",
+        "support": "https://www.gog.com/support/metro_exodus_the_two_colonels",
+        "forum": "https://www.gog.com/forum/metro_series"
+      },
+      "in_development": {
+        "active": false,
+        "until": null
+      },
+      "is_secret": false,
+      "is_installable": true,
+      "game_type": "dlc",
+      "is_pre_order": false,
+      "release_date": "2020-05-27T14:50:00+0200",
+      "images": {
+        "background": "//images-2.gog-statics.com/f84189ab156127f0ebf50e161952e6cfd83d872b09c18b63b0f6ac3ec5f53140.jpg",
+        "logo": "//images-4.gog-statics.com/def91bec99f4ef6b60f6e29a5bb8b77d3791a8186b4192b5cfad1930e25c50ea_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/def91bec99f4ef6b60f6e29a5bb8b77d3791a8186b4192b5cfad1930e25c50ea_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/ce8db758896f5a63c7eccfd0099b1d43b1c4e35f048ab9b35b3a52381a775993_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/ce8db758896f5a63c7eccfd0099b1d43b1c4e35f048ab9b35b3a52381a775993_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/ce8db758896f5a63c7eccfd0099b1d43b1c4e35f048ab9b35b3a52381a775993_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/ce8db758896f5a63c7eccfd0099b1d43b1c4e35f048ab9b35b3a52381a775993_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/ce8db758896f5a63c7eccfd0099b1d43b1c4e35f048ab9b35b3a52381a775993.png"
+      }
+    }
+  ],
+  "changelog": null
+}
